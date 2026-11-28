@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,144 @@
     }
   ],
   "counts": {
-    "items": 431,
-    "dates": 63,
-    "industry": 279,
-    "industryDates": 58,
-    "ota": 152,
-    "otaDates": 58,
+    "items": 435,
+    "dates": 64,
+    "industry": 281,
+    "industryDates": 59,
+    "ota": 154,
+    "otaDates": 59,
     "themes": {
-      "海外OTA": 134,
-      "国内OTA・旅行会社": 67,
-      "新規開業ホテル": 70,
-      "新規フライト情報": 110
+      "海外OTA": 135,
+      "国内OTA・旅行会社": 68,
+      "新規開業ホテル": 71,
+      "新規フライト情報": 111
     }
   },
   "items": [
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "id": "industry-351",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "ニューギニア航空、成田＝ポートモレスビー線の機材大型化を12/2から12/26に延期（11/28発表）　767-300ER（188席）への切り替えを先送りし、当面は737-800（162席）で水・土の週2往復を継続",
+      "body": "・当初は12/2から767-300ER（ビジネス28席・エコノミー160席）で運航する計画だったが、737-800（ビジネス12席・エコノミー150席）での運航を続ける。現時点では12/26から大型化の予定（TRAICY 11/28）。\n・同路線はコロナ禍の運休を経て2026年7/18に再開。PX055は成田21:30発→ポートモレスビー翌5:20着、PX054はポートモレスビー14:10発→成田20:00着（水・土）。\n・11/21には香港発ポートモレスビー行きの同社767-300ER便がエンジン火災警報でダバオに目的地を変更し、緊急脱出を行っていた。",
+      "note": "12月前半は1便あたりの座席が26席少ないまま。パプアニューギニア・豪州方面からの年末の訪日客は12/26以降に座席が増えるので、成田周辺のホテルとは年末年始の夜着（20時着）向けの在庫を話せる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261128389869/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://air-niugini.co.jp/flight-schedule/",
+          "label": "air-niugini.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "id": "industry-352",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "ソラーレホテルズ、「BRACKETS edited by Kyoto Shijo」（全282室）を2027年2/1に開業、11/25に予約受付開始　浜松町では1室最大8名・全4室のアパートメントホテル「リスゴ東京浜松町」が12月開業へ（11/25発表）",
+      "body": "・BRACKETS edited by Kyoto Shijoは四条烏丸の地上10階・全282室で、地下鉄四条駅・阪急烏丸駅から徒歩4分。客室はスタンダードダブル173室（14㎡）・ツイン80室など6タイプ、1〜3名向け。和洋の朝食ビュッフェ、セルフクローク、給水ステーションを備え、公式サイト限定で最大15%引きの「OPEN記念プラン」を販売。運営は株式会社SHRホテルズ（ソラーレ 11/25）。\n・リスゴ東京浜松町（アンコンサルティング）はJR浜松町駅から徒歩2分、RC造5階建てで1フロア1室の全4室。全室キッチン・洗濯機付きで、家族やグループの東京旅行向け。正式な開業日・料金・予約方法は今後発表（Innippon 11/27）。",
+      "note": "四条烏丸に14㎡中心の282室が2月に加わるので、周辺の宿泊特化型ホテルとは2月の閑散期の料金と、開業記念の直販割引にどう向き合うかを話せる。浜松町・芝大門のホテルとは、大人数グループを1室でまとめる施設が増えることを話題にできる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000620.000003280.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://brackets.solarehotels.com/kyoto-shijo/",
+          "label": "brackets.solarehotels.com"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000011.000055107.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://innippon.news/articles/risugo-tokyo-hamamatsucho-opening/",
+          "label": "innippon.news"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-212",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "雨風太陽、古民家・農家民泊の予約サイト「STAY JAPAN」を12/31で終了と11/27発表（新規予約は同日で終了、売上が想定に届かず営業損失が続いたため）　2025年4月に百戦錬磨から譲り受けた事業",
+      "body": "・STAY JAPANは2025年4月に関連会社の百戦錬磨から事業を譲り受けて運営していた。12/31までにチェックアウトする予約は通常どおり利用でき、2027年1/1以降のチェックアウトは同社がキャンセルして全額返金（キャンセル料なし）。特別損失は見込まず、業績予想も変えない（トラベルビジョン 11/28、同社IR）。\n・STAY JAPANは古民家や農家民泊など、地域ならではの宿泊施設を予約できるサイト。長岡・十日町の農家民宿や古民家なども掲載していた（ケンオー・ドットコム）。",
+      "note": "STAY JAPANに載せていた古民家・一棟貸しは年明けの販路がなくなるので、地方の一棟貸しや民泊の施設にはTrip.comでの掲載を提案するきっかけになる。年内の予約は使えるが年明け分は返金されるので、該当施設では1月以降の空室を他の販路で早めに売り直す必要がある。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125393",
+          "label": "travelvision.jp"
+        },
+        {
+          "url": "https://ame-kaze-taiyo.jp/news/2026112715004590/",
+          "label": "ame-kaze-taiyo.jp"
+        },
+        {
+          "url": "https://stayjapan.com/media/ja/stayjapan-service-end/",
+          "label": "stayjapan.com"
+        },
+        {
+          "url": "https://www.kenoh.com/news/137851/",
+          "label": "kenoh.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-213",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Trip.com Group、インドネシアの国営航空・観光持株会社InJourneyと観光プロモーションで提携（11/28報道）　空港・ホテル・ボロブドゥールなどの観光地を持つInJourneyのデスティネーションを、Trip.comの世界の利用者に売り込む",
+      "body": "・InJourneyは空港（InJourney Airports）、航空サービス、ホスピタリティ、デスティネーション管理、観光開発、小売の6社を束ねる国営の持株会社。ボロブドゥール寺院、ジャカルタのサリナ、TMIIなどの観光地や、バリの「The Meru Sanur」、ジョグジャカルタの「Grand Hotel De Djokja」などのホテルを手がける（CNN Indonesia 11/28）。\n・InJourneyの商務担当役員は、Trip.comの世界的な顧客基盤を使ってインドネシアを選ぶ旅行者を増やしたいと説明。Trip.comはデジタル・多言語の販売網で、インドネシアの観光地と体験を海外の旅行者に広げるとした。",
+      "note": "Trip.comが政府系の観光機関と組んで観光地ごと売り込む例。日本でも自治体・DMOとの共同プロモーションに乗ると露出が増えるので、地方のホテルとは地域ぐるみのキャンペーンにTrip.comの販促枠をどう使うかを話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.cnnindonesia.com/ekonomi/20261128084630-625-1432588/gandeng-tripcom-injourney-promosikan-pariwisata-ri-ke-pasar-global",
+          "label": "cnnindonesia.com"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "dateLabel": "11/28（土）",
