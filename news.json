@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,152 @@
     }
   ],
   "counts": {
-    "items": 435,
-    "dates": 64,
-    "industry": 281,
-    "industryDates": 59,
-    "ota": 154,
-    "otaDates": 59,
+    "items": 440,
+    "dates": 65,
+    "industry": 284,
+    "industryDates": 60,
+    "ota": 156,
+    "otaDates": 60,
     "themes": {
-      "海外OTA": 135,
-      "国内OTA・旅行会社": 68,
-      "新規開業ホテル": 71,
-      "新規フライト情報": 111
+      "海外OTA": 136,
+      "国内OTA・旅行会社": 69,
+      "新規開業ホテル": 72,
+      "新規フライト情報": 113
     }
   },
   "items": [
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-353",
+      "headline": "エアアスタナ、成田＝アルマトイ線を11/30（アルマトイ発）に開設　日本とカザフスタン最大の都市を結ぶ初の定期直行便、A321LR（166席）で週2往復、JALがコードシェア",
+      "body": "・アルマトイ発の初便は11/30夜に出発し、12/1朝に成田着。成田発の初便も12/1に出る（sky-budget 11/30）。\n・KC171はアルマトイ21:55発→成田翌9:25着（月・木）、KC172は成田10:55発→アルマトイ16:20着（火・金）。\n・日本とカザフスタンの直行便は、2019〜2020年にSCAT航空が運航した成田＝ヌルスルタン（現アスタナ）の定期チャーター以来。JAL便名での販売は11/25に始まった。",
+      "note": "カザフスタン・中央アジアからの訪日客は朝9時台に成田に着くので、成田・東京のホテルとはアーリーチェックインや荷物預かりの対応を話せる。週2往復と少ないので、まずは到着日の月・木の需要を見ていく。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/11/30/air-astana-launch-tokyo-narita-almaty/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-354",
+      "headline": "スターラックス航空、函館＝台北（桃園）線を12/1〜2027年2/28にA330neo（297席）へ大型化、1便あたり109席増（11/29報道）　札幌（千歳）＝台北線には同路線初のA350-1000を投入",
+      "body": "・今のA321neo（ビジネス8席・エコノミー180席の188席）を、ビジネス28席・エコノミー269席の297席に替える。函館線へのA330neo投入は初めて（TRAICY 11/29、函館市資料）。\n・冬ダイヤは毎日運航で、JX860が台北12:00発→函館16:30着、JX861が函館18:00発→台北21:40着。3/1〜3/27はA321neoに戻る。",
+      "note": "冬の函館は台湾客の座席が1日約100席増えるので、函館のホテルとは12〜2月の台湾客向け在庫と、16:30着に合わせた夕方のチェックインの混雑を話題にできる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261129382406/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.city.hakodate.hokkaido.jp/docs/2020102800153/file_contents/file_20269931641_1.pdf",
+          "label": "city.hakodate.hokkaido.jp"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/350277",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "id": "industry-355",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "「沖縄マリオット・リザン・リゾート＆スパ」（恩納村、全831室）が12/1開業、開業時は415室で全室は2027年5/1から（11/27発表）　旧リザンシーパークホテル谷茶ベイをHMIホテルグループがリブランド",
+      "body": "・マリオット・ホテル ブランドで、HMIとマリオットの提携では神戸・浜松・京都などに続く5軒目、初のリゾート。発表資料では「アジア最大級のマリオットホテル」。全室バルコニー付き（30〜50㎡）、ファミリー向け客室は100室以上（Innippon 11/29）。\n・料飲8店舗、最大1,000名の宴会場「ブリリアントホール」、温水屋内プール、スパ「浜の湯」などを備える。\n・旧名称での12月〜4月の掲載価格は1泊2名34,000〜52,000円で、2月の中央値53,200円は恩納村の宿88施設の中央値（33,000円）を約2万円上回る（メトロエンジン調べ、11/28時点）。",
+      "note": "恩納村に大型のマリオットが加わり、マリオット ボンヴォイ会員の需要がここに集まりやすくなる。恩納村・西海岸のリゾートとは、12〜1月の料金帯が近い中で外資ブランドとどう差をつけるか、2月の高単価期の売り方を話せる。",
+      "sources": [
+        {
+          "url": "https://innippon.news/articles/okinawa-marriott-rizzan-resort-opening/",
+          "label": "innippon.news"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-214",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "観光庁、主要旅行業者43社・グループの9月取扱額は3818億6120万円（＋5.0%）（11/27発表）　海外旅行＋15.9%・外国人旅行＋22.8%、国内旅行は1994億4559万円（▲3.9%）で募集型の国内取扱人数は▲12.9%",
+      "body": "・海外旅行1584億6461万円（＋15.9%）、外国人旅行239億5099万円（＋22.8%）、国内旅行1994億4559万円（▲3.9%）（トラベルビジョン 11/28）。\n・会社別の総取扱額はJTB 1295億526万円、HIS 469億5864万円、阪急交通社360億7282万円、日本旅行320億1570万円、KNT-CTホールディングス314億9975万円の順。伸び率はエスティーエートラベル＋32.3%、日新航空サービス＋21.4%、IACEトラベル＋18.8%、HIS＋16.6%など。\n・募集型企画旅行の国内は取扱額733億4090万円（▲3.8%）、取扱人数162万3461人（▲12.9%）。外国人旅行の募集型は1億7101万円（▲34.7%）。",
+      "note": "国内のパッケージ旅行は人数が1割以上減り、旅行会社経由の国内客が細っている。訪日向けは伸びているので、旅行会社の団体枠が埋まらないホテルとは、空いた在庫をOTA経由の訪日個人客に回す話ができる。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125394",
+          "label": "travelvision.jp"
+        },
+        {
+          "url": "https://www.mlit.go.jp/kankocho/news_2026_00002.html",
+          "label": "mlit.go.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-215",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Trip.com、韓国のゴルフ予約会社AGLと提携し、ゴルフ場のティータイム予約・決済を世界で開始（11/29報道）　Trip.comがゴルフ場予約を世界で扱うのは初めて、航空券・ホテル・レンタカーと組み合わせて予約できる",
+      "body": "・AGLの予約システム「Tiger GDS」とTrip.comのAPIをつなぎ、18か月かけて開発。検索からティータイムの選択、決済までTrip.com内で完結する（Seoul Economic Daily 11/29）。\n・AGLは60か国・約1,000都市の5,000超のゴルフ場を扱い、Trip.comでは一部のコースから始めて順次増やす。AGLはこれまでGoogle（2024年）、Apple マップにもゴルフ場予約を提供している。",
+      "note": "ゴルフ場を持つリゾートや、ゴルフ客の多いホテル（北海道・沖縄・九州など）とは、Trip.comでゴルフと宿泊をまとめて売れるようになる流れを話せる。日本のコースがどこまで載るかは今後の確認が必要。",
+      "sources": [
+        {
+          "url": "https://en.sedaily.com/business/2026/11/29/korean-startup-wins-tripcom-golf-booking-deal",
+          "label": "en.sedaily.com"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "dateLabel": "11/29（日）",
