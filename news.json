@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,196 @@
     }
   ],
   "counts": {
-    "items": 440,
-    "dates": 65,
-    "industry": 284,
-    "industryDates": 60,
-    "ota": 156,
-    "otaDates": 60,
+    "items": 446,
+    "dates": 66,
+    "industry": 287,
+    "industryDates": 61,
+    "ota": 159,
+    "otaDates": 61,
     "themes": {
-      "海外OTA": 136,
-      "国内OTA・旅行会社": 69,
-      "新規開業ホテル": 72,
-      "新規フライト情報": 113
+      "海外OTA": 137,
+      "国内OTA・旅行会社": 71,
+      "新規開業ホテル": 74,
+      "新規フライト情報": 114
     }
   },
   "items": [
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-356",
+      "headline": "スターラックス航空、福岡＝台北（桃園）線を12/1〜2027年3/27に週7→週10往復へ期間増便　追加のJX842/843便は火・土・日の運航で、A330neo（297席）を使用",
+      "body": "・これまでのJX840/841便（毎日）に、JX842/843便を週3往復足す。増便日は1日2往復になる（sky-budget 12/1、Aviation Wire）。\n・追加便はJX842が台北7:45発（日曜は7:05発）→福岡11:00着（火・土・日）、JX843が福岡12:10発→台北13:50着（火・土・日）。\n・機材はビジネス28席・エコノミー269席のA330-900neo。福岡＝台北はエバー航空も12/29まで週17往復に増やしている（既報）。",
+      "note": "台湾からの座席が火・土・日に約300席ずつ増え、11時に福岡に着く便なので、福岡・博多のホテルとはアーリーチェックインや荷物預かり、週末の台湾客向け在庫を話せる。3/27までの期間増便なので、春休み以降の続きも確認しておく。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/01/starlux-airlines-increase-fuk-tpe-3/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/352760",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-357",
+      "headline": "12/1開業・リオープン：「THE KNOT YOKOHAMA」（横浜駅西口・南幸、全145室）が改装を終えてワンファイブホテルズの21施設目として再開、「スマイルホテル大宮西口」（全157室）がリブランド開業",
+      "body": "・THE KNOT YOKOHAMAは横浜市西区南幸2-16-28。客船のキャビンをイメージした14タイプ・145室で、ダブル13㎡、ツイン15〜23㎡、最大4名のラージツイン30㎡、最上階スイート49㎡（ヨコハマ経済新聞、ワンファイブホテルズ）。\n・スマイルホテル大宮西口は全157室のリブランドで、スマイルブランドの全国82店舗目、埼玉県内4店舗目（運営会社資料）。",
+      "note": "横浜駅西口と大宮駅西口で、ビジネス・観光の両方を取る中規模ホテルが同じ日に再スタートした。周辺のホテルとは、開業直後の割安な料金がどこまで続くか、12月の週末の単価を見比べる話ができる。",
+      "sources": [
+        {
+          "url": "https://onefivehotels.co.jp/news/2026%E5%B9%B412%E6%9C%881%E6%97%A5-%E3%80%8Cthe-knot-yokohama%E3%80%8D%E3%82%92%E9%96%8B%E6%A5%AD%E3%81%97%E3%81%BE%E3%81%99",
+          "label": "onefivehotels.co.jp"
+        },
+        {
+          "url": "https://www.hamakei.com/headline/13336/",
+          "label": "hamakei.com"
+        },
+        {
+          "url": "https://www.hospitality-operations.co.jp/wp/wp-content/uploads/2026/11/8aecdbd25c86ac28e4eda319988f4eea.pdf",
+          "label": "hospitality-operations.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-358",
+      "headline": "12/1開業：愛犬と泊まれる「THE SCENE hakone yumoto」（箱根湯本、全16室・全室温泉付き）、バルニバービ運営の「BE WANDERLUST HOTEL」（兵庫県南あわじ市、全14室）",
+      "body": "・THE SCENE hakone yumotoは全16室で、すべての客室に温泉が付く、愛犬と一緒に泊まれる宿（@Press）。\n・BE WANDERLUST HOTELは淡路島・南あわじ市にバルニバービが開く全14室のホテル（awaji-journal）。",
+      "note": "どちらも小規模で単価の高いタイプ。箱根・淡路島のペット可や温泉付き客室の宿とは、客層が重なるので料金と在庫の出し方を比べる話ができる。",
+      "sources": [
+        {
+          "url": "https://www.atpress.ne.jp/news/651538",
+          "label": "atpress.ne.jp"
+        },
+        {
+          "url": "https://awaji-journal.com/wanderlust/",
+          "label": "awaji-journal.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-216",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "楽天トラベル「スーパーSALE」、先行セールを12/1 10時に開始（ボーナスプログラム・レベル2以上か楽天モバイル契約者限定）、本番は12/4 20時〜12/28 9:59　国内宿は「半額以上プラン」とチェーン最大33%オフなどのクーポン",
+      "body": "・国内宿のクーポンは、ドーミーイン・大江戸温泉物語などのチェーン最大33%オフ、テーマパーク提携ホテル最大27%オフ、ボーナスプログラム対象施設最大39%オフ、初めてのアプリ予約最大35%オフ（トラベル Watch 12/1）。\n・楽パック（航空券・JR＋宿）は最大3万円、海外ツアーは最大5万円のクーポンも出る。",
+      "note": "12/4〜12/28は国内OTAに安いプランと在庫が集まりやすい。取引先のホテルとは、同じ期間にTrip.comにも同じ水準の料金と在庫を出してもらえるか、セール対象の宿泊期間（冬〜春）を確認して話せる。",
+      "sources": [
+        {
+          "url": "https://travel.watch.impress.co.jp/docs/news/2160622.html",
+          "label": "travel.watch.impress.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-217",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "九州ふっこう応援割、じゃらんnetが福岡県の予約を12/1 10時に再開（割引上限は1泊2万円・2泊以上3万円）　HISは鹿児島県の交通付きツアーの販売を再開（11/29報道）",
+      "body": "・じゃらんnetは全県で受付を止めていたが、福岡県の第2期分を12/1 10時に再開。宿のみ・じゃらんパックとも、上限は1泊2万円、2泊以上3万円（トラベル Watch 12/1）。制度の割引率は旅行代金の最大50%、熊本・鹿児島は最大60%。\n・HISは鹿児島県を対象に応援割の販売を再開（TRAICY 11/29）。11/30時点で、HISは熊本（2泊以上）と鹿児島の交通付きツアーが受付中、一休.comと近畿日本ツーリストは全県で受付終了（旅トクくらぶ）。",
+      "note": "応援割の枠はOTA・旅行会社ごとに出たり止まったりしている。福岡・鹿児島のホテルとは、どのチャネルに枠が残っているかを見て、割引の無い時期や枠が切れたあとの在庫をTrip.comに回す話ができる。",
+      "sources": [
+        {
+          "url": "https://travel.watch.impress.co.jp/docs/news/2160652.html",
+          "label": "travel.watch.impress.co.jp"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261129391811/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://tabitokuclub.com/campaign/kyushu-fukko-ouenwari/",
+          "label": "tabitokuclub.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "id": "ota-218",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "ChatGPTの旅行関連の広告は約4割がエクスペディア　米国の10/16〜30の調査で、表示8,241回のうちエクスペディアが3,039回、ホテル50社は合計602回（Hospitality Net 11/30）",
+      "body": "・AirOpsの公開ChatGPT広告ライブラリをもとに、Luminaの創業者が分析。エクスペディアは「空港シャトル付きのホテル」など、旅の場面に合わせた広告を出している。数字は表示回数で、広告費や予約数は非公開。\n・別の調査（9/12〜10/11、GrowByData）でも、旅行の質問への広告423件のうちエクスペディアが95件（22.5%）で最多。\n・Booking HoldingsのAIエージェント「Vayo」は、10月に始めた月5ドルのホテル割引プランの販売をやめた（Hospitality.today 11/27）。",
+      "note": "AIの答えでホテルが紹介されても、その下の広告はOTAが取っている。取引先のホテルとは、AI経由の予約もOTAの手数料がかかる流れになりそうなこと、公式サイトやOTAに載せる施設情報（送迎・ペット可など）を具体的にしておく大切さを話せる。数字は米国のもので、日本の状況は未確認。",
+      "sources": [
+        {
+          "url": "https://www.hospitalitynet.org/opinion/4135733/your-hotel-can-be-chatgpts-source-while-expedia-buys-the-ad",
+          "label": "hospitalitynet.org"
+        },
+        {
+          "url": "https://www.luminafrontier.ai/blog/chatgpt-ads-for-hotels/",
+          "label": "luminafrontier.ai"
+        },
+        {
+          "url": "https://briefings.inverisla.com/",
+          "label": "briefings.inverisla.com"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "dateLabel": "11/30（月）",
