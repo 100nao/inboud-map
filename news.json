@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,195 @@
     }
   ],
   "counts": {
-    "items": 446,
-    "dates": 66,
-    "industry": 287,
-    "industryDates": 61,
-    "ota": 159,
-    "otaDates": 61,
+    "items": 453,
+    "dates": 67,
+    "industry": 290,
+    "industryDates": 62,
+    "ota": 163,
+    "otaDates": 62,
     "themes": {
-      "海外OTA": 137,
+      "海外OTA": 141,
       "国内OTA・旅行会社": 71,
-      "新規開業ホテル": 74,
-      "新規フライト情報": 114
+      "新規開業ホテル": 75,
+      "新規フライト情報": 115
     }
   },
   "items": [
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-219",
+      "headline": "Trip.com Group 2026年Q3決算（12/1米国時間発表）：純売上193億元（+5%）、宿泊予約収入85億元（+6%）。国際プラットフォームの取扱高は約+50%、インバウンド予約は「高い2桁」成長",
+      "body": "・Trip.com Groupが12/1（米国東部17:00＝日本時間12/2 7:00）に発表。\n・純売上193億元（29億ドル、前年比+5%・前期比+23%）。\n・部門別は宿泊予約85億元（+6%）、交通チケット62億元（−1%）、パッケージツアー18億元（+14%）、法人旅行8.22億元（+9%）。\n・販売・マーケティング費46億元（+11%、売上比24%）。\n・調整後EBITDA 63億元（前年並み）、純利益49億元（前年は投資の一部売却益で199億元、前期はSAMR独禁法制裁金で赤字）。\n・Non-GAAP 1株利益1.32ドルで市場予想を0.09ドル上回った（Seeking Alpha）。\n・James Liang会長は「インバウンドはグローバル化の重要な一部」、Jane Sun CEOは「インバウンドの勢いが続いた」とコメント。\n・電話会議は日本時間12/2 9:00（香港8:00）、investors.trip.comでWebcast・録音公開。",
+      "note": "・ホテル向けには「国際プラットフォーム取扱高 約+50%」「インバウンド予約 高い2桁成長」が使える公式の数字。中国本土からの訪日減が続くなか、海外向けプラットフォームとインバウンド事業は伸びている根拠として提示できる（市場別の内訳は資料に記載なし）。日本単体の数字は決算資料に記載なし。電話会議（9:00〜）で日本・インバウンドへの言及があれば追って確認。販促費+11%は露出・キャンペーン投資継続のシグナル。",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html",
+          "label": "prnewswire.com"
+        },
+        {
+          "url": "https://investors.trip.com/financial-information/quarterly-results/",
+          "label": "investors.trip.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "categoryLabel": "Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-220",
+      "headline": "Expedia Group B2B、2026年にEMEA・APACで新規パートナー約100社。日本ではKabu & Peace（東京）がRapid Lodging APIでホテル予約を開始。Q3のAPAC検索は前期比+30%・前年比+25%",
+      "body": "・Expedia Group B2Bが12/1に発表。\n・航空会社、法人旅行プラットフォーム、ツアーオペレーター、一般向けアプリなどがExpediaの技術で自社顧客にホテル等を販売。\n・主な事例はTourlane（独）、On the Beach（英）、WeWard（仏、ホワイトラベル）、Capital Holidays Europe（Peakwork経由）、FlyAkeed（サウジ）、Kabu & Peace（日本、会員制・生活インフラ関連事業）。\n・同社の検索データでは、Q3 2026のAPACが全地域で最も伸び（前期比+30%、前年比+25%）、EMEAは前期比+15%。\n・2027年はRapid Activities API・Rapid Car APIの一般提供も予定。\n・年内にはeasyJet、National Australia Bank、trivagoも稼働。",
+      "note": "・Expediaと契約するホテルの在庫は、Expedia本体以外の第三者サイト（日本の会員サービス等を含む）にも卸される。料金がどこに出ているかの把握（パリティ崩れの原因）として、B2B配信の話題で触れる。Booking Partner Division（2027/1始動、既報）と並び、大手OTAのB2B強化が続いている。",
+      "sources": [
+        {
+          "url": "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-B2B-Continues-Global-Expansion-Across-EMEA-and-APAC-in-2026/default.aspx",
+          "label": "ir.expediagroup.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-359",
+      "flightTags": [
+        "新規"
+      ],
+      "headline": "トリニティ航空（旧ティーウェイ航空）が羽田＝釜山線を12/18開設、1日1往復。同社初の羽田乗り入れで、同路線の運航は同社のみ",
+      "body": "・TRAICY（12/1）。\n・機材はボーイング737-800。\n・ダイヤはTW274 羽田5:00発→釜山7:30着、TW237 釜山22:10発→羽田0:30着（翌日）。\n・所要時間は羽田発2時間30分、釜山発2時間40分。",
+      "note": "・韓国からの東京向け座席が増える（深夜着・早朝発のダイヤ）。羽田アクセスのよい城南・品川・蒲田エリアのホテルには、深夜着の韓国客を想定したアーリー／レイトの販売や、Trip.comでの韓国市場向け露出の材料に。",
+      "sources": [
+        {
+          "url": "https://www.mapion.co.jp/news/local/traicy-20261201392283-all/",
+          "label": "mapion.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-221",
+      "headline": "Minor Hotels（アナンタラ、NH等12ブランド）がChatGPT内アプリを開始（HyperGuest提供）。リアルタイムの料金・空室を表示。米国のChatGPT旅行広告ではExpediaがホテル50社合計の約5倍の表示回数",
+      "body": "・The Hotelier Times（12/1）。\n・Minor Hotelsは12/1、ChatGPT内で目的地・日程・人数や旅の内容から検索できるアプリを発表し、アジア・中東・アフリカ・欧米でChatGPT広告も実施していると説明。\n・同記事は、AirOpsの米国ChatGPT広告サンプル（10/16〜30）でExpediaが8,241回中3,039回（約37%、既報）、ホテル50社合計は602回と紹介。\n・表示回数の比較で、費用や予約数ではない点に注意。\n・別の検証では、高級旅行の質問への回答59件中43件がホテル公式サイトを引用。",
+      "note": "・AIの回答はホテル公式サイトやOTA掲載内容を読んで作られる。OTAの施設ページ（写真・設備・ポリシー）を充実させる提案の裏付けに。日本での同様の動きは未確認。",
+      "sources": [
+        {
+          "url": "https://hoteliertimes.com/expedia-chatgpt-hotel-ads-5-to-1/",
+          "label": "hoteliertimes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Airbnb",
+      "categoryLabel": "Airbnb",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-222",
+      "headline": "Airbnb日本の冬トレンド（11/30）：12月〜2月チェックインの国内旅行予約の40%超を大人3人以上のグループが占める。自宅に近い旅先・1〜2泊が増加",
+      "body": "・Airbnbが11/30に日本向けに発表（米国11/12公開の抄訳がベース、7〜9月予約の社内データ）。\n・Z世代グループの検索は伊東市+80%以上、淡路市+50%以上、別府市+30%以上。\n・年末年始（12/19〜1/3）のグループ検索は伊東市+70%以上、淡路市+50%以上、高島市・白浜町+40%以上。\n・那須塩原市（Z世代+90%以上）、松江市・安曇野市（+80%以上）も伸びた。\n・「今すぐ予約、後から払い」も案内。",
+      "note": "・国内グループ・短泊需要は一棟貸しや大部屋がAirbnbと競う領域。ファミリー・コネクティングの在庫をOTAで見つけやすくする提案の参考に（東京の数字は記載なし）。",
+      "sources": [
+        {
+          "url": "https://news.airbnb.com/ja/year-end-travel-trend-2026",
+          "label": "news.airbnb.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-360",
+      "headline": "COCOSHUKU上野新御徒町が12/4開業。全室キッチン付き・最大7名のアパートメントホテル（台東区小島）",
+      "body": "・COCOSHUKU公式（12/1）。\n・所在地は東京都台東区小島2-7-11。\n・観光・中長期滞在・家族やグループ向け。\n・運営管理はアドバンス・シティ・プランニング。\n・同ブランドは赤坂Premium、新宿花園、浅草蔵前、中野も展開。\n・客室数は告知に記載なし。",
+      "note": "・上野・浅草エリアの大人数向け新規在庫。新規獲得の候補に（未契約なら早めに接触）。",
+      "sources": [
+        {
+          "url": "https://cocoshuku.com/2026/12/ueno-shinokachimachi/",
+          "label": "cocoshuku.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-361",
+      "headline": "弘前市の宿泊税（1人1泊200円）が導入から1年。大きな混乱の報告はなく、案内板・トイレ洋式化・冬の誘客やシンガポールでのPRに充当",
+      "body": "・日テレNEWS（12/1）。\n・弘前市は2025/12/1に東北で初めて宿泊税を導入し、年間60万人から1.2億円の税収を見込む。\n・市観光課は「導入後の大きな混乱やトラブルの報告は特に受けていない」。\n・使途は観光館の案内板、りんご公園トイレの洋式化、LUUPの実証、植物園のキャッシュレス化、冬の食イベント、シンガポールでのPRなど。\n・宿泊事業者側からは使途の明確化と官民連携を求める声。\n・県内では大鰐町も検討を本格化。",
+      "note": "・宿泊税の導入後、需要に悪影響が出ていない事例の一つ（11/16の日経の31市調査と同じ傾向）。東京の2027/4からの3%定率化を気にするホテルへの参考情報。",
+      "sources": [
+        {
+          "url": "https://news.ntv.co.jp/category/society/ra971fcf8f246a41bb9bd6edf195685ab6",
+          "label": "news.ntv.co.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "dateLabel": "12/1（火）",
