@@ -17,15 +17,15 @@
     }
   ],
   "counts": {
-    "items": 531,
-    "dates": 68,
-    "industry": 339,
-    "industryDates": 63,
-    "ota": 192,
-    "otaDates": 63,
+    "items": 534,
+    "dates": 70,
+    "industry": 340,
+    "industryDates": 64,
+    "ota": 194,
+    "otaDates": 64,
     "themes": {
       "海外OTA": 165,
-      "国内OTA・旅行会社": 78,
+      "国内OTA・旅行会社": 80,
       "新規開業ホテル": 80,
       "新規フライト情報": 118
     }
@@ -6025,6 +6025,82 @@
         {
           "url": "https://www.nikkei.com/article/DGXZQOUF069H80W6A101C2000000/",
           "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "dateLabel": "11/6（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-411",
+      "headline": "楽天トラベル、「JAL楽パック」3日間限定セール（11/5〜7）。国内線全路線対象・座席制限あり。先着35枚で1万円割引クーポンも",
+      "body": "・楽天トラベルがJAL航空券＋宿泊の「JAL楽パック」で11/5〜7の3日間セールを実施。\n・国内線全路線が対象だが座席数に制限あり。\n・旅行期間は11/6出発〜2027/3/31帰着。\n・先着35枚限定で2名以上向け1万円割引クーポンも配布。",
+      "note": "・短期の国内ダイナミックパッケージ施策。ホテル打合せでは「国内OTAの航空セット販促」程度の参考。コミッション条件の変更ではない。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261105386922/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "dateLabel": "11/5（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-253",
+      "headline": "生成AIが挙げる国内旅行サイト（10月調査）：じゃらん・一休が言及率100%、Booking.comが10位に",
+      "body": "・ブランディングワークスがChatGPT・Geminiに「国内旅行サイトのおすすめは？」と定点質問した10月分の結果（有効回答168件）。\n・言及率はじゃらんnet・一休.comが100%、楽天トラベル98.8%、JTB 98.2%、Yahoo!トラベル81.5%、日本旅行81%。\n・Booking.comが20.2%で新たにトップ10入り。\n・AIが最も引用した情報源はオリコンのサイト（引用シェア57.2%）。",
+      "note": "・AI検索経由の集客ではOTAの露出が先行している参考データ。Trip.comは上位10に入っていない。調査主体は計測ツールを販売する企業で、サンプルも小さい点に注意。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000026.000155520.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "dateLabel": "11/5（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-252",
+      "headline": "アソビュー、会員情報 延べ約1,582万件が流出（メール配信委託先への不正アクセス）",
+      "body": "・レジャー・チケット予約「アソビュー！」は11/4、メール配信を委託していたアララのサービスが不正アクセスを受け、会員情報 延べ1,582万1,184件が流出したと発表。\n・氏名・連絡先、チケットの購入・利用履歴、最終ログイン日、利用施設などが含まれるが、パスワードやクレジットカード情報は流出していないとしている。\n・該当会員には個別に連絡する方針。",
+      "note": "・旅行・予約サービスの情報流出が続いている（楽天トラベル、クラブツーリズム、Amadeus経由のJAL・ANAなど）。今回は委託先経由のため、施設側でもメール配信・予約管理の外部委託先のセキュリティ確認や、なりすましメールへの注意喚起を話題にできる。",
+      "sources": [
+        {
+          "url": "https://www.itmedia.co.jp/news/article/2611/04/2000002854/",
+          "label": "itmedia.co.jp"
+        },
+        {
+          "url": "https://www.asoview.co.jp/news/articles/AyTdT_tX",
+          "label": "asoview.co.jp"
         }
       ]
     },
