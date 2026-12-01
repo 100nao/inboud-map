@@ -17,17 +17,17 @@
     }
   ],
   "counts": {
-    "items": 456,
-    "dates": 67,
-    "industry": 293,
-    "industryDates": 62,
-    "ota": 163,
-    "otaDates": 62,
+    "items": 531,
+    "dates": 68,
+    "industry": 339,
+    "industryDates": 63,
+    "ota": 192,
+    "otaDates": 63,
     "themes": {
-      "海外OTA": 140,
-      "国内OTA・旅行会社": 74,
-      "新規開業ホテル": 76,
-      "新規フライト情報": 116
+      "海外OTA": 165,
+      "国内OTA・旅行会社": 78,
+      "新規開業ホテル": 80,
+      "新規フライト情報": 118
     }
   },
   "items": [
@@ -44,35 +44,7 @@
       "theme": "flights",
       "themeLabel": "新規フライト情報",
       "companies": false,
-      "id": "industry-359",
-      "headline": "トリニティ航空（旧ティーウェイ航空）、羽田＝釜山線を12/18に開設、1日1往復（737-800）　同社初の羽田乗り入れで、この路線を飛ぶのは同社だけ（TRAICY 12/1）",
-      "body": "・ダイヤはTW274が羽田5:00発→釜山7:30着、TW237が釜山22:10発→羽田0:30着（翌日）。所要時間は羽田発2時間30分、釜山発2時間40分。\n・トリニティ航空は12/18に神戸＝仁川、中部＝仁川も開設予定（既報、sky-budget 12月の就航一覧）。",
-      "note": "釜山からの便は羽田に深夜0時半に着き、羽田発は朝5時。蒲田・品川・羽田周辺のホテルとは、深夜チェックインや前泊の在庫、韓国（釜山）からの個人客向けの料金をTrip.comに出してもらう話ができる。",
-      "sources": [
-        {
-          "url": "https://www.traicy.com/posts/20261201392283/",
-          "label": "traicy.com"
-        },
-        {
-          "url": "https://sky-budget.com/2026/12/01/japan-international-flight-dec2026/",
-          "label": "sky-budget.com"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "dateLabel": "12/2（水）",
-      "weekday": "水",
-      "highlight": false,
-      "noteLabel": "実務メモ",
-      "feed": "industry",
-      "feedLabel": "旅行業界",
-      "category": "✈️ 国際線",
-      "categoryLabel": "国際線",
-      "theme": "flights",
-      "themeLabel": "新規フライト情報",
-      "companies": false,
-      "id": "industry-360",
+      "id": "industry-406",
       "headline": "エアプレミア、新千歳＝ソウル（仁川）線を12/2に就航、週4往復（水・木・土・日、787-9）で日本2路線目　ZIPAIRは成田＝ヒューストン（週4）・バンクーバー（週5）の2027年夏ダイヤ分の航空券を発売",
       "body": "・エアプレミアはYP751が仁川9:40発→新千歳12:20着、YP752が新千歳13:45発→仁川17:15着。日本路線はこれまで成田＝仁川だけだった（sky-budget）。\n・ZIPAIRの夏ダイヤ（2027年3/29〜10/30）は、ヒューストン線が月・水・金・土の週4往復、バンクーバー線が月・火・水・金・土の週5往復。11/26正午に発売（TRAICY 12/1）。",
       "note": "北海道の冬は韓国からの座席がさらに増える。札幌・道内のホテルとは、昼に新千歳に着く韓国客向けに当日チェックインしやすい在庫や、スキー時期の連泊プランを話せる。北米2路線は来年夏も続くので、成田・東京のホテルには北米客の夏の需要として伝えられる。",
@@ -100,15 +72,11 @@
       "theme": "openings",
       "themeLabel": "新規開業ホテル",
       "companies": false,
-      "id": "industry-361",
-      "headline": "上野にキッチン付き・最大7名のアパートメントホテル「COCOSHUKU上野新御徒町」が12/4開業（12/1告知）　羽田に近い「EN HOTEL Tokyo Kamata」（全89室）は12/1にプレオープン、12/8にグランドオープン",
-      "body": "・COCOSHUKU上野新御徒町は台東区小島2-7-11。全室キッチン付きで最大7名まで泊まれ、観光・中長期滞在・家族やグループ向け（COCOSHUKU公式 12/1）。\n・EN HOTEL Tokyo Kamataは大田区蒲田3-15-12、京急蒲田駅から徒歩約3分。全89室（セミダブル65・ダブル12・ファミリーバンク11・ツイン1）。最大6名のファミリーバンクルームは12/8から泊まれる（エンホテルズ＆リゾーツ 12/1）。",
-      "note": "上野・蒲田とも、家族やグループで泊まれる部屋が増える。周辺のホテルとは、大部屋・コネクティングの在庫をOTAで見つけやすく出しているか、年末年始の家族客の料金を比べる話ができる。",
+      "id": "industry-407",
+      "headline": "羽田に近い「EN HOTEL Tokyo Kamata」（京急蒲田駅徒歩約3分、全89室）が12/1にプレオープン、12/8にグランドオープン　最大6名のファミリーバンクルーム11室は12/8から（12/1発表）",
+      "body": "・所在地は大田区蒲田3-15-12。客室はセミダブル65・ダブル12・ファミリーバンク11・ツイン1。ファミリーバンクは27.2㎡で最大6名（エンホテルズ＆リゾーツ 12/1）。\n・旧アイホテル京急蒲田のリブランドで、12/1開業として既報。全室での営業は12/8から。",
+      "note": "羽田の前泊・後泊と家族客を取りにいくホテル。蒲田・羽田周辺のホテルとは、最大6名で泊まれる部屋が増えることを前提に、年末年始の家族客向けの料金と在庫の出し方を話せる。",
       "sources": [
-        {
-          "url": "https://cocoshuku.com/2026/12/ueno-shinokachimachi/",
-          "label": "cocoshuku.com"
-        },
         {
           "url": "https://prtimes.jp/main/html/rd/p/000000040.000016835.html",
           "label": "prtimes.jp"
@@ -128,7 +96,7 @@
       "theme": "openings",
       "themeLabel": "新規開業ホテル",
       "companies": false,
-      "id": "industry-362",
+      "id": "industry-408",
       "headline": "神奈川県の2026年のホテル開業は51軒・1,548室（12/15開業予定のHOTEL THE MITSUI HAKONE 126室を含む）、うち4軒・780室は既存ホテルの看板替え（メトロエンジンリサーチ、11/30更新）",
       "body": "・客室の56.2%（870室）は横浜市の4軒に集中。100室以上の7軒は、OMO7横浜（276室）、ヒルトン・ガーデン・イン横浜みなとみらい（228室）、THE DAY HOTEL ShinYokohama（191室）、The HOTEL Well-hub Haneda（186室）、OMO5横浜馬車道（175室）、HOTEL THE MITSUI HAKONE（126室）、東横イン大船駅西口（122室）。\n・軒数の半分以上は1〜数室の貸別荘。看板替えを除いた新築・新設は最大で47軒・768室。横浜市西区の推定ADRは10月に24,266円（前年同月比＋26.4%）。",
       "note": "神奈川の新しい客室の半分は看板替えで、まったく新しい供給は思ったより少ない。横浜・箱根のホテルとは、看板替えしたホテルとの料金差や、12/15開業の三井箱根が入ったあとの単価の動きを話せる。数字はOTA掲載をもとにした推定値。",
@@ -152,7 +120,7 @@
       "theme": "domestic",
       "themeLabel": "国内OTA・旅行会社",
       "companies": true,
-      "id": "industry-363",
+      "id": "industry-409",
       "headline": "HIS、日本相撲協会とオフィシャルパートナー契約（11/30発表）　2027年一月場所（両国国技館）から年6回の本場所で観戦チケット付きツアーを順次発売、訪日客向けには多言語の観戦ツアーと相撲文化の体験も",
       "body": "・観戦チケット付きプランに、交通・宿泊・食事・記念品・相撲ならではの体験を組み合わせたパッケージも出す。第1弾は東京発着の一月場所日帰りバスツアー（マスC席）（HIS 11/30）。\n・訪日客には、海外拠点と多言語サポートを使い、ルールや歴史を学ぶ文化体験を付けた観戦ツアーを売る（トラベルボイス 12/1）。",
       "note": "大相撲のチケットは取りにくく、訪日客の人気も高い。両国・浅草・錦糸町など国技館周辺のホテルとは、本場所の期間（東京は1・5・9月）の訪日客の需要と、旅行会社のパッケージ向けの在庫の出し方を話せる。",
@@ -180,7 +148,7 @@
       "theme": "domestic",
       "themeLabel": "国内OTA・旅行会社",
       "companies": true,
-      "id": "industry-364",
+      "id": "industry-410",
       "headline": "JTB総合研究所「テクノロジーの進化と旅行に関する調査（2026）」（12/1公表）：AI関連サービスの利用経験は67.5%（＋8.8ポイント）、スマホで旅行商品を予約・購入した割合は2013年の調査開始以来初めて減少",
       "body": "・旅行先で使いたいAIは「行程・ルート提案」15.0%、「グルメ情報検索」14.7%、「何をするかの相談」11.8%。\n・スマホで予約しなかった理由は、航空券・宿泊・レンタカーで「大きな画面で情報を見たかった」。SNS動画を見てその場所を実際に訪れた人は17.0%。\n・調査は10/16〜17にネットで実施、首都圏・名古屋圏・大阪圏の18〜69歳で過去1年に国内旅行をした1,030人（トラベルビジョン）。",
       "note": "宿泊のように比べて選ぶ商品は、スマホだけで決めない人が増えている。ホテルとは、OTAの施設ページの写真や説明を、PCの大きな画面で比べられても負けない内容にしておく話ができる。対象は日本人の国内旅行で、訪日客の数字ではない。",
@@ -203,40 +171,12 @@
       "noteLabel": "実務メモ",
       "feed": "ota",
       "feedLabel": "海外OTA",
-      "category": "🌐 Trip.com",
-      "categoryLabel": "Trip.com",
-      "theme": "overseas",
-      "themeLabel": "海外OTA",
-      "companies": true,
-      "id": "ota-219",
-      "headline": "Trip.com Group、2026年7〜9月期決算（12/1米国時間発表）：純売上193億元（＋5%）、宿泊予約収入85億元（＋6%）　国際プラットフォームの取扱高は約＋50%、インバウンド予約は「高い2桁」の伸び",
-      "body": "・部門別は宿泊予約85億元（＋6%）、交通チケット62億元（−1%）、パッケージツアー18億元（＋14%）、法人旅行8.22億元（＋9%）。販売・マーケティング費は46億元（＋11%、売上比24%）。\n・純利益は49億元。前年同期は投資の一部売却益で199億元、前期は独禁法の制裁金で赤字だった。調整後EBITDAは63億元で前年並み。Non-GAAPの1株利益は1.32ドル（PR Newswire、GSM）。\n・市場別（日本単独）の数字は資料に無い。",
-      "note": "ホテルには「海外向けプラットフォームの取扱高が約5割増え、インバウンドも高い2桁で伸びている」という公式の数字として使える。中国本土からの訪日が減るなかでも、海外市場からの予約を伸ばす材料になる。販促費も増えているので、キャンペーン参加の話もしやすい。",
-      "sources": [
-        {
-          "url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html",
-          "label": "prnewswire.com"
-        },
-        {
-          "url": "https://groupstarmedia.com/article/d20261201-mail-tripcomq3r1.html",
-          "label": "groupstarmedia.com"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "dateLabel": "12/2（水）",
-      "weekday": "水",
-      "highlight": false,
-      "noteLabel": "実務メモ",
-      "feed": "ota",
-      "feedLabel": "海外OTA",
       "category": "🗾 国内OTA",
       "categoryLabel": "国内OTA",
       "theme": "domestic",
       "themeLabel": "国内OTA・旅行会社",
       "companies": true,
-      "id": "ota-220",
+      "id": "ota-251",
       "headline": "skyticketのアドベンチャー、韓国のOTA「TIDESQUARE」（年間の販売額約800億円、会員約470万人）を12/1付で全株取得し子会社化　インドの「Ottila」も2027年1月に取得し、グループの販売規模は約1,800億円に",
       "body": "・TIDESQUAREは2009年設立、航空券中心のOTA（ツアービス、カード会員向けPRIVIA旅行、法人出張）。国際線では日本路線が販売額の約27%で最大。取得額は30億ウォン（約3.57億円）で、12月中に70億ウォン（約8.34億円）を増資する。2025年12月期は売上高38.5億円・営業損失18.8億円（アドベンチャー開示 12/1）。\n・Ottilaは代理店6,200社超に売るB2B卸で、取得額は1,273万ドル（約20.3億円）（PR TIMES 12/1）。\n・韓国の会員に、アドベンチャーの国内航空券・宿泊・レンタカーを売る計画。",
       "note": "韓国は訪日の最大市場で、国内OTAが韓国の販売網を直接持つことになる。ホテルとは、韓国向けにどのOTAへ料金と在庫を出しているか、Trip.com（韓国でも販売）にも同じ水準で出してもらえるかを話せる。",
@@ -263,19 +203,98 @@
       "noteLabel": "実務メモ",
       "feed": "ota",
       "feedLabel": "海外OTA",
-      "category": "🤝 B2B・卸",
-      "categoryLabel": "B2B・卸",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
       "theme": "overseas",
       "themeLabel": "海外OTA",
       "companies": true,
-      "id": "ota-221",
-      "headline": "Expedia Group B2B、2026年にEMEA・APACで新規パートナー約100社（12/1発表）　日本ではKabu & Peace（東京）がRapid Lodging APIでホテル予約を開始　7〜9月のAPACの検索は前期比＋30%・前年比＋25%",
-      "body": "・航空会社・法人出張・ツアー会社・一般向けアプリなどが、Expediaの技術で自社の顧客にホテルを売る。事例はTourlane（独）、On the Beach（英）、WeWard（仏、ホワイトラベル）、FlyAkeed（サウジ）など。easyJet、National Australia Bank、trivagoも稼働した。\n・APACはExpedia全地域で検索の伸びが最も大きかった。EMEAは前期比＋15%。2027年は体験（Rapid Activities API）とレンタカー（Rapid Car API）も一般提供する。",
-      "note": "Expediaに出した料金と在庫は、Expedia本体以外の会員サービスやアプリにも卸される。料金がどこに出ているか分からない、パリティが崩れているというホテルの悩みには、B2B配信の流れとして説明できる。Booking Holdingsも1月にB2B新組織を始める（既報）。",
+      "id": "ota-219",
+      "headline": "Trip.com Group 2026年Q3決算（12/1米国時間発表）：純売上193億元（+5%）、宿泊予約収入85億元（+6%）。国際プラットフォームの取扱高は約+50%、インバウンド予約は「高い2桁」成長",
+      "body": "・Trip.com Groupが12/1（米国東部17:00＝日本時間12/2 7:00）に発表。\n・純売上193億元（29億ドル、前年比+5%・前期比+23%）。\n・部門別は宿泊予約85億元（+6%）、交通チケット62億元（−1%）、パッケージツアー18億元（+14%）、法人旅行8.22億元（+9%）。\n・販売・マーケティング費46億元（+11%、売上比24%）。\n・調整後EBITDA 63億元（前年並み）、純利益49億元（前年は投資の一部売却益で199億元、前期はSAMR独禁法制裁金で赤字）。\n・Non-GAAP 1株利益1.32ドルで市場予想を0.09ドル上回った（Seeking Alpha）。\n・James Liang会長は「インバウンドはグローバル化の重要な一部」、Jane Sun CEOは「インバウンドの勢いが続いた」とコメント。\n・電話会議は日本時間12/2 9:00（香港8:00）、investors.trip.comでWebcast・録音公開。",
+      "note": "・ホテル向けには「国際プラットフォーム取扱高 約+50%」「インバウンド予約 高い2桁成長」が使える公式の数字。中国本土からの訪日減が続くなか、海外向けプラットフォームとインバウンド事業は伸びている根拠として提示できる（市場別の内訳は資料に記載なし）。日本単体の数字は決算資料に記載なし。電話会議（9:00〜）で日本・インバウンドへの言及があれば追って確認。販促費+11%は露出・キャンペーン投資継続のシグナル。",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-reports-unaudited-third-quarter-of-2026-financial-results-302953772.html",
+          "label": "prnewswire.com"
+        },
+        {
+          "url": "https://investors.trip.com/financial-information/quarterly-results/",
+          "label": "investors.trip.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "categoryLabel": "Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-220",
+      "headline": "Expedia Group B2B、2026年にEMEA・APACで新規パートナー約100社。日本ではKabu & Peace（東京）がRapid Lodging APIでホテル予約を開始。Q3のAPAC検索は前期比+30%・前年比+25%",
+      "body": "・Expedia Group B2Bが12/1に発表。\n・航空会社、法人旅行プラットフォーム、ツアーオペレーター、一般向けアプリなどがExpediaの技術で自社顧客にホテル等を販売。\n・主な事例はTourlane（独）、On the Beach（英）、WeWard（仏、ホワイトラベル）、Capital Holidays Europe（Peakwork経由）、FlyAkeed（サウジ）、Kabu & Peace（日本、会員制・生活インフラ関連事業）。\n・同社の検索データでは、Q3 2026のAPACが全地域で最も伸び（前期比+30%、前年比+25%）、EMEAは前期比+15%。\n・2027年はRapid Activities API・Rapid Car APIの一般提供も予定。\n・年内にはeasyJet、National Australia Bank、trivagoも稼働。",
+      "note": "・Expediaと契約するホテルの在庫は、Expedia本体以外の第三者サイト（日本の会員サービス等を含む）にも卸される。料金がどこに出ているかの把握（パリティ崩れの原因）として、B2B配信の話題で触れる。Booking Partner Division（2027/1始動、既報）と並び、大手OTAのB2B強化が続いている。",
       "sources": [
         {
           "url": "https://ir.expediagroup.com/news-and-events/news/news-details/2026/Expedia-Group-B2B-Continues-Global-Expansion-Across-EMEA-and-APAC-in-2026/default.aspx",
           "label": "ir.expediagroup.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-359",
+      "flightTags": [
+        "新規"
+      ],
+      "headline": "トリニティ航空（旧ティーウェイ航空）が羽田＝釜山線を12/18開設、1日1往復。同社初の羽田乗り入れで、同路線の運航は同社のみ",
+      "body": "・TRAICY（12/1）。\n・機材はボーイング737-800。\n・ダイヤはTW274 羽田5:00発→釜山7:30着、TW237 釜山22:10発→羽田0:30着（翌日）。\n・所要時間は羽田発2時間30分、釜山発2時間40分。",
+      "note": "・韓国からの東京向け座席が増える（深夜着・早朝発のダイヤ）。羽田アクセスのよい城南・品川・蒲田エリアのホテルには、深夜着の韓国客を想定したアーリー／レイトの販売や、Trip.comでの韓国市場向け露出の材料に。",
+      "sources": [
+        {
+          "url": "https://www.mapion.co.jp/news/local/traicy-20261201392283-all/",
+          "label": "mapion.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-221",
+      "headline": "Minor Hotels（アナンタラ、NH等12ブランド）がChatGPT内アプリを開始（HyperGuest提供）。リアルタイムの料金・空室を表示。米国のChatGPT旅行広告ではExpediaがホテル50社合計の約5倍の表示回数",
+      "body": "・The Hotelier Times（12/1）。\n・Minor Hotelsは12/1、ChatGPT内で目的地・日程・人数や旅の内容から検索できるアプリを発表し、アジア・中東・アフリカ・欧米でChatGPT広告も実施していると説明。\n・同記事は、AirOpsの米国ChatGPT広告サンプル（10/16〜30）でExpediaが8,241回中3,039回（約37%、既報）、ホテル50社合計は602回と紹介。\n・表示回数の比較で、費用や予約数ではない点に注意。\n・別の検証では、高級旅行の質問への回答59件中43件がホテル公式サイトを引用。",
+      "note": "・AIの回答はホテル公式サイトやOTA掲載内容を読んで作られる。OTAの施設ページ（写真・設備・ポリシー）を充実させる提案の裏付けに。日本での同様の動きは未確認。",
+      "sources": [
+        {
+          "url": "https://hoteliertimes.com/expedia-chatgpt-hotel-ads-5-to-1/",
+          "label": "hoteliertimes.com"
         }
       ]
     },
@@ -293,13 +312,169 @@
       "themeLabel": "海外OTA",
       "companies": true,
       "id": "ota-222",
-      "headline": "Airbnb、日本の冬の旅行トレンド（11/30発表）：12月〜2月の国内旅行予約の40%超を大人3人以上のグループが占め、旅行者タイプで最多　自宅に近い旅先・1〜2泊の短いグループ旅行が増加",
-      "body": "・Z世代グループの検索は、伊東市が80%以上、淡路市が50%以上、別府市が30%以上増えた。\n・年末年始（12/19〜1/3）のグループ旅行の検索は、伊東市70%以上、淡路市50%以上、高島市・白浜町が各40%以上の伸び。那須塩原市・松江市・安曇野市なども伸びている（Airbnb ニュースルーム）。",
-      "note": "グループ・短泊の需要は、一棟貸しや大部屋でAirbnbと取り合いになる。ホテルとは、3人以上で泊まれる部屋やコネクティングの在庫をOTAで見つけやすくしておく話ができる。東京の数字は出ていない。",
+      "headline": "Airbnb日本の冬トレンド（11/30）：12月〜2月チェックインの国内旅行予約の40%超を大人3人以上のグループが占める。自宅に近い旅先・1〜2泊が増加",
+      "body": "・Airbnbが11/30に日本向けに発表（米国11/12公開の抄訳がベース、7〜9月予約の社内データ）。\n・Z世代グループの検索は伊東市+80%以上、淡路市+50%以上、別府市+30%以上。\n・年末年始（12/19〜1/3）のグループ検索は伊東市+70%以上、淡路市+50%以上、高島市・白浜町+40%以上。\n・那須塩原市（Z世代+90%以上）、松江市・安曇野市（+80%以上）も伸びた。\n・「今すぐ予約、後から払い」も案内。",
+      "note": "・国内グループ・短泊需要は一棟貸しや大部屋がAirbnbと競う領域。ファミリー・コネクティングの在庫をOTAで見つけやすくする提案の参考に（東京の数字は記載なし）。",
       "sources": [
         {
           "url": "https://news.airbnb.com/ja/year-end-travel-trend-2026",
           "label": "news.airbnb.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-360",
+      "headline": "COCOSHUKU上野新御徒町が12/4開業。全室キッチン付き・最大7名のアパートメントホテル（台東区小島）",
+      "body": "・COCOSHUKU公式（12/1）。\n・所在地は東京都台東区小島2-7-11。\n・観光・中長期滞在・家族やグループ向け。\n・運営管理はアドバンス・シティ・プランニング。\n・同ブランドは赤坂Premium、新宿花園、浅草蔵前、中野も展開。\n・客室数は告知に記載なし。",
+      "note": "・上野・浅草エリアの大人数向け新規在庫。新規獲得の候補に（未契約なら早めに接触）。",
+      "sources": [
+        {
+          "url": "https://cocoshuku.com/2026/12/ueno-shinokachimachi/",
+          "label": "cocoshuku.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dateLabel": "12/2（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-361",
+      "headline": "弘前市の宿泊税（1人1泊200円）が導入から1年。大きな混乱の報告はなく、案内板・トイレ洋式化・冬の誘客やシンガポールでのPRに充当",
+      "body": "・日テレNEWS（12/1）。\n・弘前市は2025/12/1に東北で初めて宿泊税を導入し、年間60万人から1.2億円の税収を見込む。\n・市観光課は「導入後の大きな混乱やトラブルの報告は特に受けていない」。\n・使途は観光館の案内板、りんご公園トイレの洋式化、LUUPの実証、植物園のキャッシュレス化、冬の食イベント、シンガポールでのPRなど。\n・宿泊事業者側からは使途の明確化と官民連携を求める声。\n・県内では大鰐町も検討を本格化。",
+      "note": "・宿泊税の導入後、需要に悪影響が出ていない事例の一つ（11/16の日経の31市調査と同じ傾向）。東京の2027/4からの3%定率化を気にするホテルへの参考情報。",
+      "sources": [
+        {
+          "url": "https://news.ntv.co.jp/category/society/ra971fcf8f246a41bb9bd6edf195685ab6",
+          "label": "news.ntv.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-404",
+      "headline": "観光庁 宿泊旅行統計（11/30公表）：9月の東京都の外国人延べ宿泊者数は377.8万人泊で前年同月比−16.2%（全国−10.7%）。10月（第1次速報）は全国の外国人1,627万人泊（−3.5%）、稼働率66.1%",
+      "body": "・観光庁が11/30に2026年10月第1次速報・9月第2次速報を公表。\n・9月（第2次）：全国の延べ宿泊者数5,236万人泊（−3.5%）、外国人1,147万人泊（−10.7%、第1次の−9.2%から下方改定）。\n・三大都市圏の外国人は−12.2%、地方部は−7.3%。\n・東京都は延べ724.2万人泊（−16.8%）、うち外国人377.8万人泊（−16.2%、外国人比率52.2%）。\n・東京都の客室稼働率は75.8%（全国1位、前年差−0.7pt）で、ビジネスホテル82.1%、シティホテル75.8%。\n・国籍別（全国）は台湾162万人泊（+15.3%）、韓国143万人泊（+24.7%）、中国128.1万人泊（−38.0%）、米国103.6万人泊（−11.9%）。\n・10月（第1次）：延べ5,684万人泊（−4.8%）、日本人4,057万人泊（−5.4%）、外国人1,627万人泊（−3.5%）、稼働率66.1%。\n・2026年1月分から層化基準が変わり、前年比に見直しの影響が含まれる可能性があると観光庁は注記。",
+      "note": "・東京の外国人泊数は全国より落ち込みが大きく、中国減を台湾・韓国が埋めきれていない。一方で東京の稼働率は全国1位を維持しており、「稼働は保てているが外国人比率・単価の構成が変わっている」という前提で、担当ホテルの国籍構成とTrip.com経由の台湾・韓国・欧米送客の打ち手を話す材料に。 ・10月は外国人−3.5%まで縮小（第1次速報。都道府県別・国籍別は第2次速報で公表）。",
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/kankocho/news02_00107.html",
+          "label": "mlit.go.jp"
+        },
+        {
+          "url": "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html",
+          "label": "mlit.go.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-405",
+      "headline": "熊本県「熊本ふっこう応援割」第2弾を12/1から準備が整った事業者ごとに順次販売。2027/1/4チェックイン〜2/22チェックアウト、最大60%・1泊上限2万円。訪日客も対象で、県公式OTA一覧にTrip.comも掲載",
+      "body": "・熊本県が11/27に発表（トラベルWatch）。\n・割引上限は宿泊単体・交通付き1泊2万円、交通付き2泊以上3万円、2県以上の周遊型3万5,000円。\n・予算がなくなり次第終了。\n・国内旅行者だけでなく海外からの訪日旅行者も対象。\n・販売経路は宿泊施設への直接予約・旅行会社・OTAの3種類で、事業者名は特設サイトで順次公開。\n・県公式のOTA一覧には株式会社Trip.com International Travel Japanが掲載されているが、各社の第2弾の販売開始日時は12/1朝時点で個別には未発表（第三者サイトの11/30夜の確認では一覧の掲載各社とも「販売前」）。\n・九州の他県では、じゃらんnetが福岡県の第2期を12/1 10:00から予約受付と案内（第三者サイトの整理）。",
+      "note": "・訪日客も対象の補助で、Trip.comで販売できれば海外送客に効く。九州の施設と取引がある場合は、第2弾の対象プラン登録・在庫の準備状況を確認したい（東京エリアの施設は対象外）。 ・第1弾は楽天・じゃらんで予算到達が早かった。販売開始の早さが取扱量を左右するため、開始日時は県公式・各社公式で確認。",
+      "sources": [
+        {
+          "url": "https://travel.watch.impress.co.jp/docs/news/2160094.html",
+          "label": "travel.watch.impress.co.jp"
+        },
+        {
+          "url": "https://kumamoto-ouenwari.com/ota-list.html",
+          "label": "kumamoto-ouenwari.com"
+        },
+        {
+          "url": "https://chikatabi.com/kyushu-ouenwari",
+          "label": "chikatabi.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-249",
+      "headline": "Trip.comの空室・料金ボタンを温泉情報サイト「温泉ナビ」が約860軒の宿ページに追加（11/26）。楽天トラベル・じゃらんnetに加えて表示、対象は順次拡大",
+      "body": "・温泉ナビのお知らせ（11/26）。\n・宿のページで楽天トラベル・じゃらんnetに加えてTrip.comの空室・料金も確認できるようにした。\n・口コミの多い宿を中心に約860軒に表示し、対象の宿は順に増やす。\n・予約サイトによってプラン・料金・ポイントが違うことがあると案内。",
+      "note": "・国内メディア経由でTrip.comが楽天・じゃらんと並べて比較表示される露出の例。温泉旅館との打合せでは、比較表示されるため料金・プランの見え方（他OTAとの差）を整えておく必要がある点を伝えられる。",
+      "sources": [
+        {
+          "url": "https://www.onsen-navi.net/news/2026-11-tripcom/",
+          "label": "onsen-navi.net"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dateLabel": "12/1（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-250",
+      "headline": "Tripadvisor 取締役会が買収防衛策（ポイズンピル、発動基準10%、2027/11/29まで）を導入。Pale Fire Capitalが8.7%保有、CEOは2027/2/16、CFOは12/31に退任",
+      "body": "・Skift（11/30）。\n・チェコの投資会社Pale Fire Capitalの大量保有開示から2週間足らずで、取締役会の承認なく10%以上を取得すると発動する1年間の株主権利計画を採用。\n・Starboard Value（約9%保有・取締役10席中4席）は会社売却を求めている。\n・戦略的選択肢の検討が続き、TheForkは11/1にAmerican Expressへ7億ドルで売却済み。\n・第3四半期の売上高は−11%の4.364億ドル、ホテル・その他部門で3.695億ドルののれん減損。",
+      "note": "・メタサーチ／口コミのTripadvisorは売却も含めた再編中。ホテルのメタ広告・口コミ施策の優先度を考える際の背景情報。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/11/30/tripadvisor-moves-to-block-activist-investor-keeps-a-sale-in-play/",
+          "label": "skift.com"
         }
       ]
     },
@@ -487,6 +662,30 @@
       "noteLabel": "実務メモ",
       "feed": "industry",
       "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": true,
+      "id": "industry-403",
+      "headline": "ベルトラ 年末年始（12/25〜1/10）の国内体験予約が+10.7%・参加人数+13.3%。北海道+49.5%・京都+48.8%、観光バスツアー+42.6%、ピークは12/28〜31に分散",
+      "body": "・ベルトラ発表（11/26）。\n・11/19時点の確定予約を前年同時点と比較。\n・人気エリア1位は沖縄（+12.3%、全体の約6割）、北海道+49.5%、京都+48.8%、屋久島+20.5%で東京に代わりトップ5入り。\n・観光バスツアーは+42.6%（全体に占める割合18.4%→23.7%）、星空・ナイトツアーなど夜の体験は+79.3%。\n・1人あたり支払額は約10,200円で前年並み。\n・年末の予約は昨年の12/28集中から12/28〜31の4日間に分散し、年明けは1/9（土）からの3連休にも集まった。\n・最大9連休の日並びが背景。",
+      "note": "・日本人の年末年始は最大9連休で、出発日を分散させる「ずらし旅」の傾向。東京のホテルでは年末の連泊・年明け3連休の在庫と料金設定の確認材料に。 ・体験予約サイトのデータで、宿泊予約そのものの数値ではない点に注意。",
+      "sources": [
+        {
+          "url": "https://corp.veltra.com/press/press_jp/7848/",
+          "label": "corp.veltra.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dateLabel": "11/30（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
       "category": "✈️ 国際線",
       "categoryLabel": "国際線",
       "theme": "flights",
@@ -619,6 +818,86 @@
       "noteLabel": "実務メモ",
       "feed": "industry",
       "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-401",
+      "headline": "スマイルホテル日本橋三越前（164室）、2027年2月1日に賃借人が鴨川グランドホテルからHMJグループへ。固定賃料は年1.34億円→1.728億円、AGOP連動の変動賃料に",
+      "body": "・ジャパン・ホテル・リート投資法人の適時開示（11/25）、Innippon（11/28）。\n・現賃借人の鴨川グランドホテルと合意解約し、HMJ（ホテルマネージメントジャパン）が全株式を取得予定の会社（株式会社東京日本橋オペレーションズに商号変更予定）が新賃借人となる。\n・新契約は2027年2月1日〜2036年12月31日の定期建物賃貸借。\n・固定賃料は年1億3,400万円から1億7,280万円に上がり、変動賃料は年間AGOPが1億8,900万円を超えた場合、超過額の95%。\n・合意解約金は11億円、変更関連費用は11.2億円で、NOI（想定）は年1.7億円から3.48億円へ増える見込み。\n・日付は手続きにより変わる可能性がある。\n・ホテル名・ブランド・予約受付方法への言及はない。",
+      "note": "・東京・日本橋の取引施設で、運営会社が2027年2月に変わる見込み。HMJはSC Capital Partners系で、運営改善による収益向上が狙いと開示されている。 ・運営会社の交代時はOTA契約の名義・請求先・担当者、レート・在庫の管理方法が変わる可能性がある。2027年2月以降の宿泊分の販売条件と、新運営会社の窓口を早めに確認したい。 ・ブランド変更の有無は未発表。",
+      "sources": [
+        {
+          "url": "https://innippon.news/articles/smile-hotel-nihombashi-mitsukoshimae-operator-change/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://www.jhrth.co.jp/file/news-83c2b187be837b939c9ae9ee106482c5e2404770.pdf",
+          "label": "jhrth.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-402",
+      "headline": "渋谷エクセルホテル東急（408室）、最上階25階を全面改装し「SHIBUYA PANORAMA」を11/30開業。プレミアフロア宿泊者専用ラウンジを新設",
+      "body": "・東急ホテルズ発表（11/27）。\n・2000年の開業以来のレストランフロアを全面改装し、フレンチビストロ「ビストロ ア ビエント」（104席）、8席の「鮨割烹 しゅんさい」、プレミアフロア（20〜24階）宿泊者専用の「PREMIER LOUNGE PANORAMA」（52席）を設ける。\n・ラウンジでは朝食、ティータイム、カクテルタイムにビュッフェ形式で飲食を提供。\n・21時からは2店の料理を合わせて出す「CROSSING TIME」を始める。",
+      "note": "・プレミアフロア向けのラウンジ新設で、上位客室の付加価値が上がる。OTAでのラウンジ付き客室・プランの掲載内容（特典表記・写真）の更新を提案できる。 ・渋谷の競合施設との比較材料にも。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000004381.000005113.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-248",
+      "headline": "ミキ・ツーリスト、高松市に「四国デスティネーションHub」を開設。欧米豪の富裕層向けに四国の体験商品を開発し、欧州の旅行会社・国内DMCに販売",
+      "body": "・トラベルボイス（11/27）、同社発表。\n・同社にとって四国初のインバウンド推進拠点。\n・四国4県のDMO・自治体・地域事業者と連携し、欧米豪を中心とした知的富裕層・文化体験志向の旅行者向けに高付加価値・体験型プログラムを共同開発する。\n・多言語ガイドの確保、地域交通の接続、宿泊環境の最適化、急病・災害時の安全管理体制も整える。\n・欧州の営業拠点を通じて欧州の旅行会社とのネットワークを強め、国内のインバウンド取扱旅行会社（DMC）と協業して販売網を築く。",
+      "note": "・ランドオペレーターが地方の受け入れ体制づくりに拠点を置く動き。欧米豪の団体・FITのB2B手配は東京の宿泊と組み合わせて流れることが多く、欧米豪比率を上げたい施設との話題に。 ・ホテル契約への直接の影響はない。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261127-160923",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000010.000062942.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "dateLabel": "11/29（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
       "id": "industry-351",
       "category": "✈️ 国際線",
       "categoryLabel": "国際線",
@@ -732,6 +1011,54 @@
         {
           "url": "https://www.cnnindonesia.com/ekonomi/20261128084630-625-1432588/gandeng-tripcom-injourney-promosikan-pariwisata-ri-ke-pasar-global",
           "label": "cnnindonesia.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "11/28（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-399",
+      "headline": "浦安市、宿泊税条例案を市議会に提出。市税1人1泊50円＋千葉県150円で計200円、免税点なし。施行は公布から2年以内に規則で決定（目標2028年9月）",
+      "body": "・浦安ぽーたる（11/27）。\n・浦安市は11/27、市内のホテル・旅館・民泊などの宿泊者に課す宿泊税条例案（議案第7号）を市議会に提出。\n・市税は1人1泊50円で、千葉県の条例案（150円、11/20提出・既報）と合わせ、両方の対象となる宿泊は1人1泊200円。\n・宿泊料金にかかわらず一律で免税点はなし。\n・学校行事などの宿泊は免除。\n・施行日は附則で公布から2年以内に市規則で定めるとし、制度案の目標2028年9月は確定した徴収開始日ではない。\n・市内の宿泊者は年間約800万人。\n・税収は受け入れ環境の整備、観光マーケティング、観光DXなどに充てる方針。",
+      "note": "・舞浜・新浦安の取引施設（東京ディズニーリゾート周辺）は、県と市で計200円の負担になる見込み。OTA上の宿泊税の表示・徴収設定の準備時期として、2028年秋前後を目安に共有できる。 ・一律定額のため、低単価の施設ほど料金に占める割合が大きい点は施設側の関心事になりやすい。正式な開始日は未確定。",
+      "sources": [
+        {
+          "url": "https://urayasu-portal.com/posts/urayasu-accommodation-tax-plan-2026/",
+          "label": "urayasu-portal.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "dateLabel": "11/28（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-400",
+      "headline": "志摩市、宿泊税条例案を12/2開会の市議会へ。素泊まり5,000円以上5万円未満は200円、5万円以上は1,000円、5,000円未満は課税せず。2028年度施行目標",
+      "body": "・読売新聞（11/27）。\n・三重県志摩市の橋爪政吉市長は11/26の会見で、宿泊税条例案を12/2開会の市議会に提出する考えを示した。\n・課税額は素泊まり料金5,000円以上5万円未満で200円、5万円以上で1,000円、5,000円未満は非課税。\n・修学旅行などは免除。\n・年間約2億6,500万円の税収を見込み、宿泊事業者には納付額の3%の報奨金と3%の協力金を交付する。\n・2028年度の施行を目指す。\n・県内では鳥羽市が導入済みで、伊勢市も12月議会に条例案を提出予定（既報）。",
+      "note": "・伊勢志摩エリアでは鳥羽・伊勢・志摩と、市ごとに税額の段階が異なる制度が並ぶ。同エリアの取引施設には、OTA上の設定（料金帯ごとの税額）の確認ポイントとして案内できる。 ・東京の施設への直接の影響はない。",
+      "sources": [
+        {
+          "url": "https://www.yomiuri.co.jp/local/chubu/news/20261127-GYTNT00042/",
+          "label": "yomiuri.co.jp"
         }
       ]
     },
@@ -885,6 +1212,30 @@
       "weekday": "金",
       "highlight": false,
       "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Airbnb",
+      "categoryLabel": "Airbnb",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-247",
+      "headline": "Airbnb CTO、外部AIエージェントからの予約について「明確にブロックする計画も、ブロックしないと決めた計画もない」。利用者の信頼を優先し、自社エージェントを開発中",
+      "body": "・Axios（11/25）のインタビュー。\n・元Metaの生成AI責任者で、AirbnbのCTOを務めるアフマド・アル＝ダーレ氏は、AIエージェントが消費者に代わって予約する時代に外部のエージェントをAirbnbに接続させるかを問われ、明確にブロックする計画も、ブロックしないと決めた計画もまだないと回答。\n・利用者の信頼と安全は犠牲にしないとし、AIによる旅行予約で勝つのは顧客から信頼される企業だと述べた。\n・記事は、チェスキーCEOが前回決算で「AIエージェント経由の予約はごくわずか」と述べたことや、旅行中も利用者を支える自社エージェントを開発していることも伝えた。",
+      "note": "・大手OTAではAI経由の予約はまだ小さい（Booking.comはAI経由が1%未満と既報）一方、外部AIへの在庫の開放には慎重な姿勢が続いている。 ・ホテルとの打合せでは、AI経由の流入は当面小さく、OTA上の露出と料金競争力が引き続き中心、と整理する材料に。",
+      "sources": [
+        {
+          "url": "https://www.axios.com/2026/11/25/airbnb-cto-ahmad-al-dahle-ai",
+          "label": "axios.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "dateLabel": "11/27（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
       "feed": "industry",
       "feedLabel": "旅行業界",
       "id": "industry-345",
@@ -1004,6 +1355,134 @@
         {
           "url": "https://en.traicy.com/posts/2026112442662/",
           "label": "en.traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "11/26（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": true,
+      "id": "industry-396",
+      "headline": "サイトコントローラー「TEMAIRAZU（手間いらず）」が不正アクセスの最終報告。対象者は最大445万人から約100万人に修正し、一部施設の管理画面ログイン情報が取得されたおそれも判明",
+      "body": "・日本経済新聞（11/20）・川嶋Blog（11/25）。\n・手間いらず株式会社は11/20、外部専門機関の調査結果として最終報告を公表した。\n・個人情報が閲覧・取得された可能性がある対象者は、判明当初の最大約445万人から最大約100万人程度に修正（実際に流出したと確定したわけではない）。\n・対象になり得る情報は予約者の氏名・電話番号・メールアドレス・宿泊施設名・宿泊日・宿泊料金など。\n・クレジットカード情報とOTAのログイン情報は同社が保有していないと説明。\n・一方で、一部の宿泊施設では管理画面のログイン認証情報が取得されたおそれがあり、同社は該当施設への個別連絡と、パスワード変更・認証情報の無効化を完了したとしている。\n・8/26に外部からのアクセス試行、9/21に侵入、9/28にサーバーを隔離。\n・管理者権限の取得や不正プログラムの設置は確認されなかった。",
+      "note": "・手間いらず利用施設には、同社からの個別通知の有無、管理画面アカウントの棚卸し、パスワード変更と追加認証の設定を改めて確認するよう案内できる。 ・管理画面はOTA各社の料金・在庫につながるため、身に覚えのない料金・在庫・連携設定の変更がないかもあわせて確認を勧めたい。 ・予約確認や支払いを装ってゲストを偽サイトに誘導するメッセージには引き続き注意。最大445万人の当初発表は既報、今回は最終報告による修正。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUC209EB0Q6A121C2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://kawashimablog.com/archives/66088",
+          "label": "kawashimablog.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "11/26（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-245",
+      "headline": "Booking Partner DivisionのCEOが、ホテル側が自社料金の配信先を確認し、販売先を承認・除外できる仕組みを説明。大手チェーンにはテスト予約での監視も",
+      "body": "・WiT（11/25）のインタビュー。\n・Booking Holdingsの新しいB2B部門「Booking Partner Division」（Booking.comの提携部門とAgodaのRocket Travelを統合）は約1,000人・約4万の取引先、ニューヨーク本社とアムステルダム・バンコクの3拠点体制。\n・商品はAPI、在庫接続、ホワイトレーベル、金融機関・ポイントプログラム向け提携、自社サイトへの送客など。\n・CEOのオムリ・モルゲンシュテルン氏（Agoda CEOを兼任）は、ホテルが「自社の料金がどこへ流れ、誰が売り、条件が守られているか」を気にしていることを認め、原則は「透明性とコントロール」だと説明。\n・システムでホテルにどの販売先が料金を受け取っているかを見せ、販売先ごとに承認・除外できるようにする。\n・大手チェーンにはテスト予約による監視も行う。\n・ただし、仲介業者を何層も経由する場合まで完全に見えるとは約束しなかった。",
+      "note": "・B2B経由の料金流出（ホールセール料金の一般販売）を気にするホテルには、Booking側も配信先の可視化と承認・除外の機能を打ち出している、と話題にできる。 ・日本の契約で同じ機能がいつ・どの範囲で使えるかは未確認。Pricelineは部門に含まれない（既報）。 ・Trip.comとしては、B2B配信の透明性やパリティ管理について当社の説明を準備しておくとよい。",
+      "sources": [
+        {
+          "url": "https://www.webintravel.com/bookings-b2b-bet-omri-morgenshtern-on-building-a-new-division-the-ai-brain-and-why-all-roads-could-lead-to-booking/",
+          "label": "webintravel.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "11/26（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-397",
+      "headline": "岡山市、宿泊税を2027年10月1日に導入する方針を表明。関連経費を含む補正予算案を11/30開会の市議会に提出",
+      "body": "・山陽新聞（11/25）。\n・岡山市は11/25、市内のホテル・旅館の宿泊者に課す宿泊税を2027年10月1日に導入する方針を明らかにした。\n・関連経費などを盛り込んだ3億9,400万円の2026年度一般会計補正予算案を、11/30開会の市議会に提出する。\n・条例は2026年9月17日に可決済みで、税額は一律200円（免税点・課税免除なし）と、市の説明会資料に基づく宿泊事業者向けまとめ（Retra、11/20時点）が整理している。",
+      "note": "・岡山市の条例可決（一律200円）は既報。今回は導入日が2027年10月1日と示された進展。 ・岡山市内の取引施設には、2027年10月以降の宿泊分についてOTA上の宿泊税設定と、事前予約分の扱いの準備を案内できる。 ・総務大臣の同意状況は記事の無料部分では未確認。",
+      "sources": [
+        {
+          "url": "https://www.sanyonews.jp/article/2026951",
+          "label": "sanyonews.jp"
+        },
+        {
+          "url": "https://retra.jp/blog/accommodation-tax",
+          "label": "retra.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "11/26（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-246",
+      "headline": "スペインでBooking.comへの損害賠償請求が始動。法律事務所がパリティ条項による損害の証拠開示をバルセロナの裁判所に申請、2027年春に1,000超のホテルで3億ユーロ超の集団訴訟を予定",
+      "body": "・Cinco Días（11/25）。\n・法律事務所Eskariamは、バルセロナの商事裁判所にBooking.comに対する証拠開示を申請した。\n・ホテルの表示順位の仕組み、過去の内部指標、予約・手数料データなど13項目の開示を求める。\n・根拠は、価格パリティ条項に関する欧州司法裁判所の2024年9月の判決と、スペイン競争当局（CNMC）が2024年7月に科した4億1,350万ユーロの制裁金。\n・第2段階として、2027年春に1,000超のホテルを代表して3億ユーロ超の集団訴訟を起こす予定。\n・スペインホテル連盟（CEHAT）が選んだ別の法律事務所も、1,400社を集めて2027年の提訴を準備中。",
+      "note": "・EU（スペイン）の競争法に基づく動きで、日本の契約には直接適用されない。 ・パリティ条項をめぐる海外の訴訟の例として、ホテルからパリティについて聞かれたときの背景知識程度。",
+      "sources": [
+        {
+          "url": "https://cincodias.elpais.com/companias/2026-11-25/eskariam-arranca-la-batalla-judicial-contra-booking-y-ultima-una-demanda-colectiva-de-1000-hoteles-por-300-millones.html/",
+          "label": "cincodias.elpais.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "dateLabel": "11/26（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-398",
+      "headline": "東急、訪日客向け周遊パス「SHIBUYA PASS」を11/25から本格展開。36事業者・44施設が参画し、観光案内所での対面販売も開始",
+      "body": "・東急・渋谷区観光協会（11/18発表）。\n・2024〜25年度の実証実験（50か国の旅行者が利用）を経て本格展開。\n・ポイント制をやめ、「体験」「ライト体験」「グルメ」「ショッピング」の利用券を組み合わせる3プランに刷新。\n・東急グループ以外の事業者・商業施設との連携を強め、購入者向けの優待・クーポンも始める。\n・Web販売に加え、観光案内所WANDER COMPASS SHIBUYAでの対面販売、多言語対応と決済手段の拡充を行う。",
+      "note": "・渋谷エリアの取引施設には、訪日客向けの館内案内やフロントでの紹介材料として使える。 ・宿泊とのセット販売やOTAでの取り扱いは発表では未確認。",
+      "sources": [
+        {
+          "url": "https://www.tokyu.co.jp/company/news/detail/62546.html",
+          "label": "tokyu.co.jp"
         }
       ]
     },
@@ -1177,6 +1656,82 @@
       "weekday": "水",
       "highlight": false,
       "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-244",
+      "headline": "Googleがホテル広告を検索広告に統合。単独のホテルキャンペーンは2027年上半期に「Search campaigns for Travel」へ自動移行し、%型の入札（客室料金連動）が廃止に",
+      "body": "・Skift（11/24 16:53 ET、日本時間11/25早朝）。\n・Googleは単独の「ホテル広告」キャンペーンを廃止し、有料の予約リンクを通常の検索広告の仕組みに統合する。\n・Googleの移行ガイドでは、ホテルキャンペーンは2027年上半期に「Search campaigns for Travel」へ自動変換（ターゲティング・入札・予算設定は引き継ぎ、早めの手動移行も可）。\n・拡張CPCと%型CPC入札はなくなり、各施設の直近30日の平均クリック単価をもとにした手動入札にリセットされる。\n・旅行プロモーション広告はカルーセルのカード1枚ごとにインプレッションを数える方式になり、過去の実績データは旧キャンペーンに残るため、2027年と2026年の比較には計測方法の変化が混ざる。\n・Google広報は「変わるのは広告の買い方だけで、無料の予約リンクは変わらない」と説明。\n・消費者にはGoogleホテル検索とGoogle検索の両方で引き続き広告が表示される。\n・Adchieveのルドルフ・デッカー氏は、繁閑で料金差が大きいホテルほど%型入札の廃止が痛いと指摘。",
+      "note": "・11/21配信の「2026年第4四半期から移行」というGoogleヘルプの記述に対し、今回のSkift記事は移行ガイドを根拠に「2027年上半期に自動変換」としている。時期は各広告アカウントの通知で確認が必要。 ・Googleホテル広告を自社運用（または代理店経由で運用）しているホテルには、%型入札から固定CPCに変わることで繁忙期・閑散期の入札調整が必要になる点、2027年以降は前年比較の数字が単純に比べられない点を伝える。 ・無料の予約リンク（直販・OTAとも）は変わらないとGoogleは説明。日本のアカウントでの移行時期は未確認。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/11/24/google-folds-hotel-ads-into-search-upending-how-properties-bid-and-measure/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "11/25（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-394",
+      "headline": "三重県伊勢市、宿泊税を料金に応じ200〜800円の段階的定額制で来秋にも導入する方針。5,000円未満は課税せず、事業者に計6%を交付",
+      "body": "・読売新聞（11/25）。\n・伊勢市は11/24の市議会産業建設委員会で方針を示した。\n・当初は一律200円を検討していたが、宿泊事業者らの意向を受けて段階的定額制に変更。\n・素泊まり料金5,000円以上2万円未満は200円、2万円以上4万円未満は400円、4万円以上は800円、5,000円未満は課税しない。\n・税収は年約2億円の見込み。\n・徴収・納付する宿泊事業者には報償金として納付額の3%、観光振興への協力金として3%を交付。\n・レジ改修や事務の電子化には最高50万円の補助金も設ける。\n・12/7開会の市議会に条例案を提出し、総務省の同意を得て来年秋の施行を目指す。\n・県内では鳥羽市が導入済みで、志摩市も12月議会に条例案を提出予定。",
+      "note": "・伊勢志摩エリアの取引施設には、2027年秋以降のOTA上の宿泊税設定（料金帯で税額が変わる）と税込/税別表示の準備を早めに案内できる。 ・料金帯の境目（2万円・4万円）付近のプランは、税額が倍になる点に注意。 ・条例案の議会提出前で、施行日・税額は確定していない。",
+      "sources": [
+        {
+          "url": "https://www.yomiuri.co.jp/local/mie/news/20261124-GYTNT00144/",
+          "label": "yomiuri.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "11/25（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-395",
+      "headline": "和歌山県の観光審議会が宿泊税「1人1泊200円」の報告書を知事に提出。知事は「導入する方向で検討」、2028年度以降の導入を目指す",
+      "body": "・朝日新聞（11/25）・テレビ和歌山（11/24）。\n・県観光審議会は11/24、ホテル・旅館・民泊の宿泊者から一律200円を徴収する宿泊税の制度案をまとめた報告書を宮崎泉知事に提出。\n・免税点は設けず、修学旅行など学校行事の児童・生徒と引率者は免除。\n・2025年の延べ宿泊者数（約547万人）で計算すると約11億円の税収。\n・使途は観光資源の魅力向上、情報発信、二次交通を含む受け入れ環境整備、人材確保など。\n・知事は「導入する方向で検討したい」と述べ、県は令和10年度（2028年度）以降の導入を目指す。\n・県内では白浜町が2027年3月1日から200〜1,000円の宿泊税を導入予定で、那智勝浦町も県と同時期の導入を検討。",
+      "note": "・一律200円の案自体は11/15に既報（検討部会で了承）。今回は審議会から知事への正式な報告と、知事の導入方針表明という進展。 ・白浜町は町税と県税が重なる可能性がある。二重課税の調整方法は記事では未確認。",
+      "sources": [
+        {
+          "url": "https://www.asahi.com/articles/ASVCS34QYVCSPXLB005M.html",
+          "label": "asahi.com"
+        },
+        {
+          "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89076",
+          "label": "tv-wakayama.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "dateLabel": "11/25（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
       "feed": "industry",
       "feedLabel": "旅行業界",
       "id": "industry-338",
@@ -1284,6 +1839,30 @@
         {
           "url": "https://www.hospitalitynet.org/news/4135675/b2b-growth-ai-booking-and-pressure-on-us-travel-close-the-phocuswright-conference-2026",
           "label": "hospitalitynet.org"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "dateLabel": "11/24（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-243",
+      "headline": "Booking出資の会員制AI「Lola」CEO、地元体験の習慣化でサブスクを正当化。在庫を持たない事業者はAIエージェント時代にリスクと発言",
+      "body": "・PhocusWire（11/23）。\n・先週のPhocuswright Conference（フォートローダーデール）で、Lola共同創業者兼CEOのスティーブ・ハフナー氏がインタビューに応じた。\n・旅行は利用頻度が低く月額課金が正当化しにくいため、Lolaは地元向け体験を軸に日常利用を狙うと説明。\n・提携先としてResX、SeatGeek、Viator、GetYourGuideを挙げ、旅行予約はBooking Holdings各ブランドのほかDuffel、Nuitée、Hertzなどを通じて提供するとしている。\n・Booking Holdingsから1億ドルの出資コミットがあり、チームは14人。\n・ハフナー氏は「在庫を実際に握っている側には、誰かがそこにたどり着く必要がある」とし、サプライから遠い事業者ほど、AIエージェントが主たる予約窓口になった場合にリスクが大きいとの見方を示した。\n・Kayak時代と同様、「できるだけ少ない人数で最大の会社を作り、自動化できるものは自動化する」とも述べた。",
+      "note": "・Lolaの会員制（Plus約10%／VIP最大15%優待）は既報（9/30配信）。今回は戦略の補足で、新たな料金や日本市場での提供開始の発表ではない。日本への展開は未確認。 ・ホテルとの打合せでは、AIエージェント経由の予約が増えた場合に、在庫・契約の所在（直販／OTA／卸）が重要になる、という話の材料になる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/technology/steve-hafner-why-lola-isnt-another-travel-subscription-phocuswright-conference-2026",
+          "label": "phocuswire.com"
         }
       ]
     },
@@ -1542,6 +2121,86 @@
       "noteLabel": "実務メモ",
       "feed": "industry",
       "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-392",
+      "headline": "千葉県、宿泊税（1人1泊150円）の条例案を11/20の県議会に提出。2028年9月導入を目指す",
+      "body": "・NHK（11/20）によると、千葉県はホテルなどの宿泊者から1人1泊150円の宿泊税を再来年に導入する条例案を県議会に提出した。\n・千葉日報（6/17）によると、知事は2028年9月からの開始を目指すと答弁しており、修学旅行などの教育旅行に加え、小中高生の部活動に伴う宿泊も課税免除とする方針。\n・条例の可決と総務大臣の同意は今後の手続き。",
+      "note": "・千葉（舞浜・幕張・成田空港周辺など）のホテルには、導入時期の見込みと、OTA上の料金表示（税込/別）やシステム設定の準備を早めに話題にできる。 ・まだ条例案の段階で、可決・施行日は未確定。",
+      "sources": [
+        {
+          "url": "https://news.web.nhk/newsweb/na/nd-20261120de79042",
+          "label": "news.web.nhk"
+        },
+        {
+          "url": "https://www.chibanippo.co.jp/articles/1629402",
+          "label": "chibanippo.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "dateLabel": "11/22（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-242",
+      "headline": "HBX Group、インドのOTA「Cleartrip」（Flipkart傘下）に海外ホテル在庫を供給する提携",
+      "body": "・PhocusWire（11/20）のニュースまとめ。\n・Cleartripはインドからの海外旅行需要の伸びを受けて海外ホテルの品ぞろえを増やす方針で、HBXがその供給を担う。\n・HBXにとっては成長市場での販売先拡大になり、取引ホテルはインドの旅行者に販売できるようになるとしている。",
+      "note": "・Hotelbeds（HBX）経由で卸しているホテルは、インド向けにも販売先が広がる可能性がある。卸売料金がどこまで出るか（パリティ管理）の確認をあわせて案内する。 ・日本のホテルへの具体的な影響は未発表。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/travel-tech-news-briefs/2026/november-20",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "dateLabel": "11/22（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-393",
+      "headline": "AIRDOも、Amadeusの旅客サービスシステムへの不正アクセスで約2,520人の予約情報が参照された可能性と発表（JAL・ANAに続く続報）",
+      "body": "・AIRDO（11/19）。\n・ANA経由で使うAmadeusのシステムへの不正アクセスにより、2025年7月25日〜2026年8月7日に予約した約2,520人の情報が参照された可能性。\n・約2,480人は氏名・予約番号・搭乗日・区間・クラス、約40人はさらに生年月日・性別・メール・電話番号など。\n・クレジットカード情報とパスワードは含まれず、二次被害は確認されていないとしている。",
+      "note": "・予約情報を使ったフィッシングへの注意喚起の材料。ホテルにも、予約確認を装ったカード情報の再入力依頼などに注意するよう案内できる。",
+      "sources": [
+        {
+          "url": "https://www.airdo.jp/news/2026/news-10716.html",
+          "label": "airdo.jp"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/354819",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "dateLabel": "11/22（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
       "id": "industry-327",
       "category": "✈️ 国際線",
       "categoryLabel": "国際線",
@@ -1686,6 +2345,162 @@
         {
           "url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-to-report-third-quarter-of-2026-financial-results-on-december-1-2026-us-time-302945070.html",
           "label": "prnewswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-238",
+      "headline": "Google、ホテル検索から「Continue on Google」でAI Mode内の予約に誘導する表示を展開中との報道。あわせてGoogle広告の「ホテルキャンペーン」は2026年第4四半期から「Search campaigns for Travel」へ移行",
+      "body": "・Search Engine Roundtable（11/19）によると、Google検索のホテル表示に「Continue on Google」ボタンが出て、AI Modeのホテル予約（Googleアカウントで予約）へ進む流れが一部で確認された。\n・Googleは8月にAI Modeでのホテル予約を追加済み。\n・X上の指摘では、ExpediaのContinue on Google料金（170ドル）のポップアップが、より安いホテル公式サイト料金（158ドル）の表示を覆っていた。\n・Googleの正式発表ではなく、展開範囲は不明。\n・別件で、Google広告のヘルプにホテルキャンペーンを2026年第4四半期からSearch campaigns for Travelへ自動移行すると追記（既存設定をもとに新キャンペーンを作成。\n・手動で先に移行も可能。\n・日付はアカウント通知で案内）。",
+      "note": "・Google上で「どのチャネルの料金が前面に出るか」が変わりつつある。直販料金が見えにくくなる例も指摘されており、メタサーチ／Googleでの料金の出方を確認するよう案内する。 ・Googleホテル広告を自社運用しているホテルには、キャンペーン移行の通知と設定の確認を勧める。 ・日本での表示・提供状況は未確認。",
+      "sources": [
+        {
+          "url": "https://www.seroundtable.com/google-hotel-continue-on-google-42568.html",
+          "label": "seroundtable.com"
+        },
+        {
+          "url": "https://www.argophilia.com/news/google-hotel-campaigns-search-campaigns-for-travel/252558/",
+          "label": "argophilia.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-390",
+      "headline": "訪日客1〜10月は3,464.3万人（前年同期比−2.5%）、中国は−54.7%。2026年は5年ぶりに年間で前年割れの可能性（朝日）。冬ダイヤの中国路線は−49%",
+      "body": "・JNTO発表（11/18）を受けた朝日新聞の報道。\n・1〜10月の中国は371.5万人（−54.7%）で、2025年12月以降11カ月連続の前年割れ。\n・韓国929.8万人（+21.4%）、台湾663.2万人（+17.7%）、米国287.4万人（+5.2%）は増加。\n・前年（2025年）の年間4,268.3万人を上回るには11・12月に各400万人以上が必要で、年間で上回るのは極めて厳しいとの見方。\n・国土交通省によると、今年の冬ダイヤの中国路線は前年同期比49%減。\n・一方、7〜9月の訪日客の消費額は2兆2,076億円（+3.2%）で同期間の過去最高。\n・観光庁長官は「通年についても大変厳しい状況」と述べた。",
+      "note": "・「人数は前年割れの可能性、消費額は過去最高ペース」。中国依存の高いホテルには、韓国・台湾・米国など伸びている市場への販売の振り向けを提案する材料。 ・冬ダイヤ（2027年3月下旬まで）は中国路線の減便が続くため、年末年始〜春節期の中国需要は低めに見積もるよう伝える。",
+      "sources": [
+        {
+          "url": "https://www.asahi.com/articles/ASVCK7W1QVCKULFA01VM.html",
+          "label": "asahi.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-239",
+      "headline": "Booking.com、ブラックフライデーセールを11/19〜12/2に開催。宿泊は最大40%オフ、対象の宿泊期間は2027年12月31日まで",
+      "body": "・シンガポールの報道（11/19）によると、Booking.comは11/19〜12/2にブラックフライデーセールを実施。\n・宿泊は世界で最大40%オフ、レンタカー最大25%オフ、アクティビティ最大20%オフ、空港送迎15%オフ、航空券の割引も。\n・宿泊・レンタカーは2027年12月31日までの旅行が対象で、無料キャンセルや後払いの選択肢も案内。",
+      "note": "・国内OTA（楽天・じゃらん等）に加え海外OTAも年末に大型セールが重なる。セール参加の割引原資はホテル負担になりやすいので、各社の条件と実効コストを比べて、Trip.comのセールと合わせて提案する。 ・宿泊期間が2027年末まで長いため、来年の販売価格を先に安く確定させることになる点に注意を促す。 ・日本向けサイトでの開催内容・参加条件は未確認。",
+      "sources": [
+        {
+          "url": "https://www.presssg.com/2026/11/19/booking-com-begins-2-week-black-friday-sale-with-discounts-of-up-to-40/",
+          "label": "presssg.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-240",
+      "headline": "Trip.com Group、グローバルパートナーサミットをシドニーで初開催（11/19）。2026年上半期、日本などからの豪州向け航空券予約は+40%超",
+      "body": "・約2,500の旅行パートナーが参加（現地報道）。\n・豪州政府観光局と全8州・準州の観光局が「One Voice」連携に参加。\n・Trip.com Groupのデータでは、2026年上半期の豪州向け国際航空券予約は前年比2桁増で、インドネシア・日本・マレーシアからは+40%超。\n・豪州のホテル予約は4〜5つ星が7割超。\n・孫潔CEOは、市場ごとに異なる旅行者のニーズに合わせて、ホテル・観光地・旅行会社が計画・支払い・現地体験・通信の各段階でサービスを改善する必要があると述べた（新華社）。",
+      "note": "・自社の話題として。日本からの海外旅行（アウトバウンド）の伸びを示すデータで、日本の訪日需要の数字ではない点に注意。 ・観光局と組んだ地域プロモーションの事例として、自治体・観光協会との共同施策の提案に使える。",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/apac/news-releases/tripcom-group-and-tourism-australias-one-voice-partnership-to-turn-growing-global-demand-into-wider-discovery-across-australia-302946328.html",
+          "label": "prnewswire.com"
+        },
+        {
+          "url": "https://www.news.cn/travel/20261120/052df9cdb4e841ddb7600bc4174459c1/c.html",
+          "label": "news.cn"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-241",
+      "headline": "Booking Partner Division（2027年1月始動）のCEOが戦略を説明。AI各社をパートナーと位置づけ「AIの頭脳」を提供する方針",
+      "body": "・PhocusWire（11/20）。\n・Phocuswright Conferenceで、新B2B部門のCEOオムリ・モルゲンシュテルン氏が登壇。\n・パートナーからは汎用ではなく個別対応の仕組みを求められていると説明。\n・広告はすでにB2Bの取り組みで、決済の統合はより複雑と述べた。\n・AIプラットフォームは提携先で、在庫だけでなく、金融機関やMuse・Instinctなどが自社の「AIの頭脳」とつながる形を目指すとした。\n・PricelineのB2BはFTCの調査などを理由に対象外（11/19既報）。",
+      "note": "・Booking系の在庫が、銀行・航空会社・AIサービスなど外部のB2B経路にさらに広く配信される方向。ホテルには、B2Bで出る料金の管理（パリティ）を確認するよう伝える。 ・日本の契約条件への影響は未発表。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/technology/bookings-b2b-arm-positions-itself-as-ai-brain-for-llms",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "dateLabel": "11/21（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-391",
+      "headline": "tripla、予約システム「tripla Book」に「標準会員連携」を2026年12月末から提供。既存の会員・ポイント制度を維持したまま導入可能に",
+      "body": "・トラベルボイス（11/20）。\n・自社の会員・ポイントシステムを持つ宿泊施設向けで、tripla Bookに切り替えた後も、既存会員は従来のアカウントでログインし、会員情報での予約、ポイント残高の確認・利用ができる。\n・これまでは施設ごとに約6カ月の個別開発が必要だったが、共通の連携仕様を用意し、施設側が連携ガイドに沿って接続すれば導入初日から使えるとしている。",
+      "note": "・ホテルの直販（公式サイト予約）強化の動き。会員制度を持つホテルでは直販比率を高める施策が進みやすく、OTA側は会員料金とのパリティや露出の話になりやすい点を把握しておく。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261120-160901",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://tripla.io/2026/11/17/standardmemberintegration/",
+          "label": "tripla.io"
         }
       ]
     },
@@ -1874,6 +2689,162 @@
         {
           "url": "https://www.traicy.com/posts/20261121388848/",
           "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-387",
+      "headline": "観光庁：日本人の国内旅行消費額 7〜9月期は8兆4,354億円（+4.3%）で過去最高。延べ旅行者数は−0.5%、8月は−5.1%",
+      "body": "・観光庁「旅行・観光消費動向調査」2026年7〜9月期1次速報（11/19）。\n・宿泊旅行の消費額は7兆716億円（+4.6%）、日帰りは1兆3,639億円（+3.1%）。\n・延べ旅行者数は1億6,046万人（−0.5%）で、宿泊旅行9,186万人（+1.8%）、日帰り6,860万人（−3.6%）。\n・月別の宿泊旅行は7月+3.2%、8月−4.4%、9月+9.8%。\n・1人1回あたりの単価は5万2,569円（+4.9%）、宿泊旅行は7万6,981円（+2.7%）。",
+      "note": "・国内客は「人数は横ばい、単価上昇で消費額は過去最高」。インバウンドの中国減を国内客で補う議論の材料になる。 ・8月の宿泊旅行が−4.4%と弱く、9月は+9.8%と回復。月ごとの国内需要の波を、ホテルの実績と照らし合わせる。",
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/kankocho/news02_00106.html",
+          "label": "mlit.go.jp"
+        },
+        {
+          "url": "https://www.travelvoice.jp/20261119-160894",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-235",
+      "headline": "Trip.com Group、7〜9月期決算を12/1（米国時間）引け後に発表と正式告知。電話会議は日本時間12/2 9:00",
+      "body": "・11/19告知。\n・米国時間12/1の取引終了後に発表し、同日19:00（米東部時間、香港時間12/2 8:00＝日本時間12/2 9:00）に電話会議。\n・香港取引所向けには12/1に監査委員会で承認し、12/2の香港市場の取引開始前に公表すると告示。\n・これまで一部サイトが報じていた「11/16発表」などの予想日は外れた。",
+      "note": "・自社決算のため、ホテルから聞かれた場合は「12/2朝（日本時間）発表」と答える。インバウンド（日本向け）の伸びに触れるかを確認し、発表後に打合せで使える数字を拾う。",
+      "sources": [
+        {
+          "url": "https://ctripcominternationalltd.gcs-web.com/news-releases/news-release-details/tripcom-group-limited-report-third-quarter-2026-financial/",
+          "label": "ctripcominternationalltd.gcs-web.com"
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1269238/000119312526467690/d77175dex992.htm",
+          "label": "sec.gov"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-236",
+      "headline": "Phocuswright調査：米国旅行者の52%がAIで旅行を計画、AI経由の予約は約2%（Google AI Modeを含めると約8%）。Hiltonは自社技術とAI各社との提携で直販を守る方針",
+      "body": "・Phocuswright Conference初日（11/18）の発表。\n・過去1年に52%がAIで旅行を計画したが、AIプラットフォームで予約したのは約2%。\n・Google AI Modeを含めると約8%。\n・AI利用者の95%は少なくとも1つの旅行判断にAIが影響したと回答。\n・Hiltonの最高商務責任者は、自社管理の技術基盤、AIが条件に合わせやすい詳しい客室データ、Google AI Mode・ChatGPT・Claudeとの提携の3つに投資すると説明。",
+      "note": "・AIは「計画で広く使われ、予約はまだ少ない」。当面は既存チャネルの露出・料金管理が中心という説明に使える。 ・AIに選ばれるには客室・設備などの情報の詳しさと正確さが効く。OTAの掲載情報（写真・客室属性・設備）の充実を勧める根拠になる。",
+      "sources": [
+        {
+          "url": "https://www.hospitalitynet.org/news/4135583/ai-agents-and-the-battle-for-the-traveler-dominate-day-1-of-the-phocuswright-conference-2026",
+          "label": "hospitalitynet.org"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "categoryLabel": "Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-237",
+      "headline": "Expedia Group、秋の新機能を発表：Hotels.com／Expediaで「AI Compare」（候補ホテルの比較）と「AI Property Expert」（施設情報に基づく回答）",
+      "body": "・Expedia Groupのパートナー向けブログ（11/16）。\n・AI Compareは候補に残したホテルを旅行者の重視点で比較でき、利用者は非利用者より予約しやすいと説明。\n・質問の約80%は朝食付きかどうかなど「必須条件・除外条件」に関するもの。\n・AI Property Expertは各施設の登録情報に基づいて回答。\n・Vrbo・Hotels.comでは自然文検索、Expediaでは柔軟なパッケージ、Vrboでは「予約時0ドル・後払い」（近日）も。",
+      "note": "・AIの回答は施設の登録情報が元になるため、Expedia系の掲載情報（朝食、設備、客室条件）の正確さが露出・成約に影響する。Trip.comでも同様に、基本情報の充実を提案する材料。 ・日本での提供範囲は未確認。",
+      "sources": [
+        {
+          "url": "https://partner.expediagroup.com/en-us/resources/blog/fall-2026-product-releases",
+          "label": "partner.expediagroup.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-388",
+      "headline": "Accor、Ennismoreの少数株主持分44.3%を約16億ユーロで取得へ。上場（IPO）は当面見送り",
+      "body": "・11/17発表。\n・創業者シャラン・パスリチャ氏らから完全希薄化後44.3%を3回に分けて取得（2027年1月末までに25.4%、2027年7月までに6.3%、2028年1月までに12.6%）。\n・Ennismoreの株式価値は約37億ユーロと評価。\n・Ennismoreはライフスタイル系ブランドを運営するAccorの子会社。",
+      "note": "・外資ホテルチェーンの再編の話題として。日本国内の該当ブランド物件や販売・契約への影響は発表されていない（未確認）。",
+      "sources": [
+        {
+          "url": "https://press.accor.com/accor-to-increase-its-stake-in-ennismore/?lang=eng",
+          "label": "press.accor.com"
+        },
+        {
+          "url": "https://skift.com/2026/11/17/accor-to-buy-out-ennismore-partners-for-1-8-billion-no-ipo-for-now/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "dateLabel": "11/20（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-389",
+      "headline": "墨田区・吾妻橋に「AIMA Asakusa East」開業。全室キッチン・洗濯機付き、定員4〜6名のアパートメントホテル（11室）",
+      "body": "・浅草・隅田川に徒歩圏の吾妻橋に開業（ホテル業界ニュース11/19）。\n・客室は定員4〜6名の3タイプ・全11室で、すべてにキッチンと洗濯機を備え、バス・洗面・トイレは独立。\n・家族・グループ旅行や連泊・中長期滞在向け。",
+      "note": "・浅草エリアのグループ・長期滞在向け新規在庫。掲載状況を確認し、未掲載なら掲載相談先候補。",
+      "sources": [
+        {
+          "url": "https://serta-hotel.com/news/news20261119/",
+          "label": "serta-hotel.com"
         }
       ]
     },
@@ -2079,6 +3050,62 @@
       "weekday": "木",
       "highlight": false,
       "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-385",
+      "headline": "10月の訪日客は391万人で単月過去最高（前年比+0.4%、3カ月ぶりプラス）。中国は−47.0%、中国を除くと+11.1%",
+      "body": "・JNTOが11/18発表（推計値）。\n・391万2,500人で、これまでの最高だった2025年4月（390万9,128人）を上回った。\n・韓国103.6万人（+19.4%）、台湾63.5万人（+6.5%）、中国38.0万人（−47.0%、11カ月連続減）、米国35.2万人（+4.7%）、香港20.3万人（+3.3%）。\n・20市場で10月として過去最高、仏・独など5市場は単月で過去最高。\n・インド・メキシコは1〜10月で年間最高を更新。\n・1〜10月累計は3,464.3万人（−2.5%）で、通年で前年（4,268万人）を上回るには残り2カ月で804万人が必要。",
+      "note": "・打合せの冒頭で使える最新数字。「全体は過去最高、中身は中国以外（韓国・台湾・欧米豪）で埋めている」構図を説明する。 ・中国比率は前年18.4%→9.7%。中国依存が高かったホテルには、韓国・台湾・欧米向けの露出・プロモーション強化を提案する材料。 ・欧州のスクールホリデー需要も効いたため、欧米向け販路（Trip.com国際サイト等）の在庫・料金を確認する。",
+      "sources": [
+        {
+          "url": "https://www.jnto.go.jp/news/press/20261118_monthly.html",
+          "label": "jnto.go.jp"
+        },
+        {
+          "url": "https://jpjj.jp/articles/inbound-visitors-october-2026-record/",
+          "label": "jpjj.jp"
+        },
+        {
+          "url": "https://www.travelvoice.jp/20261118-160889",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "dateLabel": "11/19（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-386",
+      "headline": "ツーリズム・エコノミクス予測：2027年の国際旅行者は約+8%、日本は訪問者数で世界8位へ。中国発の日本向けは約+60%でも2026年の減少分の半分程度の回復",
+      "body": "・オックスフォード・エコノミクス傘下のツーリズム・エコノミクスが2026・2027年見通しを公表（トラベルボイス11/18）。\n・2026年は中東情勢・コスト高で世界+2%へ下方修正（6月時点+4%）。\n・2027年はアジア太平洋+11%が牽引し、中国発の国際旅行者は約1,850万人増。\n・中国発の日本向けは2027年に約60%増の予測だが、回復は2026年に失われた需要の半分程度にとどまり、外交上の緊張が和らがなければ下振れリスクとしている。",
+      "note": "・2027年の需要見通しを話す際の外部データとして使える。中国客の戻りは「半分程度」が前提で、急回復を当てにしない計画を勧める根拠になる。 ・2027年は長距離旅行（+10%超）の回復も予測されているため、欧米豪向けの販促は引き続き有効。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261118-160872",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "dateLabel": "11/19（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
       "id": "industry-319",
       "feed": "industry",
       "feedLabel": "旅行業界",
@@ -2184,6 +3211,85 @@
         }
       ],
       "companies": true
+    },
+    {
+      "date": "2026-11-18",
+      "dateLabel": "11/18（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-234",
+      "headline": "Trip.com Group 7〜9月期決算、日本時間11/18朝時点でも未発表。中国メディアは「11月中旬〜月末」と報道",
+      "body": "・以前の米メディア予想（11/16発表）は外れた。\n・経済観察網（11/4）は、7〜9月期決算は11月中旬〜月末に発表、日程は通常約1週間前に告知と報道。\n・TipRanksは11/23を推定日としている（未確定）。\n・参考：4〜6月期は純収益+6%、国際プラットフォーム収益+50%超、インバウンド収益は高い二桁成長。",
+      "note": "・発表日が告知され次第、日本向け（インバウンド・アウトバウンド）のコメントを確認して共有予定。決算前に数字を推測でホテルに伝えないよう注意。",
+      "sources": [
+        {
+          "url": "https://www.eeo.com.cn/2026/1104/1084353.shtml",
+          "label": "eeo.com.cn"
+        },
+        {
+          "url": "https://www.tipranks.com/stocks/ch:clv/earnings",
+          "label": "tipranks.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "dateLabel": "11/18（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-383",
+      "flightTags": [
+        "新規"
+      ],
+      "headline": "国交省、日本＝アルゼンチン間の定期便運航を可能にする航空枠組みを締結。キプロスとはコードシェアに対応",
+      "body": "・日本とアルゼンチン、キプロスの各航空当局間で枠組みを締結。\n・アルゼンチンとは定期便運航の基盤、キプロスとは提携（コードシェア）に向けた基盤が整った。\n・具体的な就航計画は記事時点で未発表。",
+      "note": "・すぐに東京の需要が変わる話ではない。中南米・欧州の新規路線の動きとして参考程度。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261117-160873",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "dateLabel": "11/18（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-384",
+      "headline": "リンクティビティ、免税店向け還付支援システム「Triplabo Tax Free」を提供開始。訪日客はカードや空港での現金受け取りを選べる",
+      "body": "・免税販売を行う店舗向けに消費税免税手続きを支援するシステム。\n・訪日客は希望する方法（カード・空港での現金受け取りなど）で還付を受けられる。",
+      "note": "・訪日客の買い物手続きまわりの話題。ホテル内ショップを持つ施設には参考情報。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261117-160868",
+          "label": "travelvoice.jp"
+        }
+      ]
     },
     {
       "date": "2026-11-18",
@@ -2335,6 +3441,54 @@
       "weekday": "火",
       "highlight": false,
       "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-381",
+      "headline": "英旅行誌Wanderlustの読者投票で、東京が「世界で最も魅力的な都市」1位。日本は「最も魅力的な国」で2位（前年1位）（訪日ラボ、11/16）",
+      "body": "・Wanderlust Reader Travel Awards 2026は25万1,461人から820万票以上。\n・東京は都市部門で1位（前年2位、2位ブエノスアイレス、3位ケープタウン）で、麻布台ヒルズ、高輪ゲートウェイシティ、改修後に再開した江戸東京博物館などが紹介された。\n・日本は国部門2位（1位コスタリカ）、文化・遺産部門2位、美食部門4位、北海道は地域部門10位。",
+      "note": "・英国・欧米からの集客を狙う都内ホテルには、施設紹介やプランの説明に使える話題。欧米向けの露出プログラムや英語ページの充実を提案するきっかけとして軽く触れる程度。",
+      "sources": [
+        {
+          "url": "https://honichi.com/news/2026/11/16/wanderlust/",
+          "label": "honichi.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "11/17（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-382",
+      "headline": "「BASE LAYER HOTEL ROPPONGI」が12/28開業。全64室、サウナ付き客室あり（11/17）",
+      "body": "・GREENINGがFHG HOTELSとともに開業。\n・ダブル50室、1名利用ダブル3室、4名利用可能なコンフォートツイン3室、キング3室、プライベートサウナと水風呂付きのサウナキング4室・サウナスイート1室の6タイプ全64室。\n・館内にアーティストとコラボする展示スペースやバーを設ける。\n・東京メトロ日比谷線六本木駅から徒歩2分。",
+      "note": "・六本木エリアの新しい競合施設。近隣ホテルとの打合せでは、年末年始の開業で周辺の料金や露出に影響が出ないかを話す材料に。新規施設としての掲載・営業の対象候補。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261117379061/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "dateLabel": "11/17（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
       "id": "industry-314",
       "feed": "industry",
       "feedLabel": "旅行業界",
@@ -2450,6 +3604,78 @@
       "weekday": "月",
       "highlight": false,
       "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-378",
+      "headline": "観光税を導入した31市の7割「客足減などの悪影響はない」（日経 市区調査、11/15）",
+      "body": "・日本経済新聞が9〜10月に全国792市区を対象に、宿泊税や入湯税の引き上げなど観光客を主な対象とする独自の観光税の導入状況を調査。\n・導入済みの31市のうち7割が、客足の減少などの悪影響は生じていないとみている。\n・日経は、観光の利便性向上や交通対策などのコスト負担に観光客が理解を示しているとし、財源として関心を示す自治体で導入が加速する可能性があるとしている（記事後半は会員限定のため未確認）。",
+      "note": "・宿泊税は今後も広がる前提で考えたい。導入済み・予定エリアのホテルには、各OTA（Trip.com含む）で宿泊税を「料金込み」か「現地払い」かどちらで表示しているかをそろえてもらい、総額表示での見え方の差（実質的なパリティ）が出ないよう確認を促す。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOCC102D30Q6A111C2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "dateLabel": "11/16（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-379",
+      "headline": "中国客の前年比、12月発表分から「低い基準」に。2025年12月の中国人訪日客は33万435人（−45.3%）で、一方ADRは前年が高い基準（HotelBank、11/14）",
+      "body": "・中国の訪日自粛呼びかけ（2025/11/14）から1年。\n・JNTOによると中国人訪日客は2025年12月33万435人（前年比−45.3%）、2026年1〜9月は333万5,500人（−55.5%）。\n・2026年12月分以降の前年比はこの低い水準と比べるため、例えば9月推計並みの43万800人なら前年比+30.4%でも2年前比では−28.7%になる。\n・宿泊統計では2025年12月の中国人延べ宿泊者数は−36.0%、外国人全体は+2.5%（中国除き+11.2%）。\n・外国人延べ宿泊に占める中国の比率は1〜8月で21.9%→11.4%、台湾は13.0%→16.4%。\n・一方、9府県の推計ADRは2025年12月に全て前年超え（千葉+6.1%〜山梨+32.7%）で、料金面は前年が高い基準。\n・分析対象9府県に東京都は入っていない。",
+      "note": "・12月以降に「中国客が前年比プラス」と出ても回復とは限らない点を、打合せで先に伝えておきたい。前年比と合わせて2年前比を見ること、伸びている台湾・韓国・米国向けの露出やプランを年末〜春節（2027年は2/6）に向けて早めに整えることを提案につなげる。",
+      "sources": [
+        {
+          "url": "https://en.hotelbank.jp/inbound/chinas-japan-travel-advisory-1-year-on-dec-at-330k-a-lower-yoy-base/",
+          "label": "en.hotelbank.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "dateLabel": "11/16（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-380",
+      "headline": "日光市の10旅館組合が宿泊税の早期導入を市長に要望（11/13、毎日新聞11/15）",
+      "body": "・日光市内のホテル・旅館でつくる10の旅館組合が連名で要望書を提出。\n・早期導入に向けた協議と目的税化、観光事業への重点活用、事業者との合意形成と適正な制度設計の3点を求めた。\n・市長は2025年6月に「時期尚早」としていた。\n・栃木県内では那須町が今年10月に導入済みで、那須塩原市・宇都宮市・栃木県も検討を進めている。",
+      "note": "・宿泊事業者側から導入を求める例。北関東エリアの施設との打合せで、宿泊税の動向として参考程度に。",
+      "sources": [
+        {
+          "url": "https://news.infoseek.co.jp/article/mainichi_20261114k0000m310083000c/",
+          "label": "news.infoseek.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "dateLabel": "11/16（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
       "id": "industry-312",
       "feed": "industry",
       "feedLabel": "旅行業界",
@@ -2530,6 +3756,30 @@
         }
       ],
       "companies": true
+    },
+    {
+      "date": "2026-11-15",
+      "dateLabel": "11/15（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-377",
+      "headline": "和歌山県 宿泊税を一律200円で了承（令和10年度以降の導入目指す）",
+      "body": "・11/13の県観光振興財源検討部会で制度設計案を了承。\n・ホテル・旅館・民泊などが対象で1人1泊200円、修学旅行・学校行事は免除。\n・導入後3年、その後5年ごとに見直し。\n・必要財源約12億円を延べ宿泊者約550万人で割って算出。\n・今後、県観光審議会への報告を経て条例案を策定。\n・県内では白浜町が来年3月導入を決定、那智勝浦町なども検討中で、県と町の「二重課税」調整が課題。\n・総務省によると10/1時点で9都道府県が導入・導入予定。",
+      "note": "・宿泊税の広がりの一例として押さえる。OTA表示では宿泊税が「現地払い／料金込み」のどちらで出るかで実質価格の見え方が変わるため、導入済み自治体の施設には税の設定・表示方法（Trip.com含む各OTA）の確認を促す。和歌山は導入時期未定（令和10年度以降）。",
+      "sources": [
+        {
+          "url": "https://www.sankei.com/article/20261114-XRTICQVU5BL3NN47KIZ5LPXFJA/",
+          "label": "sankei.com"
+        }
+      ]
     },
     {
       "id": "industry-309",
@@ -2684,6 +3934,54 @@
         }
       ],
       "companies": true
+    },
+    {
+      "date": "2026-11-14",
+      "dateLabel": "11/14（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-233",
+      "headline": "楽天グループ 7〜9月期：楽天トラベルが「レジャーや海外からの旅行需要」を取り込み堅調。広告事業はトラベルの広告収益が寄与し+11.1%（11/13発表）",
+      "body": "・連結売上収益は6,971億円（前年同期比+10.9%）。\n・インターネットサービスの売上は3,473億円（−0.7%）で、前年のふるさと納税駆け込みの反動を受けた。\n・国内EC流通総額は1兆6,873億円（+0.6%）、ふるさと納税を除くと+9.0%。\n・会社は「楽天市場」と並び「楽天トラベル」がレジャーや海外からの旅行需要を着実に取り込んだと説明。\n・広告事業の売上は671億円（+11.1%）で、トラベル事業の広告収益が貢献したとしている。\n・楽天トラベル単体の流通額・予約数の数字はこの発表には記載がない。",
+      "note": "・楽天トラベルでは施設側の広告出稿（露出の有料枠）が伸びているとみられる。ホテルから「楽天の広告費が増えている」という話が出たら、Trip.com側の露出プログラムと費用対効果を比べる材料に使える。トラベル単体の数字は決算資料で要確認。",
+      "sources": [
+        {
+          "url": "https://corp.rakuten.co.jp/news/press/2026/1113_01.html",
+          "label": "corp.rakuten.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "dateLabel": "11/14（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-376",
+      "headline": "Tripadvisor、体験予約チームの統合を撤回し、Cruise Criticの人員を約60%削減（Skift、11/13）",
+      "body": "・Skiftの報道によると、2025年11月に進めたTripadvisorとViatorの体験予約チームの統合を元に戻し、別組織に戻す。\n・今回の再編ではホテル・その他部門で425人分の職を削減し、クルーズ口コミサイトCruise Criticの人員は約60%減の約20人になる。\n・11/5には退任予定のCEOが体験事業の立て直しは不十分だったと述べていた。",
+      "note": "・米国企業の再編で、日本のホテルへの直接の影響は小さい。メタサーチ・口コミサイト側の体制縮小の参考情報。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/11/13/tripadvisor-reverses-merger-of-experiences-teams-cuts-cruise-critic-staff-60-scoop/",
+          "label": "skift.com"
+        }
+      ]
     },
     {
       "id": "industry-305",
@@ -2897,6 +4195,130 @@
       "companies": true
     },
     {
+      "date": "2026-11-13",
+      "dateLabel": "11/13（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-231",
+      "headline": "Booking.com、インドで事前決済（マーチャントモデル）へ移行を開始。現地払い中心の代理店モデルから切り替え、提携施設に順次拡大（Fortune India、11/10）",
+      "body": "・Booking.comはインドで10年以上、宿泊代金を旅行者とホテルの間でやり取りさせる代理店モデルが中心だったが、旅行者から直接代金を受け取り、後でホテルに精算する形へ移行を始めた。\n・今後数四半期かけて提携施設に広げる。\n・南アジア担当のサントッシュ・クマール氏は、代理店モデルではキャンセル率・ノーショー率が高く、事前決済で在庫の確保と不正の抑制、成約率の改善が見込めると説明。\n・割引や地元向け販促、提携の自由度も高まるとした。\n・インドの宿泊予約のオンライン比率は35〜40%と推計し、インドをAPACの最優先市場に位置づける。",
+      "note": "・日本の契約への適用は未確認（記事はインドのみ）。Booking.comが事前決済に寄せると、OTA側で割引原資や販促を動かしやすくなる点がポイント。Trip.comの事前決済と比べられた際は、ノーショー・キャンセル減の効果と、精算条件（入金時期・手数料の掛かる範囲）を整理して説明できるようにしておきたい。",
+      "sources": [
+        {
+          "url": "https://www.fortuneindia.com/business-news/bookingcom-changes-tack-in-india-bets-on-payments-to-tap-60-offline-accommodation-market/169613",
+          "label": "fortuneindia.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "11/13（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-373",
+      "headline": "中国政府の訪日自粛呼びかけから1年。1〜9月の推計訪日客は東京1,564万人（前年比−3%）に対し大阪は−11%、大阪の中国人客は−63%（大阪観光局、日経11/12）",
+      "body": "・日経によると、大阪は大阪・関西万博の特需が剥落した影響もあり東京より下げ幅が大きい。\n・大阪では韓国・台湾客の比率が高まり、在阪のホテルや小売りは新しい客層の開拓に力を入れている。\n・全国の中国客1〜9月−55.5%は既報で、今回は東京と大阪の差が新しい点。",
+      "note": "・東京は全体で小幅減にとどまっている。打合せでは、中国の戻りを待つより、韓国・台湾・東南アジアなど伸びている市場向けの露出・プランを強める話につなげたい。10月の訪日客数はJNTOが11/18に発表予定。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUF105KG0Q6A111C2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "11/13（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-232",
+      "headline": "Trip.com、広瀬アリスさん起用の新CMシリーズ「海外旅、劇的スムーズ。」を開始。デジタル広告は11/12から、TVCMは11/14から",
+      "body": "・第1弾ロサンゼルス篇は11/12からTVer・YouTubeなどで配信、11/14（土）からTVCMとして放映。\n・韓国篇・タイ篇はWeb限定で順次公開予定。\n・24時間日本語サポート、リアルタイム通知、ホテル予約時の総額料金表示を訴求する。",
+      "note": "・日本人の海外旅行（アウトバウンド）向けの認知施策。国内ホテルへの直接の影響は小さいが、Trip.comの日本での広告投下の話題として使える。",
+      "sources": [
+        {
+          "url": "https://jp.trip.com/newsroom/",
+          "label": "jp.trip.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "11/13（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-374",
+      "headline": "米MCR Hotels CEO「AIエージェントによる予約を締め出したい」。ただし方法は分からないと発言（Skift Commerce Summit、11/11）",
+      "body": "・MCRのタイラー・モースCEOは、個人向けAIアシスタントは合理的に選ぶためアップセルや衝動買いにつながらないとして、自社ホテルの予約からAIエージェントを締め出したいと発言。\n・実現方法は分からないとも述べた。\n・ユナイテッド航空がAIによる予約を遮断した件（既報）とは理由が異なる（同社は規制・消費者保護上の懸念）。",
+      "note": "・米国の個別ホテル会社の意見で、日本への影響はない。ホテル側にもAI経由予約への警戒感があるという参考情報。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/11/11/mcrs-tyler-morse-wants-to-ban-ai-bots-from-booking-his-hotels/",
+          "label": "skift.com"
+        },
+        {
+          "url": "https://traveltradedesk.com/articles/mcr-hotels-ceo-wants-ai-booking-agents-blocked-and-can-t-figure-out-how",
+          "label": "traveltradedesk.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "dateLabel": "11/13（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-375",
+      "headline": "来週から各社のブラックフライデーが本格化：Expedia・Hotels.com 11/17〜、JTB 11/17〜、ヤフーパック11/16〜・Yahoo!トラベル11/19〜、一休の日（ポイント10倍）11/19〜20",
+      "body": "・セール情報まとめサイトの集計（11/12更新）による。\n・Expedia・Hotels.comは11/17開始で内容は当日公開。\n・JTBは国内・海外で1,800施設以上の限定プラン・クーポン。\n・Yahoo!トラベルは超得ブラックフライデーを11/19正午〜12/1。\n・一休.comは11/19正午〜11/20正午に人気の宿ポイント10倍。\n・Booking.comのブラックフライデー（11/19〜12/2、NZ発表）は既報。",
+      "note": "・各社とも同じ週に販促が重なる。Trip.com側でも年末年始・冬の在庫と料金をこの期間に出してもらえるよう、早めに相談しておきたい。各社の内容はまとめサイト経由のため、詳細は各社公式で確認が必要。",
+      "sources": [
+        {
+          "url": "https://tabitokuclub.com/kokunai-sale/",
+          "label": "tabitokuclub.com"
+        }
+      ]
+    },
+    {
       "id": "industry-301",
       "date": "2026-11-13",
       "dateLabel": "11/13（金）",
@@ -3054,6 +4476,174 @@
         }
       ],
       "companies": true
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-370",
+      "headline": "東京都の推定ADR 10月：シティホテル¥31,731（前年比−0.7%）まで戻り、ビジネスホテルは¥17,491（+14.0%）（メトロエンジン、11/7）",
+      "body": "・メトロエンジンリサーチの推定成約ADR（OTA販売データからの推定・税抜相当）。\n・シティ（約110施設）は8月−20.6%、9月−10.3%、10月−0.7%と下げ幅が縮小。\n・ビジネス（約910施設）は8月−8.9%、9月+2.2%、10月+14.0%。\n・シティ÷ビジネスの価格倍率は2025年の約2.1倍から2026年は1.8倍台に縮小。\n・11月の現時点推定（参考値）はシティ¥32,985（前年確定¥32,756）、ビジネス¥19,215（同¥16,540）。",
+      "note": "・9月分（シティ−10.3%）は既報で、10月に前年並みへ戻ったのが新しい点。推定値で実績とは異なる。シティホテルとは年末年始・12月の価格（推定¥29,036、前年¥31,397）の詰め、ビジネスホテルとは強い単価が続く中での在庫提供の話に使える。",
+      "sources": [
+        {
+          "url": "https://www.walknews.com/1420978/",
+          "label": "walknews.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-227",
+      "headline": "HotelRunner「Autonomous Supply」を業界全体に開放。Expedia・Agoda・Booking.comが参加し、掲載手続き（オンボーディング）を自動化（11/11）",
+      "body": "・チャネルマネージャーのHotelRunnerが、予約・料金変更・口コミ・決済など100種類以上のリアルタイム情報をつないで自動処理する仕組みを、クローズドベータから一般に開放。\n・Expediaの自動オンボーディング（24時間未満で掲載開始、既報）のパイロットパートナーで、Expedia・Agoda・Booking.comの3社と自動オンボーディング連携。\n・AIエージェント向け（B2A）を見据えると説明。",
+      "note": "・HotelRunnerは日本での利用は限定的とみられ、日本への直接の影響は未確認。サイトコントローラー経由で新規掲載が速くなる流れとして、Trip.comの掲載手続きの速さを比較される場面に備えたい。",
+      "sources": [
+        {
+          "url": "https://hotelrunner.com/en/news/corporate/autonomous-supply/",
+          "label": "hotelrunner.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-228",
+      "headline": "楽天トラベルサービス、サイトコントローラー「ねっぱん！＋＋」に初期設定支援「スタートガイド」。会計システムには宿泊税・入湯税の自動計算機能（観光経済新聞、11/11）",
+      "body": "・ねっぱん！導入時の初期設定8ステップの進み具合をダッシュボードで表示し、期限や次の作業をアラートで通知する機能をリリース。\n・今後はAIによる導入サポート動画も追加予定。\n・宿泊管理システム「ねっぱん！イージー会計」には予約内容に応じた宿泊税の自動計算、入湯税の自動反映機能を追加。",
+      "note": "・ねっぱん！は利用施設数で国内トップシェア（デロイトトーマツミック経済研究所調べ）とされる。新規契約ホテルのTrip.com接続設定の確認時に、ねっぱん！側の設定が進んでいるかを聞く材料に。",
+      "sources": [
+        {
+          "url": "https://www.kankokeizai.com/2611111300kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-229",
+      "headline": "「じゃらんふるさと納税クーポン」（さとふる×じゃらんnet）、開始約1か月で寄付1万件を突破。対象は671自治体に拡大（11/9）",
+      "body": "・10/1開始。\n・じゃらんnetの宿泊予約に使える電子クーポンをふるさと納税のお礼品として提供。\n・10/1〜11/6で寄付1万件超。\n・対象自治体は開始時565から671に拡大。\n・予約済みの宿にも後から適用でき、有効期限は寄付日から3年。",
+      "note": "・じゃらんの国内需要の囲い込み策。年末のふるさと納税シーズンに件数が伸びる可能性がある。対象施設の条件（手数料・原資負担）は記事に記載なし。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000001468.000025119.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-371",
+      "headline": "沖縄県の宿泊税（2027年2月〜、宿泊料の2%）、特別徴収義務者の登録は24%にとどまる（9月末時点）。システム改修補助の申請は11月末まで延長",
+      "body": "・県が把握する8,039軒のうち登録は1,940軒。\n・県はシステム改修補助金の申請期限を今月末まで延ばし、同時期までの登録を呼びかけ。\n・先行地域では、オンラインで全額支払ったと思った外国人客が宿泊税の支払いに応じず、事業者が肩代わりした例も報じられた（沖縄タイムス社説）。",
+      "note": "・定率2%の宿泊税は、OTA事前決済の料金と現地徴収の扱いをどう表示するかが課題。沖縄の契約ホテルとは、Trip.comでの税表示と現地払いの案内の設定を確認しておきたい。",
+      "sources": [
+        {
+          "url": "https://www.okinawatimes.co.jp/articles/-/1962748",
+          "label": "okinawatimes.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-372",
+      "headline": "Duffel×Katanox提携：ホテルのPMS・CRSに直接つなぎ、精算をバーチャルカードから銀行振込へ。AIエージェント予約を想定（Skift、11/11）",
+      "body": "・Meta Muse の旅行予約を支えるDuffel（ホテル160万軒）が、ホテル向けフィンテックのKatanoxと提携。\n・Katanoxはベッドバンクや中継システムを通さずホテルのPMS・CRSに直結し、ホテルが販売主体（merchant of record）のまま。\n・精算はバーチャルカードを銀行振込に置き換え、コミッションの照合を自動化。",
+      "note": "・チェックイン時に予約が見つからない、コミッション回収に数か月かかるといった問題の解消をうたう。ベッドバンク経由の卸販売とは別の流れで、日本での展開は未確認。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/11/11/duffel-katanox-partnership-targets-ai-agents-hotel-booking-breakdowns/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "dateLabel": "11/12（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-230",
+      "headline": "Trip.com Group、7〜9月期決算を11/16（米国時間、市場終了後）に発表予定",
+      "body": "・MarketBeatによると発表は11/16の市場終了後、電話会見は米東部時間19時（日本時間11/17朝9時）。\n・アナリスト予想は売上高28.2億ドル（前年同期比+9.4%）。\n・日付は過去の日程からの推定で変わる可能性あり。",
+      "note": "・決算で日本向け・インバウンドの数字が出れば、来週のホテル打合せで使える。結果は11/17以降に確認する。",
+      "sources": [
+        {
+          "url": "https://www.marketbeat.com/earnings/reports/2026-11-16-tripcom-group-limited-stock/",
+          "label": "marketbeat.com"
+        }
+      ]
     },
     {
       "id": "industry-296",
@@ -3278,6 +4868,30 @@
         }
       ],
       "companies": true
+    },
+    {
+      "date": "2026-11-11",
+      "dateLabel": "11/11（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-369",
+      "headline": "台東区、民泊4事業者（8施設）に初の業務改善命令。宿泊実績の定期報告を未提出（11/5）",
+      "body": "・台東区は2025年12月〜2026年5月の定期報告を出さなかった4事業者・8施設に住宅宿泊事業法に基づく業務改善命令を出した。\n・区として初。\n・約3週間以内に提出がなければ事業者名を公表し、改善がなければ業務停止命令も検討する。",
+      "note": "・都内では大田区・中野区・世田谷区などで民泊規制の強化が続く（既報）。浅草・上野エリアのホテルとの打合せで話題に。",
+      "sources": [
+        {
+          "url": "https://www.city.taito.lg.jp/kusei/sanka/release/press0811/05_2.html",
+          "label": "city.taito.lg.jp"
+        }
+      ]
     },
     {
       "id": "industry-284",
@@ -3548,6 +5162,30 @@
       "companies": true
     },
     {
+      "date": "2026-11-10",
+      "dateLabel": "11/10（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-368",
+      "headline": "レジャー白書2026：2025年の余暇市場は3.9％増の78兆1,320億円、参加人口は国内観光旅行が4年連続首位",
+      "body": "・日本生産性本部によると、余暇関連市場は2019年比108.1％。\n・参加人口は国内観光旅行が4,610万人で4年連続の首位、外食が3,820万人で2位。",
+      "note": "・国内旅行需要が底堅いことを示す参考データ。国内需要の話題で使える。",
+      "sources": [
+        {
+          "url": "https://www.jpc-net.jp/research/detail/008244.html",
+          "label": "jpc-net.jp"
+        }
+      ]
+    },
+    {
       "id": "ota-173",
       "date": "2026-11-10",
       "dateLabel": "11/10（火）",
@@ -3775,6 +5413,90 @@
       "companies": false
     },
     {
+      "date": "2026-11-09",
+      "dateLabel": "11/9（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-365",
+      "headline": "RESERVE GATE α（ナバック）不正アクセス 会員情報最大約35万件（11/2発生・11/4公表）",
+      "body": "・RESERVE GATE α（ナバック）不正アクセス 会員情報最大約35万件（11/2発生・11/4公表）",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://www.navc2.co.jp/news_detail.php?id=44",
+          "label": "navc2.co.jp"
+        },
+        {
+          "url": "https://rocket-boys.co.jp/security-measures-lab/navac_reserve_gate_alpha_350000_data_leak_20261104/",
+          "label": "rocket-boys.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "11/9（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-366",
+      "headline": "中国訪日自粛1年 1〜9月中国本土333.6万人（−55.5%）、韓国+21.6%・台湾+19.1%",
+      "body": "・中国訪日自粛1年 1〜9月中国本土333.6万人（−55.5%）、韓国+21.6%・台湾+19.1%",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://china.kyodonews.net/articles/-/17967",
+          "label": "china.kyodonews.net"
+        },
+        {
+          "url": "https://www.asahi.com/articles/ASVC82520VC8UHBI008M.html",
+          "label": "asahi.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "dateLabel": "11/9（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-367",
+      "headline": "東京都AI等先端技術 受入環境高度化支援 追加募集 上限4,000万円・1/2・12/11締切",
+      "body": "・東京都AI等先端技術 受入環境高度化支援 追加募集 上限4,000万円・1/2・12/11締切",
+      "note": "",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261105-160798",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/tourism/kakusyu/advanced-tech",
+          "label": "sangyo-rodo.metro.tokyo.lg.jp"
+        }
+      ]
+    },
+    {
       "id": "ota-177",
       "date": "2026-11-09",
       "dateLabel": "11/9（月）",
@@ -3916,6 +5638,83 @@
         }
       ],
       "companies": false
+    },
+    {
+      "date": "2026-11-08",
+      "dateLabel": "11/8（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "categoryLabel": "Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-226",
+      "headline": "Expedia幹部が「AIレコメンドでパートナーの予約額が今年60億ドル増えた」と発言（11/6 WiT Studio）。Partner Central等を通じて100万を超えるAIデータポイントを提供",
+      "body": "・Expedia Groupのゴラン・シャケド氏がWiT Studio（11/6）で発言し、Web in Travelが掲載したインタビューをTravHQが紹介した。\n・算定方法や地域別（日本）の内訳は記事に示されていない。\n・Expedia Q3のB2B予約額+19%は既報",
+      "note": "・数字はExpedia側の自社発表で、算定根拠は確認できていない。ホテルから、ExpediaのAI推奨（Partner Central）とTrip.comの改善提案の違いを聞かれる可能性がある。料金の一貫性・写真・説明・レビュー返信がAI表示の判断材料になる点は両社に共通",
+      "sources": [
+        {
+          "url": "https://www.travhq.com/news/expedia-fall-2026-release-what-apac-hotels-and-otas-should-watch/",
+          "label": "travhq.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "dateLabel": "11/8（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-363",
+      "flightTags": [],
+      "headline": "タイガーエア台湾が高雄＝羽田の直行チャーター便を2027年2月に運航開始へ（定期便化も視野）",
+      "body": "・タイガーエア台湾が申請し、2027年2月のチャーター運航開始を目指す。\n・将来の定期便化にも期待がかかると報じられている。\n・便数・スケジュールは正式発表待ち",
+      "note": "・台湾南部から羽田への直行便は、まずチャーターから始まる。規模がまだ決まっていないため、定期便化が正式に発表されてから、東京のホテルとの台湾需要の話題に使う",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/11/07/tiger-air-taiwan-may-launch-hnd-khh/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://japan.focustaiwan.tw/photos/202611075002",
+          "label": "japan.focustaiwan.tw"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "dateLabel": "11/8（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-364",
+      "headline": "楽天トラベル「海外旅行ポイント＋10%」キャンペーン（エントリー11/5〜26、宿泊12/1〜2027/1/31、上限15,000pt）",
+      "body": "・海外の対象ホテルに泊まると、通常ポイントに10%が上乗せされる。\n・海外楽パック、一部の地域、Booking.com経由の予約は対象外と明記されている。\n・特典ポイントは2027/3/15ごろまでに付与（有効期限6か月）",
+      "note": "・日本人の海外旅行向けの施策で、国内ホテルへの直接の影響は小さい。対象外の条件から、楽天トラベルの海外ホテル販売にBooking.com経由の在庫が含まれていることがうかがえる（参考）",
+      "sources": [
+        {
+          "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9019268&media_id=157",
+          "label": "news.mixi.jp"
+        }
+      ]
     },
     {
       "id": "industry-282",
@@ -4128,6 +5927,106 @@
         }
       ],
       "companies": false
+    },
+    {
+      "date": "2026-11-07",
+      "dateLabel": "11/7（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-223",
+      "headline": "Booking.com、APAC・中東で初の「11.11スーパーセール」（11/6発表）。予約11/9〜16、対象宿は宿泊料金30%以上割引（チェックアウト〜2027/12/31）",
+      "body": "・Booking.com Japanが11/6に発表。\n・アジア太平洋・中東で初めての11.11セール。\n・日本での予約は11/9〜11/16 23:00より前に完了が必要。\n・対象は検索結果・客室選択に「11.11」ラベルが付くアジア・中東・北アフリカの参加宿で、割引率は国により異なる。\n・割引は客室料金のみ（税・オプション除外）。\n・Partner Offer表示は対象外。\n・他プロモと併用不可。\n・日本施設例としてナインアワーズ、JR九州ホテルズ、ホテル京阪、ヴィラフォンテーヌ、三交イン、Apartment Hotel 11などを紹介。",
+      "note": "・参加宿は露出増・値引き競争の材料。割引は施設提供のプロモ。コミッション率の変更は記載なし。直販・他OTA料金とのパリティ確認が必要。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000461.000015916.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "dateLabel": "11/7（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-224",
+      "headline": "Agoda「Mega Sale」第4四半期：予約可能期間11/16〜30。Partner Hubで最大約3.5倍の室泊・売上を訴求",
+      "body": "・Agoda Partner Hub掲載。\n・四半期大型プロモ「Mega Sale」のQ4 bookable datesは2026/11/16〜30。\n・グローバルマーケで需要を集め、Birthday Sale・VIP Priority Access・Flash Saleも併用を案内。\n・過去類似施策の社内分析として予約最大約3倍・インプレッション約13倍・売上・室泊最大約3.5倍を提示（施設・顧客により変動と注記）。",
+      "note": "・ホテル側の参加判断材料。露出プログラムへのオプトインと、割引幅・費用負担・パリティへの影響を契約担当に確認。数値はAgodaの過去実績訴求で保証ではない。",
+      "sources": [
+        {
+          "url": "https://partnerhub.agoda.com/agodas-mega-sale/",
+          "label": "partnerhub.agoda.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "dateLabel": "11/7（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-225",
+      "headline": "Trip.com「11.11メガSALE」11/11〜14の4日間。ホテル1泊1,111円・最大3万円OFFクーポン等（公式ブログ11/6）",
+      "body": "・Trip.com Officialの日本語ブログ（11/6）によると、11/11 0:00〜11/14 23:59に大型セール。\n・最大3万円OFFクーポン累計10万枚超のほか、海外航空券片道5,900円〜、厳選ホテル1泊1,111円の数量限定セール。\n・日別で東京・大阪・那覇・福岡など国内都市のホテル枠も記載。\n・航空券＋ホテルセットや遊び・体験も対象。",
+      "note": "・自社チャネルとの価格比較・在庫競合の材料。1,111円枠は数量限定のフラッシュ。施設側の参加条件・コミッションはブログに未記載のため個別確認。",
+      "sources": [
+        {
+          "url": "https://jp.trip.com/blog/promo-code-travel-campaign-live/",
+          "label": "jp.trip.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "dateLabel": "11/7（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-362",
+      "headline": "消費者庁、HIS子会社H.I.S.Mobileに景品表示法の措置命令（11/6）。海外用モバイルルーターの割引表示が有利誤認",
+      "body": "・消費者庁は11/6、H.I.S.Mobileの海外用モバイルルーターレンタル表示について景品表示法違反（有利誤認）で措置命令。\n・日経報道では、2025年2〜5月に「期間限定45%OFF」と宣伝したが終了後も同水準超の割引が複数回あったこと、2025年12月〜2026年2月の「通常より50%OFF」宣伝直前8週間に通常価格での提供実績がなかった点が指摘。\n・同社は広告承認手続きの見直しと再発防止を表明。",
+      "note": "・旅行本体ではなく通信レンタル子会社の行政処分。HISグループのレピュテーション材料。ホテル契約・OTA手数料への直接影響は記載なし。",
+      "sources": [
+        {
+          "url": "https://www.caa.go.jp/notice/entry/047990/",
+          "label": "caa.go.jp"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUF069H80W6A101C2000000/",
+          "label": "nikkei.com"
+        }
+      ]
     },
     {
       "id": "industry-275",
