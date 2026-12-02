@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,264 @@
     }
   ],
   "counts": {
-    "items": 534,
-    "dates": 70,
-    "industry": 340,
-    "industryDates": 64,
-    "ota": 194,
-    "otaDates": 64,
+    "items": 543,
+    "dates": 71,
+    "industry": 346,
+    "industryDates": 65,
+    "ota": 197,
+    "otaDates": 65,
     "themes": {
-      "海外OTA": 165,
-      "国内OTA・旅行会社": 80,
-      "新規開業ホテル": 80,
-      "新規フライト情報": 118
+      "海外OTA": 166,
+      "国内OTA・旅行会社": 83,
+      "新規開業ホテル": 83,
+      "新規フライト情報": 120
     }
   },
   "items": [
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-412",
+      "headline": "ZIPAIR、成田発着のチャーター便3路線（ラスベガス・台北（桃園）・オーランド）の航空券を11/30正午に発売　ラスベガスはCES 2027、台北は春節、オーランドはテーマパーク需要向け（TRAICY 12/2）",
+      "body": "・ラスベガス：ZG740 成田16:55発（1/5）、ZG739 ラスベガス14:00発（1/9）。\n・台北（桃園）：ZG783 成田21:45発（2/3〜5）、ZG780 台北2:20発→成田6:25着（2/9〜11）。\n・オーランド：ZG714 成田11:00発／ZG713 オーランド12:00発（2/24、3/1・6・11）。いずれも関係当局の認可が前提。",
+      "note": "台北便は春節の時期に台北を深夜2時20分に出て成田に朝6時25分に着く。成田・東京のホテルとは、春節の台湾客の早朝到着に合わせたアーリーチェックインや荷物預かりの案内をTrip.comに載せる話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261202392503/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-413",
+      "headline": "中国の航空データ会社「航班管家DAST」：2026年1〜11月の中国大陸＝日本の直行便は5万8,447便（前年同期12万4,011便、▲52.9%）　ビザ免除対象29か国（日本を除く）との便は＋14.9%、中国＝韓国は11万2,800便（＋13.5%）（第一財経 12/2）",
+      "body": "・中国と日本を結ぶ直行便は、1〜11月で前年の半分以下になった。\n・同じ期間に、中国と韓国を結ぶ便は13.5%増えた。",
+      "note": "中国便はまだ戻っていない。中国客の比率が高かったホテルには、韓国・台湾・欧米など伸びている国の客で埋める必要があると伝え、国別の料金や在庫の出し方を一緒に見直す材料にする。",
+      "sources": [
+        {
+          "url": "https://www.yicai.com/news/103464373.html",
+          "label": "yicai.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-414",
+      "headline": "「雅叙園東京 LXRホテルズ&リゾーツ」（目黒、全60室）が12/3にグランドオープン　ヒルトンのLXRは東京初・国内2軒目、7/27から先行営業、4タイプ全11室をプライベートサウナ付きに改装",
+      "body": "・7/27から先行営業していた。改装した11室はすべてプライベートサウナ付きで、フィットネスジムも新設した。\n・10/23に「12/3グランドオープン」として既報。",
+      "note": "目黒の高級ホテルが正式に開業し、都内の高級帯の選択肢が増える。周辺の高級ホテルとは、欧米の富裕層向けの料金や、サウナ付き客室のような特徴をTrip.comの写真と説明でしっかり見せる話ができる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000003.000185182.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-415",
+      "headline": "アイコニア・ホスピタリティ、旅館ブランド「わらや」に那須「わらや鹿泉」・箱根芦ノ湖「わらや龍泉」（ともに全30室・全室に温泉の半露天風呂）を追加、2027年4/1開業（12/1発表）　有馬温泉「わらや仁泉」は12/25プレオープン、2027年2/1グランドオープン",
+      "body": "・わらや鹿泉は「ホテル四季の館 那須」（那須町高久丙）、わらや龍泉は「ホテル四季の館 箱根芦ノ湖」（箱根町元箱根）をそれぞれリブランドする（トラベル Watch 12/2）。\n・わらやは有馬の仁泉と合わせて2027年前半に3軒が開業する。",
+      "note": "箱根・那須の客室露天付き旅館が増える。箱根の旅館とは、アゴダの冬の検索でも箱根が4位に入っていることを伝え、客室露天やプライベート感を海外客向けにどう見せるかを話せる。",
+      "sources": [
+        {
+          "url": "https://travel.watch.impress.co.jp/docs/news/2161223.html",
+          "label": "travel.watch.impress.co.jp"
+        },
+        {
+          "url": "https://innippon.news/articles/waraya-jinsen-opening/",
+          "label": "innippon.news"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-416",
+      "headline": "12月の開業の追加：広島駅徒歩4分の「GRAND HOSTEL LDK広島」（12/15、41室・収容259名）、高松市庵治町のトレーラーハウス13棟の宿「The Trailer Stay AJI」（12/11）、鶴岡八幡宮隣地の一棟貸し「鎌倉百年蔵」（12/25、最大7名）　「Minn 品川 East」（全25室）は11/30に開業",
+      "body": "・GRAND HOSTEL LDK広島は大和ライフネクストの運営でブランド6棟目、中国地方は初。ドミトリー4室と個室37室（12/1発表）。\n・The Trailer Stay AJIは大東建託の宿で、運営はあなぶきスペースシェア。3棟はペット可。\n・鎌倉百年蔵は築100年以上と伝わる蔵を改修した1日1組の宿（鎌倉匠人、11/30発表）。\n・Minn 品川 Eastは全室46㎡以上・最大8名、全室キッチン付き（SQUEEZE）。\n・スーパーホテル岩手北上駅東口天然温泉は2027年1/28開業予定。",
+      "note": "品川のMinnは家族・グループ向けの大きな部屋で、羽田にも近い。東京の同じタイプの施設とは、4人以上のグループ客向けの料金をTrip.comでも出しているか確認する話ができる。",
+      "sources": [
+        {
+          "url": "https://innippon.news/articles/grand-hostel-ldk-hiroshima-opening/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://innippon.news/articles/the-trailer-stay-aji-opening/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://innippon.news/articles/kamakura-hyakunengura-opening/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://innippon.news/articles/minn-shinagawa-east-opening/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://innippon.news/articles/super-hotel-iwate-kitakami-opening/",
+          "label": "innippon.news"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "industry-417",
+      "headline": "東武トップツアーズ、2027/1/1付で「事業共創・AX統括部」「イベント・MICE事業推進部」を新設、インバウンド事業推進部に「地方誘客インバウンド担当」を置く（旅行新聞 12/2）　JTBは久月と京都のセブン-イレブンで訪日客向けに御朱印帳を販売（12/2発表）",
+      "body": "・東武トップツアーズは1月に組織を変え、訪日客を地方へ送る担当をつくる。\n・JTBはデータを使って訪日客との新しい接点をつくる取り組みとして、京都のコンビニで伝統工芸の御朱印帳を売る。",
+      "note": "大手旅行会社が訪日客を地方へ送る体制を強めている。地方のホテルには、旅行会社の団体と並んで、個人の訪日客をTrip.comで取り込む料金・在庫の出し方を話せる。",
+      "sources": [
+        {
+          "url": "https://www.ryoko-net.co.jp/?p=pvcfntwlgda",
+          "label": "ryoko-net.co.jp"
+        },
+        {
+          "url": "https://www.jtbcorp.jp/jp/newsroom/",
+          "label": "jtbcorp.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-254",
+      "headline": "一休、「一休の日セール！人気宿スペシャル」を12/1正午〜12/9正午に開催　ザ・カハラ・ホテル＆リゾート 横浜は2名1室41,934円から、ホテルニューオータニは42,210円から、品川プリンスホテルは19,124円からなど（TRAICY 12/2）",
+      "body": "・料金はいずれもポイントを即時利用した場合の金額。支払金額に応じて一休ポイントが付き、すぐに使える。\n・対象には第一ホテル東京（29,700円から）、ホテルニューオータニ大阪、ハレクラニ沖縄なども入っている。",
+      "note": "楽天トラベルのスーパーSALE（12/4〜）と時期が重なる。担当ホテルが一休や楽天のセールに出す料金と、Trip.comの料金に差が出ていないか（料金パリティ）を確認する話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261202394319/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-255",
+      "headline": "ChatGPT・Geminiに「国内旅行サイトのおすすめは？」と144回聞いた調査（2026年11月）：じゃらんnet・楽天トラベル・一休.comは言及率100%、Booking.comは20.2%→35.4%に上昇（ブランディングワークス 12/1）",
+      "body": "・言及率は4位JTB 94.4%、5位Yahoo!トラベル 88.2%、6位日本旅行 63.9%、9位Booking.com 35.4%。日本旅行は81%から63.9%に下がった。\n・AIの紹介の切り口は「ポイント還元」（回答の100%）、「掲載数・選択肢の豊富さ」（47.9%）、「高級宿・上質さ」（44.4%）。Trip.comは上位10社に入っていない。",
+      "note": "AIの回答では、国内の旅行サイトとしてTrip.comはまだ名前が挙がりにくい。ホテルとは、AI検索でもOTA上の口コミや施設情報が参照されるので、Trip.comの施設ページの写真や説明を充実させる大切さを話せる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000053.000155520.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dateLabel": "12/3（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-256",
+      "headline": "アゴダ、ファーウェイと提携（12/2発表）：Huawei AppGalleryでアゴダのアプリを配信し、アプリ不要で使える「Atomic Service」も検討、中国からの海外旅行者を主な対象に　アゴダの冬の温泉地ランキング（12月〜1月チェックインの訪日客の検索）は1位由布・2位別府・3位高山・4位箱根・5位湯沢",
+      "body": "・ファーウェイの端末向けに特典や予約のセールを共同で展開し、国境をまたぐ決済の機能も進める（アゴダ）。\n・温泉地ランキングは11/18にアゴダが発表し、訪日ラボが12/3に報じた。",
+      "note": "アゴダは中国の旅行者の取り込みを強めている。中国市場はTrip.comが強いので、ホテルにはTrip.comでの中国客向けの料金・在庫を引き続き出してもらう話ができる。箱根・湯沢の宿には、冬の海外客の検索が多いことを伝えられる。",
+      "sources": [
+        {
+          "url": "https://www.agoda.com/press/agoda-and-huawei-forge-ecosystem-partnership-to-make-cross-border-travel-simpler-for-huawei-users/",
+          "label": "agoda.com"
+        },
+        {
+          "url": "https://honichi.com/news/2026/12/03/agoda-onsen-ranking/",
+          "label": "honichi.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "dateLabel": "12/2（水）",
