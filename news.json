@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,184 @@
     }
   ],
   "counts": {
-    "items": 549,
-    "dates": 71,
-    "industry": 348,
-    "industryDates": 65,
-    "ota": 201,
-    "otaDates": 65,
+    "items": 555,
+    "dates": 72,
+    "industry": 350,
+    "industryDates": 66,
+    "ota": 205,
+    "otaDates": 66,
     "themes": {
-      "海外OTA": 170,
-      "国内OTA・旅行会社": 83,
+      "海外OTA": 172,
+      "国内OTA・旅行会社": 85,
       "新規開業ホテル": 84,
       "新規フライト情報": 120
     }
   },
   "items": [
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Vrbo",
+      "categoryLabel": "Vrbo",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-261",
+      "headline": "Vrbo（Expedia Group）が「Rate Match」を開始。12/16から、他サイトで同じ物件がより安く出ていると自動でVrbo上の料金を下げる。ホストは自動登録で、12/15までに申請しないと外れない",
+      "body": "・Skift（12/3）。\n・Vrboはホストにメールで通知し、公式発表はしていない。\n・オプトアウトは全リスティングまたは個別で12/15まで。\n・Vrboの規約には、どの競合サイトを確認するか、税・手数料・割引をどう扱うか、ホスト自身の直販サイトを除くかが書かれていない。\n・Expediaは「まず個人ホスト向けで、プロパティマネージャー向けではない」と説明。\n・Vrboは以前、ホストに自社・他社サイト以下の料金を求めるパリティ条項を撤回しており、Savvy CEOは「別の道で同じ所に行き着く」、下げた料金にも12%の手数料がかかると指摘。",
+      "note": "・民泊・バケーションレンタル向けで、日本のホテル契約への適用は未確認。ただ「パリティを契約で縛らず、自動の料金合わせで実現する」流れはホテルにも来うる論点。AIエージェントでサイト横断の価格比較が簡単になっていることも背景。ホテルから他OTAの自動価格調整について聞かれたら、管理画面の設定と対象範囲を確認するよう勧める材料に。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-262",
+      "headline": "楽天トラベル 年末年始（12/26〜1/3）の動向：訪日旅行客の予約泊数が前年同期比約1.3倍で全体をけん引。行き先1位は東京、東京・大阪は1.1倍以上",
+      "body": "・楽天グループ プレスリリース（12/3）。\n・国内・訪日ともに前年同期比で好調、特に訪日（インバウンド）の予約泊数が約1.3倍（11/17時点、国内宿泊・ダイナミックパッケージ・インバウンド・デイユースが対象）。\n・人気都道府県は東京・大阪・北海道・沖縄・静岡の順。\n・東京・大阪はライブ・イベントやテーマパークの周年イベント、訪日客の注目で1.1倍以上（11/23時点）。\n・伸び率上位は秋田（県の旅行支援「まだバレてない秋田県。\n・」第2弾で約1.4倍）・青森（台湾・韓国線の増便で訪日も増）・島根。",
+      "note": "・年末年始の東京は国内・訪日とも需要が伸びている、という打合せの材料。中国本土からの訪日減の中でも、楽天の訪日予約は伸びている点は押さえておく（楽天の自社データで、国籍別の内訳は非公表）。年末年始の在庫・料金設定を早めに確認してもらい、Trip.comでも枠を確保してもらう提案に。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000553.000021228.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.ryoko-net.co.jp/?p=pvcfntwlgda",
+          "label": "ryoko-net.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-264",
+      "headline": "JTB 年末年始（12/20〜1/5）見通し：国内旅行者3,808万人（−2.0%）で6年ぶり減少、1人あたり費用は4万5,000円で2000年以降最高。海外旅行は81万人（+2.5%）",
+      "body": "・JTBニュースルーム（12/3）・時事通信。\n・総旅行者数3,889万人（前年比98.1%）、総旅行消費額2兆13億円（101.9%）。\n・国内は旅行者数98.0%、平均費用45,000円（102.3%）、消費額1兆7,137億円（100.2%）。\n・節約志向で旅行者はやや減るが、物価・宿泊費の上昇で単価は最高。\n・ガソリン高で自家用車が減り鉄道・航空が増える見込み。\n・海外は81万人、平均35.5万円（110.2%）、韓国・台湾など近距離アジアの3泊4日以下が増加。\n・日本人の旅行が対象（訪日客は含まない）。",
+      "note": "・国内客は「人数は横ばい〜微減、単価は上がる」見通し。年末年始の料金を上げすぎて国内客を逃さないか、訪日客で埋めるかの判断材料に。2の楽天データ（訪日1.3倍）とセットで使える。",
+      "sources": [
+        {
+          "url": "https://www.jtbcorp.jp/jp/newsroom/2026/12/03_jtb_2026-2027_New-year-holiday.html",
+          "label": "jtbcorp.jp"
+        },
+        {
+          "url": "https://www.jiji.com/jc/article?g=eco&k=2026120302675",
+          "label": "jiji.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-420",
+      "headline": "宿泊税：千葉市が1人1泊150円の条例案を11/30に市議会へ提出（県150円と合わせ計300円）。成田市も12月議会に宿泊税条例案を提出",
+      "body": "・千葉日報（12/1）：千葉市議会が11/30に開会し、市は観光振興に充てる千葉市宿泊税条例の制定案を提出。\n・千葉日報の既報では千葉市分150円と県分150円で計300円。\n・成田市の12月定例会の議案一覧にも「成田市宿泊税条例を制定するについて」（議案6号）と、県との徴収事務委託の議案がある。\n・成田市の税額・施行日は今回の議案資料では未確認。\n・千葉県（150円）の条例案は11/22配信済み。",
+      "note": "・成田空港周辺のホテルは県と市の二重課税になる見込み。OTA上の税込表示・現地徴収の設定の確認を早めに。",
+      "sources": [
+        {
+          "url": "https://www.chibanippo.co.jp/articles/1699271",
+          "label": "chibanippo.co.jp"
+        },
+        {
+          "url": "https://www.chibanippo.co.jp/articles/1629618",
+          "label": "chibanippo.co.jp"
+        },
+        {
+          "url": "https://www.city.narita.chiba.jp/gikai/bill_2026-12.html",
+          "label": "city.narita.chiba.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-263",
+      "headline": "Agodaがアプリに「Trip Planner Canvas」を導入。予約済みの航空・宿泊・体験と検討中の候補を日ごとの旅程と地図にまとめ、AIアシスタントと連動",
+      "body": "・Agoda公式プレス（12月）。\n・予約済みの便・宿泊・アクティビティを時系列に並べ、立ち寄り先の移動時間をGoogleマップで表示。\n・検討中のホテル等は保存欄で価格比較してそのまま予約や日程への追加ができ、地図上でホテルと行きたい場所の近さを確認できる。\n・Agodaは宿泊600万超・航空13万路線超・アクティビティ30万超を一括予約で組み合わせられると説明。",
+      "note": "・OTAが「予約後の旅程管理」までアプリ内で囲い込む動き。立地（観光地・駅への近さ）がアプリ上で一目で比べられるため、ホテル側は位置情報・周辺情報の掲載を正確にしておくとよい。",
+      "sources": [
+        {
+          "url": "https://www.agoda.com/press/agoda-launches-trip-planner-canvas-to-help-travelers-plan-their-whole-trip-in-one-place/",
+          "label": "agoda.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-421",
+      "headline": "九州ふっこう応援割：HISが熊本県第2弾（2027/1/4〜2/22、最大60%）を12/4 12時に受付開始、大分も同時刻に再開予定。じゃらんは12/3夜時点で7県すべて予算上限で停止",
+      "body": "・onsentravel.netの集計（12/3夜確認）。\n・熊本第2弾はじゃらん・JALパックが12/2に発売し同日停止。\n・じゃらんの宮崎は12/3 10〜12時ごろ再開予定（TRAICY）だったが、12/3更新で停止表示。\n・一休.com・Yahoo!トラベルは対象6県すべて「終了」。\n・楽天トラベルは福岡（楽パック）・宮崎の一部クーポンが利用可。\n・宿泊期限は福岡12/15、佐賀・長崎・大分・宮崎・熊本第1弾は12/25、鹿児島は予約サイト経由1/31。",
+      "note": "・九州の話題で東京のホテルへの直接影響は小さい。熊本第2弾は訪日客も対象（12/1配信）で、各社とも発売当日に売り切れる状況。",
+      "sources": [
+        {
+          "url": "https://onsentravel.net/kyushu-fukko-ouenwari/",
+          "label": "onsentravel.net"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261203394532/",
+          "label": "traicy.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "dateLabel": "12/3（木）",
