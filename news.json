@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,200 @@
     }
   ],
   "counts": {
-    "items": 549,
-    "dates": 71,
-    "industry": 348,
-    "industryDates": 65,
-    "ota": 201,
-    "otaDates": 65,
+    "items": 556,
+    "dates": 72,
+    "industry": 352,
+    "industryDates": 66,
+    "ota": 204,
+    "otaDates": 66,
     "themes": {
-      "海外OTA": 170,
-      "国内OTA・旅行会社": 83,
-      "新規開業ホテル": 84,
-      "新規フライト情報": 120
+      "海外OTA": 172,
+      "国内OTA・旅行会社": 85,
+      "新規開業ホテル": 85,
+      "新規フライト情報": 122
     }
   },
   "items": [
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "アゴダ、アプリに旅程表ツール「Trip Planner Canvas」を導入（12月発表）　予約済みの航空券・宿・アクティビティを日ごとのタイムラインと地図に並べ、立ち寄り先の間の移動時間・距離をGoogleマップで表示",
+      "body": "・アゴダのAIアシスタントの中で使える。\n・検討中のホテル・航空券・アクティビティは「保存」欄に置き、料金を比べてそのまま予約したり、日程に入れたりできる。\n・地図では予約済みと保存中の場所をピンで表示し、ホテルと行きたい場所の近さを確認できる。",
+      "note": "旅行者が「ホテルから行きたい場所までの距離」を地図で見て宿を選ぶ流れが強まる。ホテルには、施設の位置情報や周辺の見どころ・駅からの所要時間を正しく載せておくよう伝える材料になる。",
+      "sources": [
+        {
+          "url": "https://www.agoda.com/press/agoda-launches-trip-planner-canvas-to-help-travelers-plan-their-whole-trip-in-one-place/",
+          "label": "agoda.com"
+        }
+      ],
+      "id": "ota-261"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Klook、JR九州と組み、世界のインフルエンサー50名が九州7県を鉄道で巡ったツアー「Kyushu Rail Luxe 7」の行程をもとにした旅行商品をKlookで発売（11/30発表、Klookニュースルーム 12/2）",
+      "body": "・JR九州が国内外のインフルエンサー50名を招いて九州7県を巡り、その声をもとに商品にする行程を選んだ。\n・Klookの多言語サイトで世界の旅行者に販売する。\n・Klookは、大阪観光局の「関西空港出国時調査2025 中間報告」で、訪日客が有料ツアー・アクティビティの予約に使ったサイトの最多（52.9%）とした。",
+      "note": "体験予約サイトが地方の鉄道周遊と組み、訪日客を東京・大阪以外へ送る動き。九州・地方のホテルには、こうした周遊商品の泊まり先として在庫を出す話ができる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000168.000029470.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.klook.com/newsroom/",
+          "label": "klook.com"
+        }
+      ],
+      "id": "ota-262"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "ZIPAIR、成田＝バンコク線（2027/1/20〜3/1搭乗分）と成田＝ソウル（仁川）線（2/1〜28搭乗分）を冬スケジュールで増便、12/3 12時から販売　片道Standardはバンコク2万2,600円〜・ソウル1万1,000円〜（ZIPAIR 12/3）",
+      "body": "・旺盛な需要に応えるための増便。運航は関係当局の認可が前提。\n・燃油サーチャージは無し。運賃はいずれも成田発の片道1席あたり。\n・ソウル線は1月の増便（既報）に続き、2月も増やす。",
+      "note": "春節を含む1〜3月に、タイ・韓国から成田に着く座席が増える。成田・上野・東側エリアのホテルには、タイ・韓国向けの在庫と料金を早めに出してもらう提案につなげる。",
+      "sources": [
+        {
+          "url": "https://www.zipair.net/ja/notification/463",
+          "label": "zipair.net"
+        },
+        {
+          "url": "https://dsk.ne.jp/news/zipair_zoubin_20261203.html",
+          "label": "dsk.ne.jp"
+        }
+      ],
+      "id": "industry-420"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "エアアスタナ、アルマティ＝成田線（A321LR・166席、現行週2往復）を「3年程度で、まず週3往復」に増やし、将来はデイリー運航を目指す考え　成田発初便の搭乗率は93%、ビジネス16席は往復とも満席（Aviation Wire 12/2）",
+      "body": "・12/1に都内で開いた事業説明会で示した。いまは閑散期なので、利用状況を見ながら段階的に増便を考える。\n・JALとのコードシェアは12/10以降の搭乗分から。日本の就航地は当面成田に絞る。\n・アルマティ経由でタシケント・トビリシ・ビシュケク・バクーなど中央アジア・コーカサスへの乗り継ぎも見込む。\n・ダイヤ：KC171 アルマティ21:55→成田翌9:25（月・木）、KC172 成田10:55→アルマティ16:20（火・金）。",
+      "note": "成田に朝9時25分に着く便。中央アジアからの客はまだ少ないが、成田・都内のホテルにはアーリーチェックインや荷物預かりの案内を出しておく話ができる。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/355572",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "id": "industry-421"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "「JALオーベルジュ富良野」（中富良野町、全10室）が12/4開業予定　JALは北海道鶴居村と12/3に連携協定を結び、北海道3拠点目の「JALオーベルジュ」設立で合意（建設地・開業時期は未定）",
+      "body": "・JALオーベルジュは、食事と宿泊を組み合わせた滞在型の施設。\n・北海道では中富良野町と仁木町で先に進んでいる。\n・鶴居村とは、食やアドベンチャー・トラベルの人材育成、タンチョウの採食地の環境整備なども一緒に進める。",
+      "note": "航空会社が地方の小さな宿を自ら手がける動き。富良野・道東の宿には、航空券と組み合わせた連泊プランなど、遠くから来る客向けの売り方を話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/355706",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "id": "industry-422"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "JTB「年末年始（2026/12/20〜2027/1/5）の旅行動向」（12/3）：総旅行者数3,889万人（▲1.9%）、国内は3,808万人（▲2.0%、6年ぶり減）で平均費用4万5,000円（＋2.3%）、海外は81万人（＋2.5%）で平均費用35万5,000円（＋10.2%）、行き先は韓国27.2%・台湾16.2%など近距離アジアが増加",
+      "body": "・総旅行消費額は2兆13億円（＋1.9%）。国内の消費額は1兆7,137億円（＋0.2%）、海外は2,876億円（＋13.0%）。\n・国内の移動は自家用車が減り、鉄道・航空が増える。\n・1人あたりの旅行費用は国内・海外とも2000年以降で最高。\n・海外はハワイ・米国/カナダが減る。",
+      "note": "国内は「数より単価」の年末年始。直前の値下げで埋めるより、連泊や付加価値のあるプランで単価を守る提案につなげる。",
+      "sources": [
+        {
+          "url": "https://www.jtbcorp.jp/jp/newsroom/2026/12/03_jtb_2026-2027_New-year-holiday.html",
+          "label": "jtbcorp.jp"
+        }
+      ],
+      "id": "industry-423"
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "楽天トラベル、年末年始（2026/12/26〜2027/1/3）の旅行動向を発表（12/3）：訪日客の予約泊数は前年同期比約1.3倍で全体をけん引、人気の行き先は東京・大阪・北海道・沖縄・静岡、東京・大阪は1.1倍以上　人気上昇は秋田（約1.4倍）・青森・島根",
+      "body": "・国内・訪日とも前年より好調。\n・東京・大阪は、年末年始のライブ・イベントやテーマパークの周年イベント、訪日客の需要で伸びた。\n・秋田は県の旅行支援「まだバレてない秋田県。」第2弾のクーポン利用が好調。\n・青森は台湾・韓国との国際線の増便で訪日客が増えた。島根は人気ドラマのロケ地として注目。",
+      "note": "楽天トラベルでも年末年始は訪日客が伸びの中心。東京のホテルには、年末年始の訪日客向けの在庫と料金を最後まで出し続けることの大切さを伝える材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000553.000021228.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.ryoko-net.co.jp/?p=%253Cstrong%253E79360%253C%252Fstrong%253E",
+          "label": "ryoko-net.co.jp"
+        }
+      ],
+      "id": "ota-263"
+    },
     {
       "date": "2026-12-03",
       "dateLabel": "12/3（木）",
