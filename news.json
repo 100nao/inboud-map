@@ -17,20 +17,104 @@
     }
   ],
   "counts": {
-    "items": 556,
+    "items": 559,
     "dates": 72,
-    "industry": 352,
+    "industry": 354,
     "industryDates": 66,
-    "ota": 204,
+    "ota": 205,
     "otaDates": 66,
     "themes": {
-      "海外OTA": 172,
+      "海外OTA": 173,
       "国内OTA・旅行会社": 85,
       "新規開業ホテル": 85,
       "新規フライト情報": 122
     }
   },
   "items": [
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Vrbo",
+      "categoryLabel": "Vrbo",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-264",
+      "headline": "Vrbo（Expedia Group）が「Rate Match」を開始。12/16から、他サイトで同じ物件がより安く出ていると自動でVrbo上の料金を下げる。ホストは自動登録で、12/15までに申請しないと外れない",
+      "body": "・Skift（12/3）。\n・Vrboはホストにメールで通知し、公式発表はしていない。\n・オプトアウトは全リスティングまたは個別で12/15まで。\n・Vrboの規約には、どの競合サイトを確認するか、税・手数料・割引をどう扱うか、ホスト自身の直販サイトを除くかが書かれていない。\n・Expediaは「まず個人ホスト向けで、プロパティマネージャー向けではない」と説明。\n・Vrboは以前、ホストに自社・他社サイト以下の料金を求めるパリティ条項を撤回しており、Savvy CEOは「別の道で同じ所に行き着く」、下げた料金にも12%の手数料がかかると指摘。",
+      "note": "・民泊・バケーションレンタル向けで、日本のホテル契約への適用は未確認。ただ「パリティを契約で縛らず、自動の料金合わせで実現する」流れはホテルにも来うる論点。AIエージェントでサイト横断の価格比較が簡単になっていることも背景。ホテルから他OTAの自動価格調整について聞かれたら、管理画面の設定と対象範囲を確認するよう勧める材料に。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/03/vrbo-will-auto-enroll-hosts-in-new-rate-match-program/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-424",
+      "headline": "宿泊税：千葉市が1人1泊150円の条例案を11/30に市議会へ提出（県150円と合わせ計300円）。成田市も12月議会に宿泊税条例案を提出",
+      "body": "・千葉日報（12/1）：千葉市議会が11/30に開会し、市は観光振興に充てる千葉市宿泊税条例の制定案を提出。\n・千葉日報の既報では千葉市分150円と県分150円で計300円。\n・成田市の12月定例会の議案一覧にも「成田市宿泊税条例を制定するについて」（議案6号）と、県との徴収事務委託の議案がある。\n・成田市の税額・施行日は今回の議案資料では未確認。\n・千葉県（150円）の条例案は11/22配信済み。",
+      "note": "・成田空港周辺のホテルは県と市の二重課税になる見込み。OTA上の税込表示・現地徴収の設定の確認を早めに。",
+      "sources": [
+        {
+          "url": "https://www.chibanippo.co.jp/articles/1699271",
+          "label": "chibanippo.co.jp"
+        },
+        {
+          "url": "https://www.chibanippo.co.jp/articles/1629618",
+          "label": "chibanippo.co.jp"
+        },
+        {
+          "url": "https://www.city.narita.chiba.jp/gikai/bill_2026-12.html",
+          "label": "city.narita.chiba.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "12/4（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-425",
+      "headline": "九州ふっこう応援割：HISが熊本県第2弾（2027/1/4〜2/22、最大60%）を12/4 12時に受付開始、大分も同時刻に再開予定。じゃらんは12/3夜時点で7県すべて予算上限で停止",
+      "body": "・onsentravel.netの集計（12/3夜確認）。\n・熊本第2弾はじゃらん・JALパックが12/2に発売し同日停止。\n・じゃらんの宮崎は12/3 10〜12時ごろ再開予定（TRAICY）だったが、12/3更新で停止表示。\n・一休.com・Yahoo!トラベルは対象6県すべて「終了」。\n・楽天トラベルは福岡（楽パック）・宮崎の一部クーポンが利用可。\n・宿泊期限は福岡12/15、佐賀・長崎・大分・宮崎・熊本第1弾は12/25、鹿児島は予約サイト経由1/31。",
+      "note": "・九州の話題で東京のホテルへの直接影響は小さい。熊本第2弾は訪日客も対象（12/1配信）で、各社とも発売当日に売り切れる状況。",
+      "sources": [
+        {
+          "url": "https://onsentravel.net/kyushu-fukko-ouenwari/",
+          "label": "onsentravel.net"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261203394532/",
+          "label": "traicy.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "dateLabel": "12/4（金）",
