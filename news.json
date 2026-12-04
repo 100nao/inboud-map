@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,100 @@
     }
   ],
   "counts": {
-    "items": 559,
-    "dates": 72,
-    "industry": 354,
-    "industryDates": 66,
-    "ota": 205,
-    "otaDates": 66,
+    "items": 562,
+    "dates": 73,
+    "industry": 355,
+    "industryDates": 67,
+    "ota": 207,
+    "otaDates": 67,
     "themes": {
-      "海外OTA": 173,
+      "海外OTA": 175,
       "国内OTA・旅行会社": 85,
-      "新規開業ホテル": 85,
+      "新規開業ホテル": 86,
       "新規フライト情報": 122
     }
   },
   "items": [
+    {
+      "date": "2026-12-05",
+      "dateLabel": "12/5（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Booking.com、12/10から利用規約の最低価格保証（B7「We Price Match」）を変更　宿泊後に差額を「返金」していたのを、Booking.comの「Wallet Credits（ウォレットのクレジット）」で払う形に（Hospitality.today 12/4）",
+      "body": "・同じ施設・部屋タイプ・日程・キャンセル条件・人数・食事条件で、他サイトにより安い予約可能な料金があることが条件で、ここは変わらない。\n・予約の料金を下げられない場合に、宿泊後に差額をクレジットで受け取る。\n・ホテルとの契約で最安値の提示が残る日本や英国では、Booking.comが申請をホテルに回し、ホテルが料金を下げてチェックアウト時に精算する仕組みは12/10以降も変わらない。\n・Expedia・Hotels.comは7/28に最低価格保証を終了。Airbnbはホテル向けの価格保証を5月に始め、当初から自社クレジット（最大400ドル）で払っている。",
+      "note": "日本のホテルには、Booking.comで他サイトより高い料金が見つかると、引き続きホテル側で差額を負担する場面があり得る。Trip.comを含む各サイトの料金差（料金パリティ）を日頃から確認しておくよう伝える材料になる。",
+      "sources": [
+        {
+          "url": "https://www.hospitality.today/article/booking-coms-price-match-now-pays-in-store-credit",
+          "label": "hospitality.today"
+        }
+      ],
+      "id": "ota-265"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "12/5（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "大手OTAの7〜9月の広告・販促費が増え続ける：Booking Holdingsは26億ドル（＋11%、取扱高の4.8%）、Expediaは21.8億ドル（＋10%）、Trip.comは6.91億ドル（＋11%、売上の24%）、Airbnbは7.62億ドル（前年6.39億ドル）　各社はAI経由の集客で将来の顧客獲得コスト低下を狙うが、AIからの予約はまだ少ない（PhocusWire 12/4）",
+      "body": "・Booking Holdingsは、アフィリエイト広告の伸びと検索からの自然流入の減少で、広告費の比率が上がったと説明。\n・Expediaは検索からSNSなどへ広告の配分を移しており、AIエージェントとの連携は「まだ初期段階」とした。\n・Trip.comのCFOは、AIで自動化と個別化が進めば効率が上がり、広告の費用対効果も良くなると説明。\n・AirbnbのチェスキーCEOは、自然流入が多いので広告をあまり使わずにホテル事業を伸ばせるとし、Booking.comで宿泊事業を率いた人物を招いたことを強調した。",
+      "note": "OTA各社が検索広告からAI・SNSへ集客の場所を移している。ホテルには、写真・説明文・設備情報など、AIが読み取りやすい掲載情報を整えておくことが露出につながる、という話ができる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/finance/ota-marketing-investment-q3-2026",
+          "label": "phocuswire.com"
+        }
+      ],
+      "id": "ota-266"
+    },
+    {
+      "date": "2026-12-05",
+      "dateLabel": "12/5（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "開業の追加：「アパホテル〈鈴鹿白子駅前〉」（三重県鈴鹿市、全125室、近鉄白子駅徒歩1分）が2027/3/7開業、12/4にアパ直で販売開始　コンテナ型の「HOTEL R9 The Yard かすみがうら」（茨城県、全60室）が12/21開業　「大江戸温泉物語Premium 阿智昼神」（長野県阿智村、旧昼神グランドホテル天心）は2027/3/1開業に確定",
+      "body": "・アパホテル鈴鹿白子駅前は、白子ストーリアホテルをフランチャイズで改装して開業。三重県ではアパホテル〈近鉄四日市駅前〉（385室）も2028年2月開業予定。\n・HOTEL R9 The Yard かすみがうらは11/25発表。ダブル55室・ツイン5室（各13㎡）、予約は12/14 15時から。茨城空港から車で約25分。\n・大江戸温泉物語Premium 阿智昼神は12/1発表で、同日予約受付を開始。グループ初のプラネタリウムを設け、Premiumシリーズでは長野県初。",
+      "note": "地方のチェーン系の開業・リブランドが続く。鈴鹿・四日市や阿智村（昼神温泉）の既存ホテルには、開業前後の料金と在庫の出し方を見直す話のきっかけになる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000906.000018265.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://innippon.news/articles/hotel-r9-the-yard-kasumigaura-opening/",
+          "label": "innippon.news"
+        },
+        {
+          "url": "https://innippon.news/articles/oedo-onsen-premium-achi-hirugami-opening/",
+          "label": "innippon.news"
+        }
+      ],
+      "id": "industry-426"
+    },
     {
       "date": "2026-12-04",
       "dateLabel": "12/4（金）",
