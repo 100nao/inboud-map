@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,148 @@
     }
   ],
   "counts": {
-    "items": 564,
-    "dates": 73,
-    "industry": 356,
-    "industryDates": 67,
-    "ota": 208,
-    "otaDates": 67,
+    "items": 569,
+    "dates": 74,
+    "industry": 359,
+    "industryDates": 68,
+    "ota": 210,
+    "otaDates": 68,
     "themes": {
-      "海外OTA": 176,
-      "国内OTA・旅行会社": 85,
-      "新規開業ホテル": 86,
-      "新規フライト情報": 122
+      "海外OTA": 178,
+      "国内OTA・旅行会社": 86,
+      "新規開業ホテル": 87,
+      "新規フライト情報": 123
     }
   },
   "items": [
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "ジェットスター・ジャパン、那覇＝高雄線を12/6に就航　1日1往復・週3日（水・金・日）、片道8,990円から　同社初の沖縄発着の国際線で、那覇＝高雄を直行便で結ぶ日本の航空会社は同社だけ（日経 12/4、発表は9/9）",
+      "body": "・ジェットスター・ジャパンの高雄路線は、2025年就航の成田＝高雄線に続き2つ目。\n・飛行時間は1時間40分〜1時間55分。\n・台湾からの観光客は沖縄を訪れる訪日客の4割を占め、年々増えている。",
+      "note": "沖縄は台湾客の比率が高く、高雄（台湾南部）からの直行便が増えると、那覇市内のホテルで台湾向けの在庫・料金を厚めに出す提案材料になる。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOJC0371O0T01C26A2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/350282",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "id": "industry-428"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "JHAT（hotel MONday グループ）、浅草エリア3軒目のレジデンス型「Premium MONday 浅草 III」（台東区寿、全36室）を2027/3/4に開業（12/4発表）　キッチン・洗濯乾燥機付きで最大6名、銀座線「田原町駅」徒歩約1分",
+      "body": "・グループ43施設目。2026年6月開業の「Premium MONday 浅草 I」、9月開業の「Premium MONday 浅草 II」に続く。\n・コンセプトは「Timeless Japanese Elegance」。縦格子・格天井など和のデザイン。\n・浅草駅（銀座線・浅草線・つくばエクスプレス）からは徒歩約8分。",
+      "note": "浅草・上野でキッチン付き・多人数向けのレジデンス型の開業が続く。家族・グループ客を取り合う既存ホテルには、多人数向け客室の料金と写真の見せ方を見直す話のきっかけになる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000154.000056759.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://ampmedia.jp/2026/12/05/hotel-monday-asakusa3/",
+          "label": "ampmedia.jp"
+        }
+      ],
+      "id": "industry-429"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "日本旅行、国内旅行の期間限定セールを12/2〜16に開催　宿泊プラン・JR/新幹線＋宿・航空券＋宿が対象、2名1室の大人1名料金はチサンバジェット金沢駅前2,400円〜、ノボテル奈良4,400円〜、ホテルグレイスリー田町4,500円〜、ヒルトン東京ベイ1万2,300円〜、ヒルトン東京3万9,800円〜など（TRAICY 12/5）",
+      "body": "・対象は宿泊プラン、JR・新幹線と宿のセット、航空券と宿のセット。\n・ほかに成田ゲートウェイホテル4,400円〜、デイナイスホテル東京5,500円〜、リーガグラン京都6,400円〜、ザ パーク フロント ホテル アット ユニバーサル・スタジオ・ジャパン9,100円〜、東京ドームホテル1万4,400円〜、グランドニッコー東京ベイ舞浜1万5,700円〜、ホテル京阪ユニバーサル・タワー1万8,500円〜。",
+      "note": "楽天トラベルのスーパーSALE（〜12/28）と時期が重なり、年末前の国内需要を各社がセールで取り合っている。セールに参加するかどうかは、12月の空室状況と年明けの閑散期を見て決める話につなげる。",
+      "sources": [
+        {
+          "url": "https://en.traicy.com/posts/2026120543110/",
+          "label": "en.traicy.com"
+        }
+      ],
+      "id": "industry-430"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "RateHawkを運営するEmerging Travel Group（UAE）、タイでホテルとの直接契約を拡大　直接契約の比率は予約の約1割（18か月前は2%未満）、プーケットのチャネルマネージャーHoteliers.Guru（2,000超の施設）と連携（Skift 12/4）",
+      "body": "・チャネルマネージャー経由で、RateHawk・ZenHotels・Roundtripを各ホテルの販売先に加える仕組み。参加は各ホテルが選ぶ。\n・仕入れの大半は今も約350の外部サプライヤー（Agodaなどを含む）経由。直接契約なら中間の取り分がなくなる。HBX Groupの取り分（テイクレート）は2026年度に7.6%（前年8.8%）へ下がった。\n・タイの2〜4つ星の独立系ホテルは予約の60〜80%をOTAから得て、手数料は15〜18%。卸の料金がホテル自身より安くネットに出ることが「時々」ある。\n・Hoteliers.Guruは料金パリティの監視機能を持たず、ホテル側と販売先に任せている。",
+      "note": "卸（B2B）経由の料金が一般向けサイトに安く流れると料金パリティが崩れる。日本のホテルにも、卸に出す料金の管理と、各サイトの料金差の確認をあわせて話す材料になる。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/04/ratehawk-owner-sources-far-more-thai-rooms-direct-but-hotels-carry-the-rate-risk/",
+          "label": "skift.com"
+        }
+      ],
+      "id": "ota-268"
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "ヤノルジャ（Yanolja）のホテル向けIT子会社Yanolja Cloud Solution、外部ソフトを23分野（決済・清掃・会計など）でつなぐAPIと、ClaudeやChatGPTで売上・予約・稼働を自然な言葉で聞けるMCPモジュールを開始（PhocusWire 12/4）",
+      "body": "・APIで、ホテルは決済・ハウスキーピング・会計など23の業務分野の外部ソフトとつなげられる。\n・MCPモジュールでは、ClaudeやChatGPTから連携の設定や、売上・予約・稼働などの施設データの照会ができる。\n・どちらも追加料金のオプション。",
+      "note": "韓国のOTA大手ヤノルジャが、ホテルのデータをAIから直接扱える仕組みを出した。ホテルの運営システムとAIの連携が進んでいる例として紹介できる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/travel-tech-news-briefs/2026/december-4",
+          "label": "phocuswire.com"
+        }
+      ],
+      "id": "ota-269"
+    },
     {
       "date": "2026-12-05",
       "dateLabel": "12/5（土）",
