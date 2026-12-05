@@ -17,20 +17,68 @@
     }
   ],
   "counts": {
-    "items": 569,
+    "items": 571,
     "dates": 74,
-    "industry": 359,
+    "industry": 360,
     "industryDates": 68,
-    "ota": 210,
+    "ota": 211,
     "otaDates": 68,
     "themes": {
       "海外OTA": 178,
-      "国内OTA・旅行会社": 86,
+      "国内OTA・旅行会社": 87,
       "新規開業ホテル": 87,
       "新規フライト情報": 123
     }
   },
   "items": [
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-431",
+      "headline": "九州ふっこう応援割、12/7 10時に楽天トラベル（福岡）・じゃらん（福岡・宮崎）・名鉄観光（熊本・鹿児島）・JTB窓口（熊本第2弾）が一斉に販売再開・開始。一休.comは熊本第2弾を12/10正午発売",
+      "body": "・ホテトク（12/4夜時点のまとめ、熊本県公式OTA一覧12/4更新を参照）。\n・楽天は福岡1泊727枚。\n・JTBは鹿児島に3,405枚を追加済み、エアトリは12/4 18:30に長崎を再販売。\n・HISは熊本第2弾が12/4正午開始で即日終了、熊本第1弾・大分は受付中。\n・熊本第2弾の宿泊対象は2027/1/4〜2/21、割引は最大60%。\n・各サイトの枚数・時刻はまとめサイトの情報で、各OTAの公式告知で要確認。",
+      "note": "・九州の施設では、12/7・12/10の販売再開で国内OTA経由の予約が一気に動く見込み。Trip.comでの熊本第2弾の掲載状況（12/1配信）と合わせて在庫・料金の配分を確認。東京の施設への直接の影響は小さい。",
+      "sources": [
+        {
+          "url": "https://hotetoku.com/deals/kyushu-fukkou-ouenwari-2026",
+          "label": "hotetoku.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "dateLabel": "12/6（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-270",
+      "headline": "ヘラルボニー・JTB・JAL・日鉄興和不動産、障害の有無にかかわらず移動の選択肢を広げる「THE FIRST MOVE PROJECT」を始動（3年計画）",
+      "body": "・トラベルボイス（12/4）。\n・当事者・家族との対話から移動や外出を妨げる課題を整理し、各社の事業・施設で取り組みを進め、進捗を可視化。\n・3年目に成果を発信する計画。\n・ヘラルボニーの2023年調査では、発達障害や感覚過敏のある人の家族の75.6%が「外出先で目的を果たせずに帰ったことがある」と回答。",
+      "note": "・アクセシビリティ対応（ユニバーサルルーム、情報提供）は大手旅行会社・航空会社も重視し始めている。対応客室を持つホテルには、OTAの施設情報での掲載充実を勧める話題に。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261204-160960",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "dateLabel": "12/6（日）",
