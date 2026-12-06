@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,96 @@
     }
   ],
   "counts": {
-    "items": 571,
-    "dates": 74,
-    "industry": 360,
-    "industryDates": 68,
-    "ota": 211,
-    "otaDates": 68,
+    "items": 574,
+    "dates": 75,
+    "industry": 362,
+    "industryDates": 69,
+    "ota": 212,
+    "otaDates": 69,
     "themes": {
-      "海外OTA": 178,
+      "海外OTA": 179,
       "国内OTA・旅行会社": 87,
-      "新規開業ホテル": 87,
-      "新規フライト情報": 123
+      "新規開業ホテル": 88,
+      "新規フライト情報": 124
     }
   },
   "items": [
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "カンタス航空、新千歳＝シドニー線を12/7に今季の運航再開　2027/3/31までの季節定期便（A330-200）、12/16〜1/31は最大週5便に増便し、今季の座席数は前季比50%超増の約3万5,000席",
+      "body": "・運航は12/7〜15が週3便（月・水・土）、12/16〜2027/1/31が週5便（月・水・木・土・日）、2月は週4便、3月は週3便。前季は週3便だった。\n・ダイヤはQF108 新千歳19:40→シドニー翌8:35、QF107 シドニー9:05→新千歳17:55。\n・北海道のスキーリゾートを訪れるオーストラリア客の需要が中心。新千歳には今月、ユナイテッド航空のサンフランシスコ線（12/11）、エア・カナダのバンクーバー線（12/17）も就航予定。",
+      "note": "ニセコ・富良野・札幌は年末年始〜1月にオーストラリア客の長期滞在が増える。北海道のホテルには、連泊割や早期の在庫の出し方を、豪州市場向けに話す材料になる。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/07/qantas-resume-cts-syd-3/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://news.qantas.com/media-releases/2026/qantas-doubles-capacity-on-popular-sydney-sapporo-service",
+          "label": "news.qantas.com"
+        }
+      ],
+      "id": "industry-432"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "Eave Hospitality（Section L運営）、新ブランド「Monograph Hotels」第1号の「The Monograph Kyoto Gojo」（京都・五条エリア、全46室）を2027年2月に開業（12/3発表）　予約受付は2027年1月下旬から",
+      "body": "・五条坂の清水焼と南座の歌舞伎文化から着想したデザイン。ブランド初のクラブラウンジ「The Study」で朝食やドリンクを出す。\n・オーナーは香港の投資会社AB Capital。\n・Eave Hospitalityは京都を皮切りに、国内の都市部や地方の観光地への展開も検討している。",
+      "note": "京都の五条周辺では2027年3月に三井ガーデンホテル京都五条（207室）も開業予定。近隣の既存ホテルには、2〜3月の新規開業で競合が増える前提で、料金と客室写真の見直しを話すきっかけになる。",
+      "sources": [
+        {
+          "url": "https://micetimes.jp/the-monograph-kyoto-gojo/",
+          "label": "micetimes.jp"
+        }
+      ],
+      "id": "industry-433"
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "ホテル卸のWebBeds、2026年4〜9月期（1H27）は予約件数＋10%、取扱高（TTV）32億豪ドル（＋1%、為替を除くと＋9%）、売上はユーロ建てで＋17%（11/25発表）　スペインの税務調査で5,700万豪ドルを引き当て",
+      "body": "・TTVマージン（取扱高に対する収益の割合）は6.7%（前年6.5%）。直接契約の拡大とAIによる価格設定でマージンが上がった。\n・伸びが最も大きいのは米州。ホテルとの直接契約の人員にも投資を続ける。\n・10月はユーロ建てでTTV＋8%、売上＋12%。通期のTTVマージンは6.5%以上の見通し。\n・B2B（旅行会社向け）に加え、B2C向けにも販売先を広げている。",
+      "note": "卸（B2B）各社はホテルとの直接契約を増やし、マージンを上げている。日本のホテルには、卸に出す料金が一般サイトに安く流れていないかの確認と、卸ごとの販売実績の見直しをあわせて話す材料になる。",
+      "sources": [
+        {
+          "url": "https://webbedsgroup.com/news/1h27/",
+          "label": "webbedsgroup.com"
+        }
+      ],
+      "id": "ota-271"
+    },
     {
       "date": "2026-12-06",
       "dateLabel": "12/6（日）",
