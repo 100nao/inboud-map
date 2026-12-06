@@ -17,20 +17,120 @@
     }
   ],
   "counts": {
-    "items": 574,
+    "items": 578,
     "dates": 75,
-    "industry": 362,
+    "industry": 365,
     "industryDates": 69,
-    "ota": 212,
+    "ota": 213,
     "otaDates": 69,
     "themes": {
-      "海外OTA": 179,
+      "海外OTA": 180,
       "国内OTA・旅行会社": 87,
       "新規開業ホテル": 88,
       "新規フライト情報": 124
     }
   },
   "items": [
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-434",
+      "headline": "日本のホテル平均客室単価（ADR）、2026年10月は2万4,236円（前年同月比+9.3%）で1996年の統計開始以来の最高値。RevPARも2万204円で過去最高（STR集計・日経報道）",
+      "body": "・日本経済新聞（12/3）がSTR集計として報道（亜洲日報・Nikkei Asiaも12/3〜12/4に紹介）。\n・10月ADRは今年4月の記録を半年で更新。\n・中国からの訪日客は10月37万9,500人（−47.0%）と半減した一方、韓国103万5,800人（+19.4%）など20カ国・地域が10月として過去最多で、全体は391万人。\n・欧米客の増加とリピーターの地方周遊が単価を押し上げたとの分析。\n・直近12カ月のRevPAR伸び率は中部+13.6%、北海道+12.7%、東京+11.1%。\n・中部の10月ADRは1万8,717円（+23.5%、アジア大会の宿泊需要も影響）。\n・パレスホテル東京は11月ADR 13万1,900円（+9.1%）、外国人比率82.3%。\n・STRは全国の単価がすでに高水準のため今後の上昇は緩やかになると予想。",
+      "note": "・中国客が半減しても全国の単価は過去最高、という外部データ。中国依存度の高いホテルには、欧米・韓国・台湾向けの露出強化で単価を維持する提案の裏付けに使える。\n・STRは「今後の上昇は緩やか」と見ており、年明け以降の料金の上げ過ぎには注意を促す材料にも。東京より中部・北海道の伸びが大きい点も押さえておく。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUB241GH0U6A121C2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://japan.ajunews.com/view/20261203180070146",
+          "label": "japan.ajunews.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-435",
+      "headline": "福岡県「ふくおか平日おトク旅」、12/16〜2027/2/26の平日宿泊を20%（1人1泊最大3,000円）助成。じゃらん・楽天トラベルなど宿泊予約サイトでも割引",
+      "body": "・観光経済新聞（11/27、県発表は11/13）。\n・閑散期の需要喚起と、休日に都市部へ集中する宿泊の分散が狙い。\n・土曜と1/10の宿泊は対象外。\n・福岡市・北九州市の宿泊は対象外。\n・割引方法は①登録施設での直接割引（現地払いのみ）②県内の登録旅行会社の商品③じゃらん・楽天トラベルなど予約サイトでの割引。\n・九州ふっこう応援割（福岡分は12/7から楽天・じゃらんで再開）とは別の県事業。",
+      "note": "・福岡県内（福岡市・北九州市以外）の施設では、平日の国内需要が国内OTA経由で動きやすくなる。Trip.comが対象サイトに入るかは記事に記載がないため、県事務局の告知で要確認。\n・東京の施設への直接の影響はない。",
+      "sources": [
+        {
+          "url": "https://www.kankokeizai.com/2611271400kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-272",
+      "headline": "Google、Hotel Centerの「無料の予約リンク」の表示回数の集計方法を12/1から変更。リアルタイムの料金更新時の重複カウントをなくすため、表示回数は減り、CTRは上がる可能性",
+      "body": "・PPC Land（12/4）がHotel Centerのヘルプ告知（12/1付）を紹介。\n・Googleは「レポートの精度改善のみで、実際のクリック・トラフィック・露出・有料広告・請求には影響しない」と説明。\n・減少幅、重複がいつから起きていたか、12/1以前のデータを修正するかは示していない。\n・無料の予約リンクは入札でなく、ユーザーの好み・提供価値・ランディングページ・過去の料金精度で順位が決まる仕組み。",
+      "note": "・ホテルが直販の無料リンクの実績を前月比で見ると、12月から表示回数が減ってCTRが上がって見える。数字の変化は集計方法の変更によるもので、露出が落ちたわけではないと説明できるようにしておく。\n・11/25配信のGoogleホテル広告の検索広告への統合とは別の話。",
+      "sources": [
+        {
+          "url": "https://ppc.land/same-clicks-fewer-impressions-google-fixes-its-free-hotel-link-count/",
+          "label": "ppc.land"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "dateLabel": "12/7（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-436",
+      "headline": "米フィンテックのFlex、ホテル直販・決済のスタートアップSelfbookを買収（金額非公表）。累計約42億ドルのホテル予約を処理、富裕層向け旅行サービスの基盤に",
+      "body": "・Skift（12/1 米国時間）。\n・Selfbookはホテルの予約と決済を自社で管理しやすくするサービスで、2022年に評価額3億ドル。\n・Flexは年商200万〜1億ドルの事業オーナー向けの金融サービスで、Selfbookを高級ホテル2,500軒超・プライベート機などを扱う「Flex Beyond」（AIエージェントと人のコンシェルジュ）の基盤にする。\n・Robinhood・Atlas・Perplexityの旅行機能も支えるとしている。\n・Flex Beyondのサイトはホテル向けに「Selfbook Directのサポートは限定的」としており、ホテル向け直販ツールの扱いが変わる可能性。\n・Capital One（Hopperの技術）、JPモルガン（Frosch）など、金融会社が旅行の予約機能を買う流れの一つ。\n・日本のホテルへの影響は記事に記載なし。",
+      "note": "・カード会社・金融アプリが高級ホテルの送客チャネルになる動き。ラグジュアリー施設との打合せで、OTA以外の新しい販路として話題にできる程度。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/01/hotel-tech-startup-selfbook-acquired-by-flex-as-fintech-pushes-deeper-into-travel/",
+          "label": "skift.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "dateLabel": "12/7（月）",
