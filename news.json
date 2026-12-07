@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,144 @@
     }
   ],
   "counts": {
-    "items": 578,
-    "dates": 75,
-    "industry": 365,
-    "industryDates": 69,
-    "ota": 213,
-    "otaDates": 69,
+    "items": 583,
+    "dates": 76,
+    "industry": 368,
+    "industryDates": 70,
+    "ota": 215,
+    "otaDates": 70,
     "themes": {
-      "海外OTA": 180,
-      "国内OTA・旅行会社": 87,
-      "新規開業ホテル": 88,
-      "新規フライト情報": 124
+      "海外OTA": 181,
+      "国内OTA・旅行会社": 88,
+      "新規開業ホテル": 90,
+      "新規フライト情報": 125
     }
   },
   "items": [
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "スターラックス航空、福岡＝台北（桃園）線の期間増便を追加　2027/1/18〜3/27は週5往復を上乗せし週12往復に（12/7報道）",
+      "body": "・12/1〜2027/1/17は火・土・日の週3往復を増便し週10往復で運航中。\n・2027/1/18〜3/27は月・火・木・土・日の週5往復を増便し週12往復に。\n・追加便はJX843 福岡12:10（木曜は15:00）→台北、JX842 台北7:45（木曜は9:45）→福岡。機材はA321neoまたはA330neo。航空券は販売中。",
+      "note": "春節（2027年2月）を含む1〜3月に台湾からの座席がさらに増える。福岡・九州のホテルには、台湾向けの在庫と料金を1〜3月まで厚めに出す話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261207395342/",
+          "label": "traicy.com"
+        }
+      ],
+      "id": "industry-437"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "共立メンテナンス、ドーミーインの新ブランド「ドーミーSTAY」第1号「堂島川温泉 天神の湯 ドーミーSTAY梅田東」（大阪市北区西天満、全123室）を2027/2/17にプレオープン　12/7から公式サイトで予約受付",
+      "body": "・南森町駅2番出口から徒歩約4分、JR大阪天満宮駅から徒歩約7分。地上8階。\n・客室は禁煙ダブル80室・ハリウッドツイン42室・ファミリー1室。最上階に自家源泉の天然温泉大浴場と高温ドライサウナ（オートロウリュ）。\n・料金はダブル1名朝食付8,700円〜、ツイン2名利用で1名7,200円〜。\n・「ドーミーSTAY」は温泉・サウナ・朝食を残しつつ運営を効率化した、短期〜長期滞在向けの次世代型ドーミーイン。",
+      "note": "梅田東・南森町エリアでは2/26に三井ガーデンホテル大阪堂島浜プレミア（220室）も開業する。近隣ホテルには、2月以降の競合増を前提に、連泊・長期滞在プランと料金の見直しを話す材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000506.000030012.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "id": "industry-438"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "大阪の12月〜2月の開業：「ソラリア西鉄ホテル大阪本町」（本町駅直結、202室）が12/18、「三井ガーデンホテル大阪堂島浜プレミア」（北区堂島浜、地上25〜31階・全220室）が2027/2/26開業　大阪市中央区の10月の推定ADRは12,985円（2024年同月比＋11.2%）",
+      "body": "・ソラリア西鉄ホテル大阪本町は御堂筋線本町駅2番出口直結。半径1km圏の客室は2026年末で100軒・17,911室（ホテルバンク）。\n・大阪市中央区の推定ADRは9月10,600円、10月12,985円。推定稼働率は9月82.9%・10月91.8%（ホテルバンク）。\n・三井ガーデンホテル大阪堂島浜プレミアは堂島川を望むテラス、ゲストラウンジ、レストラン&バーを備え、JR大阪駅から徒歩約10分（トライシー 12/8）。",
+      "note": "本町・梅田周辺の既存ホテルには、新規の在庫が出る12月〜2月に、料金と客室写真・施設情報を見直してOTA上の見え方で負けないようにする提案につなげる。",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/supply-pipeline/solaria-nishitetsu-hotel-osaka-honmachi-opening-2026-12-18-202-rooms-1km-supply-chuo-ku-adr/",
+          "label": "hotelbank.jp"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261208380863/",
+          "label": "traicy.com"
+        }
+      ],
+      "id": "industry-439"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "日本旅行、旅行の後から領収証でふるさと納税を申請できる「あとからふるさと 応援納税®」を12/7開始　仙台市・品川区・千葉市・小田原市・下田市・奈良市・桑名市・鳥羽市・那智勝浦町・石垣市・青森県の11自治体から",
+      "body": "・日本旅行の個人向けサイトで予約・決済し、2026/1/1〜11/30に対象自治体の宿泊施設に泊まった客が対象。対象者にはメールで案内。\n・今年度分の申請は2026年12月末まで。\n・DmcMCソリューションズと連携。対象自治体は順次広げる。",
+      "note": "旅行会社が、ふるさと納税を宿泊の予約後・旅行後に結びつける動き。対象自治体のホテルには、日本旅行経由の予約の取り込みと、自治体の施策との組み合わせを話す材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000001038.000004858.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "id": "ota-273"
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Meta、AIエージェント「Muse」をEU27か国で提供開始（12/7）　Accor・eDreams Odigeo・Trivago・GetYourGuideなどと連携、Expedia・Agoda・Klookとはすでに提携",
+      "body": "・ドイツ・フランス・スペインでの旅行パートナーにAccor、eDreams Odigeo、Flix、GetYourGuide、Sixt、Trivagoを挙げた。\n・AccorはALL Accorの予約と会員プログラムをMuseに接続。Trivagoは米国・カナダ・日本・英国に続き欧州でも料金比較データを提供。\n・一方、United航空は11月に第三者のAIエージェントのアプリ・サイト利用を遮断している（PhocusWire）。",
+      "note": "AIエージェント経由の予約は、OTAやメタサーチの料金・在庫データを通じて行われる。ホテルには、各OTAとメタサーチでの料金と施設情報をそろえておくことが、AI上での露出につながると説明できる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/technology/meta-expands-muse-ai-agent-to-eu-broadens-travel-partnerships",
+          "label": "phocuswire.com"
+        }
+      ],
+      "id": "ota-274"
+    },
     {
       "date": "2026-12-07",
       "dateLabel": "12/7（月）",
