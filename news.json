@@ -17,20 +17,100 @@
     }
   ],
   "counts": {
-    "items": 583,
+    "items": 586,
     "dates": 76,
-    "industry": 368,
+    "industry": 370,
     "industryDates": 70,
-    "ota": 215,
+    "ota": 216,
     "otaDates": 70,
     "themes": {
-      "海外OTA": 181,
+      "海外OTA": 182,
       "国内OTA・旅行会社": 88,
       "新規開業ホテル": 90,
       "新規フライト情報": 125
     }
   },
   "items": [
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": true,
+      "id": "industry-440",
+      "headline": "tripla、サイトコントローラー「tripla Link」（海外子会社が運営）に不正アクセス。約2,000施設（国内38施設）の宿泊者の氏名・連絡先・予約番号・宿泊日が漏えいした可能性（12/3公表）",
+      "body": "・tripla適時開示（12/3）・日経（12/3）・eSecurity Planet（12/5）。\n・インドネシア法人とシンガポール法人が運営するチャネルマネージャー（日本では「tripla Link」）で、11/21ごろから不正な活動があり11/26に発見。\n・漏えいした可能性がある情報は氏名・メールアドレス・電話番号・予約番号・施設名・宿泊日（全員の全項目の漏えいを確認したわけではない）。\n・日本の施設の予約にはカード情報は含まれず、日本国外の施設では一部にカード番号の下4桁が含まれた可能性。\n・決済システムへのアクセスや予約の改ざんは公表時点で確認されていない。\n・該当アカウントの停止・脆弱性の修正を行い、個人情報保護委員会に報告、影響施設には個別連絡。\n・影響を受けた宿泊者の人数は非公表。",
+      "note": "・tripla Link／tripla Bookを使う施設には、自施設が対象か、どの予約が対象か、宿泊者への連絡を誰が行うかをtriplaに確認するよう伝えられる。\n・施設名と宿泊日を知った第三者が「予約確認」「決済失敗」を装うフィッシングの材料にしやすい情報。OTA経由の予約者からの問い合わせが増える可能性があり、フロントでの案内（カード情報をメールで求めない等）をそろえておくとよい。",
+      "sources": [
+        {
+          "url": "https://www2.jpx.co.jp/disc/51360/140120261203591509.pdf",
+          "label": "www2.jpx.co.jp"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUC039MB0T01C26A2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://www.esecurityplanet.com/ja/threats/news-tripla-hotel-booking-data-breach-japan-apac-ja/",
+          "label": "esecurityplanet.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-441",
+      "headline": "三重県伊勢市、宿泊税条例案を12/7の市議会に提出。1泊5,000円以上の宿泊で料金に応じ1人200〜800円、12/23採決予定・可決なら来年秋ごろ導入見通し。一部旅館は説明不足と反発",
+      "body": "・名古屋テレビ（12/7）。\n・見込み税収は年約2億円で、伊勢市駅の手荷物預かり所・コインロッカーの拡充や、日帰り客の多い市への宿泊誘致PRに使う方針。\n・東海3県では鳥羽市・高山市・常滑市などがすでに導入。\n・旅館経営者からは「詳しい説明や賛否を聞く場がなかった」との声や、繁忙期と平日で税額が変わる段階制は宿側の把握・説明の負担が大きいとの指摘。\n・導入には総務大臣の同意が必要。",
+      "note": "・料金に応じた段階制（200〜800円）は、OTA上の表示料金と現地徴収額の説明が複雑になりやすい。伊勢志摩エリアの施設とは、税込表示・現地払いの案内方法を事前に確認しておく。\n・東京の施設への直接の影響はない。",
+      "sources": [
+        {
+          "url": "https://www.nagoyatv.com/news/?id=038354",
+          "label": "nagoyatv.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "dateLabel": "12/8（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-275",
+      "headline": "Trip.com、新CM（広瀬アリスさん出演）と連動した「旅が劇的スムーズ キャンペーン」を12/27まで実施。週替わりセールで12/7〜13は三井ガーデンホテルズなどのホテルウィーク、都内バス停広告も",
+      "body": "・Trip.com International Travel Japanのプレスリリース（12/7）。\n・12/7〜13のホテルウィークは三井ガーデンホテルズ、ホテルオークラ神戸・福岡、ホテル日航アリビラ、ザ・ゲートホテル京都高瀬川 by HULIC。\n・12/14〜20は航空券ウィーク（チャイナエアライン）。\n・12/21〜27のホテルウィークはホテル ヴィラフォンテーヌ、ザ・ゲートホテル横浜 by HULIC、センチュリーマリーナ函館、フサキビーチリゾート、ストリングスホテル名古屋。\n・都内バス停で12/27までブランド広告、12/14から首都圏・関西圏のイオンタウンのデジタルサイネージや大阪・なんばでも広告を展開予定。",
+      "note": "・国内の日本人向け販促が強まっている時期。ホテルとの打合せでは、週替わりのプレミアムパートナー枠やCM・屋外広告の露出を、次回の特集参加の提案材料に使える。\n・広瀬アリスさんの新CMは11/13配信済み。今回はキャンペーン内容とラインアップが新しい情報。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000076.000159353.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "dateLabel": "12/8（火）",
