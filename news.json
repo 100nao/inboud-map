@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,196 @@
     }
   ],
   "counts": {
-    "items": 586,
-    "dates": 76,
-    "industry": 370,
-    "industryDates": 70,
-    "ota": 216,
-    "otaDates": 70,
+    "items": 593,
+    "dates": 77,
+    "industry": 372,
+    "industryDates": 71,
+    "ota": 221,
+    "otaDates": 71,
     "themes": {
-      "海外OTA": 182,
-      "国内OTA・旅行会社": 88,
-      "新規開業ホテル": 90,
-      "新規フライト情報": 125
+      "海外OTA": 184,
+      "国内OTA・旅行会社": 91,
+      "新規開業ホテル": 91,
+      "新規フライト情報": 126
     }
   },
   "items": [
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "JAL、成田＝フェニックス（米アリゾナ州）線を2027年9月上旬ごろ新規開設　日本初の直行定期便、787型機で毎日運航・アメリカン航空とコードシェア（12/8発表）",
+      "body": "・JALとアメリカン航空の太平洋共同事業の一環で、運航はJAL。JALの北米乗り入れは10地点目。\n・フェニックスはアメリカン航空のハブで、同一ターミナルで米国内・メキシコなどへ乗り継げる。\n・具体的なダイヤ・販売時期は未定。関係当局の認可が前提。",
+      "note": "米国南西部・アリゾナ（半導体産業の集積地）からの訪日に新しい直行ルートができる。2027年秋以降、成田・東京のホテルには米国のビジネス需要の取り込みを話す材料になる。",
+      "sources": [
+        {
+          "url": "https://press.jal.co.jp/ja/release/202612/009844.html",
+          "label": "press.jal.co.jp"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/356025",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "id": "industry-442"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "ハイアット、「パーク ハイアット 大阪」（大阪市北区梅田1丁目、新生「大阪マルビル」25〜38階、約130室）を2032年開業予定と12/8発表　大和ハウス工業が開発、ビルは地上42階・高さ約190mで12/9着工",
+      "body": "・大和ハウス工業とハイアットの関連会社の契約に基づき、ハイアットが運営。レストラン・バー、会議・宴会施設、スパ、プールなどを備える。\n・ビルは地下3階・地上42階、2031年竣工予定。20〜24階には中長期滞在向けのレジデンシャルホテル（約80室、大和ハウスリアルティマネジメント運営）。\n・パーク ハイアットは世界51軒（2026年9月末、東京・ニセコを含む）。",
+      "note": "梅田でのラグジュアリーの供給は2032年と先の話。大阪の高単価帯ホテルには、長期の競合増の見通しとして共有できる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000140.000008031.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.prenica.jp/news/realestate-construction/3720-9c851275/",
+          "label": "prenica.jp"
+        }
+      ],
+      "id": "industry-443"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "阪急交通社、エミレーツ航空と戦略的パートナーシップの覚書を12/8締結　ファースト・ビジネス・プレミアムエコノミー利用の商品を拡充、記念ツアー全31コースを同日から販売",
+      "body": "・連携内容は、エミレーツのネットワークを使った新商品の開発、上位クラスを使う商品の拡充、全国でのプロモーションと新規顧客の開拓の3点。\n・エミレーツは成田・羽田・関西からドバイへ直行便を運航。\n・記念商品の例は「憧れのスイス・アルプス4大名峰6日間」（2027/6/27・30発、39万9,000円）、「感動のトルコ大周遊10日間」（2027年5〜6月、29万9,000円）。",
+      "note": "大手旅行会社が高単価の海外旅行商品に力を入れている。国内ホテル向けの話題としては小さいが、旅行会社の動きとして押さえておく。",
+      "sources": [
+        {
+          "url": "https://tms-media.jp/posts/102325/",
+          "label": "tms-media.jp"
+        }
+      ],
+      "id": "ota-276"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "じゃらんnet、ドコモと「エントリー＆dポイント設定で対象宿予約・チェックアウトすると最大65％ポイント追加還元」を12/1から実施　対象宿の予約で10%＋エントリーで5%、dポイント設定で抽選最大50%",
+      "body": "・通常の2%と合わせて17%還元、抽選の1等（150名、上限5万ポイント）で最大67%還元。\n・3か月ごとに実施。第1回は2026/12/1〜2027/2/28予約・3/31までの宿泊。2027年11月末の予約まで4回。\n・抽選の対象は、予約時点でリクルートIDのメインのポイントをdポイントに設定していることが条件。",
+      "note": "じゃらんが対象宿の予約に高い還元を付けている。対象宿に入っているホテルは、1〜3月の需要の取り込みでじゃらん側が強くなる。Trip.com側でも同時期の露出・クーポンの提案につなげる。",
+      "sources": [
+        {
+          "url": "https://www.poitan.jp/archives/197194",
+          "label": "poitan.jp"
+        }
+      ],
+      "id": "ota-277"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "楽天トラベル、「海外旅行ポイント＋10％キャンペーン」を12/5〜22に再び開催　2027/1/1〜2/28の海外の対象ホテルの宿泊で10%追加、上限15,000ポイント",
+      "body": "・エントリーが必要。海外楽パック、欧州・オセアニア・北米（一部）・中国（一部）・ベトナム・マレーシアなどのホテル、Booking.comの予約は対象外。\n・ポイントは2027年4月15日ごろまでに、有効期限6か月の期間限定ポイントで付与。\n・11月にも同名のキャンペーン（12/1〜宿泊分）を実施していた。",
+      "note": "楽天は日本人の海外旅行（1〜2月）の取り込みを続けている。国内ホテル向けの話題としては小さいが、OTAの販促の動きとして押さえておく。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261208395352/",
+          "label": "traicy.com"
+        }
+      ],
+      "id": "ota-278"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Agoda、アプリに旅程づくりの新機能「Trip Planner Canvas」を導入（12/8）　予約済みの航空券・宿・アクティビティと検討中の候補を日ごとの旅程にまとめ、AIアシスタントと連携",
+      "body": "・Google マップの移動時間・距離を表示し、予約済み・保存した場所を地図上にピンで出す。\n・検討中のホテル・航空券・アクティビティを保存・料金比較し、旅程に追加できる。\n・Agodaの掲載はバケーションレンタル600万件超、航空路線13万、アクティビティ30万。",
+      "note": "OTA各社が旅程づくりから予約までを自社アプリにまとめる動き（Trip.comの「Trip. Planner」と同じ方向）。ホテルには、OTAの旅程・地図上で選ばれるよう、写真・立地・アクセス情報をそろえる話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.ttgasia.com/2026/12/08/agoda-introduces-trip-planning-tool-in-mobile-app/",
+          "label": "ttgasia.com"
+        }
+      ],
+      "id": "ota-279"
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking Holdings",
+      "categoryLabel": "Booking Holdings",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Booking Holdings CFO、会員プログラム「Genius」を2027年初めに見直す方針（12/8、Nasdaq投資家会議）　トラフィックの約3分の2は直接流入、Geniusレベル2・3がBooking.comの予約の50%台後半",
+      "body": "・汎用AIエージェントへの流出リスクには、自社のAIエージェント（Vayo・Lola・PricelineのPenny）、会員プログラム、ブランドへの投資で対応すると説明。\n・470万施設に何度も問い合わせるのはコスト・遅延の面で難しく、中抜きのリスクは低いとの見方。\n・残り3分の1の有料流入では、AIエージェント・LLM各社との連携でGoogle依存を下げたいとした。",
+      "note": "Booking.comのGenius見直しは、ホテル側の割引負担（Genius料金）にも関わる。2027年初めの発表を見て、Booking.comのGenius割引とTrip.comの会員料金の比較を話す材料にする。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/online/booking-holdings-cfo-flags-risk-of-shift-from-direct-to-paid-channels",
+          "label": "phocuswire.com"
+        }
+      ],
+      "id": "ota-280"
+    },
     {
       "date": "2026-12-08",
       "dateLabel": "12/8（火）",
