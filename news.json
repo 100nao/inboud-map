@@ -17,20 +17,68 @@
     }
   ],
   "counts": {
-    "items": 593,
+    "items": 595,
     "dates": 77,
-    "industry": 372,
+    "industry": 373,
     "industryDates": 71,
-    "ota": 221,
+    "ota": 222,
     "otaDates": 71,
     "themes": {
       "海外OTA": 184,
-      "国内OTA・旅行会社": 91,
+      "国内OTA・旅行会社": 92,
       "新規開業ホテル": 91,
       "新規フライト情報": 126
     }
   },
   "items": [
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-444",
+      "headline": "Amadeus、ホテル向けレベニューマネジメント大手IDeaSの買収で最終交渉と報道（Skift 12/7スクープ）。想定額12億〜15億ドル、年内発表の可能性",
+      "body": "・Skift（12/7、業界関係者の話）。\n・AmadeusがSAS Institute傘下のIDeaS（Ideas Revenue Solutions）を買収する方向で交渉が進んでおり、規模は12億〜15億ドルと報じられた。\n・最終契約の締結は確認できておらず、交渉が破談になる可能性もある。\n・Amadeusは「うわさや憶測にはコメントしない」。\n・IDeaSは3万4,000超の施設で使われ、ヒルトンやハイアットも顧客。\n・ライバルのSabreはホテル向けソフト事業をTPGに売却（2025年7月、11億ドル）し、FLYRもホテル向けRM事業をDuettoに売却（10月）。\n・IDeaSには米国で客室料金のカルテルを巡る訴訟が係属中（9月に棄却申し立てが退けられた段階で、主張は未立証）。",
+      "note": "・RMS（料金設定）とAmadeusの配信・GDS・データ事業が一つの会社にまとまる可能性。IDeaSを使うホテル（外資系チェーン中心）とは、料金・在庫の配信設定が変わるかを今後確認する話題になる。\n・現時点では報道ベースで、正式発表ではない点に注意。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/07/amadeus-nears-billion-dollar-deal-to-buy-hotel-revenue-management-leader-ideas/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dateLabel": "12/9（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-281",
+      "headline": "近畿日本ツーリスト、KNTポイントサービスを2028年3月31日で終了。会員規約を2027年1月5日に改定、メンバーズクラブ会員制度は継続",
+      "body": "・近畿日本ツーリストのお知らせ（12/7）。\n・システム基盤の更改に伴う終了。\n・2027年4月1日以降に付与されるポイントは有効期限を一律2028年3月31日に変更し、付与は2028年3月1日で終了（2028年1月31日までに帰着した旅行商品が対象）。\n・国内宿泊でのポイント利用は2028年3月31日宿泊分まで。\n・改定前に契約した顧客で有効期限が短くなるポイントには、未使用分相当の旅行代金割引クーポンを2028年4月下旬めどに発行する。",
+      "note": "・KNT経由の国内宿泊でポイントを訴求材料にしている施設には、2027〜28年にかけて販促の打ち出し方が変わる可能性がある程度の参考情報。後継の仕組みは発表されていない。",
+      "sources": [
+        {
+          "url": "https://www.knt.co.jp/105086/",
+          "label": "knt.co.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "dateLabel": "12/9（水）",
