@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,284 @@
     }
   ],
   "counts": {
-    "items": 595,
-    "dates": 77,
-    "industry": 373,
-    "industryDates": 71,
-    "ota": 222,
-    "otaDates": 71,
+    "items": 605,
+    "dates": 78,
+    "industry": 378,
+    "industryDates": 72,
+    "ota": 227,
+    "otaDates": 72,
     "themes": {
-      "海外OTA": 184,
-      "国内OTA・旅行会社": 92,
-      "新規開業ホテル": 91,
-      "新規フライト情報": 126
+      "海外OTA": 187,
+      "国内OTA・旅行会社": 94,
+      "新規開業ホテル": 94,
+      "新規フライト情報": 128
     }
   },
   "items": [
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "ZIPAIR、2027/3/2〜27（冬ダイヤ期間）に成田発着5路線を増便（12/8発表・同日12時発売）　トロント線は月曜追加で週4往復、ヒューストン線は最大週5往復、サンノゼ・ホノルル線は対象週で週5往復、ソウル（仁川）線は3/8〜27に1日2往復",
+      "body": "・対象期間はトロント線3/8〜22、ヒューストン線3/2〜27、サンノゼ線3/4〜25、ホノルル線3/13〜27、ソウル線3/8〜27。\n・成田発片道Standardの例はソウル1万2,500円〜、ホノルル3万4,450円〜、サンノゼ5万5,250円〜、トロント5万7,900円〜。燃油サーチャージは無し。\n・関係当局の認可が前提。",
+      "note": "3月の春休み・桜の時期に、北米・韓国から成田への座席が増える。成田・東京のホテルには、3月の北米・韓国需要の取り込み（早めの在庫・料金の準備）を話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.zipair.net/ja/notification/465",
+          "label": "zipair.net"
+        },
+        {
+          "url": "https://www.traicy.com/category/airline/route/",
+          "label": "traicy.com"
+        }
+      ],
+      "id": "industry-445"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "日本・カザフスタン両政府、航空協定に実質合意（12/8）　定期便の権利の相互許与・輸送力・運賃の原則などを定め、早期署名を目指す。エアアスタナは成田＝アルマトイ線を11/30に開設済み",
+      "body": "・定期航空業務の安定的な運営のための法的枠組み。関税等の免除、航空の安全・保安の措置、路線なども規定。\n・2025年12月の首脳会談で交渉開始に合意していた。\n・今後、協定案文の確定などを経て署名する。",
+      "note": "協定ができれば、成田＝アルマトイ線の増便や新しい路線の土台になる。カザフスタンからの訪日はまだ小さく、成田・東京のホテルには中長期の参考情報。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261209395565/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.globalbizgate.com/mailmagazine/2026/12/08/%e6%97%a5%e3%83%bb%e3%82%ab%e3%82%b6%e3%83%95%e3%82%b9%e3%82%bf%e3%83%b3%e8%88%aa%e7%a9%ba%e5%8d%94%e5%ae%9a%e3%81%ae%e5%ae%9f%e8%b3%aa%e5%90%88%e6%84%8f/",
+          "label": "globalbizgate.com"
+        }
+      ],
+      "id": "industry-446"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "GREENINGとFHG hotels（霞ヶ関キャピタルグループ）、新ブランド「studio x seven」1号「studio x seven 渋谷」（渋谷区円山町、地上7階・全22室）を2027/4/1開業、12/9予約開始",
+      "body": "・22室のうち15室が4名以上で泊まれ、サウナ付きの客室もある。神泉駅から徒歩3分。\n・「seven x seven」から生まれた都市型の新ブランド。\n・FHG hotelsは全国23施設を運営し、2028年末までに30施設以上の開業を予定。",
+      "note": "渋谷でグループ・ファミリー向けの多人数客室が増える。渋谷周辺の多人数客室を持つホテルには、2027年春以降の訪日グループ需要での競合として共有できる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000180.000074146.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "id": "industry-447"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "開業の追加：「東京麹町東急REIホテル」（旧東京グリーンパレスを改装、246室）が2027/2/1、「HOTEL R9 The Yard 安中」（群馬県安中市、43室）が1/25、「コンフォートホテル霧島国分」（鹿児島県霧島市、155室）が3/26に開業",
+      "body": "・東京麹町東急REIホテル：千代田区、麹町駅5番出口から徒歩約2分。東急ホテルズのリブランド開業。\n・HOTEL R9 The Yard 安中：コンテナホテル、国道18号沿い。予約受付は2027/1/18 15時から、ダブル1名6,200円〜。R9 HOTELS GROUPは全国153店舗に（12/9発表）。\n・コンフォートホテル霧島国分：地上7階・全155室、国分駅から徒歩約13分。コンフォートホテルブランドの鹿児島県初進出、12/7予約開始（12/9発表）。",
+      "note": "麹町・霧島国分・安中のビジネス需要の競合が増える。周辺のビジネスホテルには、開業前後の料金と販売チャネルの見直しの話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.tokyuhotels.co.jp/company/pressrelease/152109/index.html",
+          "label": "tokyuhotels.co.jp"
+        },
+        {
+          "url": "https://www.atpress.ne.jp/news/656431",
+          "label": "atpress.ne.jp"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000226.000053694.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "id": "industry-448"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "headline": "12/9開業：「hotel ISLET setouchi」（兵庫県たつの市御津町室津、全10室・全室オーシャンビューの半露天風呂付き）と、別府・明礬温泉の離れ宿「遠帆樓」（離れ6棟・全室源泉掛け流し、1泊朝食付き）",
+      "body": "・hotel ISLET setouchi：やどプラス運営。7室にサウナ、オールインクルーシブで1泊2食20,350円〜（4名1室時の1人）。\n・遠帆樓：大分ゆかりの芸術家の名を冠した離れ6棟（第一期）。夕食は無く、朝食は9時〜正午。",
+      "note": "瀬戸内・別府で小規模の高単価の宿が開業した。周辺の旅館には、少室数・高単価の新しい競合として、写真・プランの見せ方の話につなげる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000192578.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://clip-magazine.com/enpanrou-beppu/",
+          "label": "clip-magazine.com"
+        }
+      ],
+      "id": "industry-449"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "HIS、年末年始（12/25〜2027/1/3出発）の海外旅行予約動向を12/9発表　旅行先は台北が2004年以降の調査で初の1位、2位ソウル・3位バンコク、平均単価は27万1,300円（＋3.2%）",
+      "body": "・6連休と日並びが短く、円安・燃油サーチャージで費用が高止まりし、全体の予約者数は前年の高水準に届かなかった。\n・欧州は構成比が3.0ポイント減、東アジア・東南アジアはそれぞれ3ポイント以上増。5日間の旅程が22.2%で最多。\n・伸び率はフーコック島160.0%、シェムリアップ141.2%、コタキナバル138.3%。出国のピークは12/26、帰国は1/3。",
+      "note": "日本人の海外旅行は近場・短期に寄っている。国内ホテルには、年末年始の日本人の国内需要が残る見通しとして、JTB予測（国内3,808万人）とあわせて話せる。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125550",
+          "label": "travelvision.jp"
+        },
+        {
+          "url": "https://www.his.co.jp/news/21049.html",
+          "label": "his.co.jp"
+        }
+      ],
+      "id": "ota-282"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "headline": "一休.com、「一休の日セール！ホテル・リゾートスペシャル」を12/9正午〜19正午に開催　品川プリンスホテル14,152円〜、グランドニッコー東京 台場15,761円〜など（2名1室、ポイント即時利用時）",
+      "body": "・ほかの例はANAインターコンチネンタル万座ビーチリゾート11,776円〜、ザ ロイヤルパークホテル アイコニック 大阪御堂筋13,511円〜、ホテルグランヴィア京都16,303円〜、ホテルニューオータニ27,061円〜。\n・支払金額に応じて一休ポイントが付与され、即時利用できる。\n・12/1〜9の「人気宿スペシャル」に続く開催。",
+      "note": "一休は12月にセールを続けている。都市・リゾートの大型ホテルには、一休の価格とTrip.comの料金のパリティ確認、同時期のTrip.com側のキャンペーン提案につなげる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261209395742/",
+          "label": "traicy.com"
+        }
+      ],
+      "id": "ota-283"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Airbnb",
+      "categoryLabel": "Airbnb",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Airbnbの新CBO、ペパイン・ライヴァース氏（元Booking.com）が「Airbnb負担の割引・クレジット」の拡大を示唆（Skift 12/9）　ホテル事業を数十億ドル規模に、Booking.com出身者を相次ぎ採用",
+      "body": "・ライヴァース氏はBooking.comで10年以上、ホテルチーム・CMO・宿泊事業を率い、Tripadvisor（Viator）を経て2026年9月に入社。\n・体験・サービス・レンタカーでAirbnbが費用を持つ割引・クレジットを増やす考え。「今すぐ予約・後払い」は第3四半期の宿泊数・席数を3ポイント押し上げた。\n・最初の予約がホテルの客の約35%が、その後に民泊も予約するという。",
+      "note": "Airbnbがホテル掲載を本気で増やしている。ホテルには、Airbnbのホテル販売の条件（手数料・割引負担）を確認しつつ、Trip.comでの販売を優先してもらう話につなげる。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/09/pepijn-rijvers-is-the-booking-com-veteran-brian-chesky-is-counting-on-to-transform-airbnb/",
+          "label": "skift.com"
+        }
+      ],
+      "id": "ota-284"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Trip.com Group、外部AIエージェントに即時在庫を開放するかを検討中（Skift Global中東の討論、12/9）　自社AI「Trip Genie」「Trip Planner」に投資、Wegoは外部エージェントに開放し12か月で予約の10〜20%を見込む",
+      "body": "・Trip.comのSiddharth Sudhakar氏（中東・北アフリカGM）は、即時在庫を競争力の源とし、外部エージェントへの開放は検討中と説明。一般消費者への普及は24か月程度とみる。\n・WegoのRoss Veitch CEOは、自分のAIエージェントでホテル予約を監視し値下がりで自動で取り直していると紹介。\n・普及すれば、キャンセル規定やレベニューマネジメントにも影響が出るとの指摘。",
+      "note": "AIエージェントによる自動の取り直しが広がると、無料キャンセルの料金が取り直されやすくなる。ホテルには、キャンセル規定と料金プランの組み方を見直す話題になる。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/09/travel-platforms-face-a-choice-over-ai-agent-access/",
+          "label": "skift.com"
+        }
+      ],
+      "id": "ota-285"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "headline": "Agoda、韓国のOlive Youngと提携し、対象ホテルの宿泊客に店舗で最大1万ウォン・オンラインで10ドルのクーポンを提供（12/14〜2027/1/30チェックイン、12/9発表）",
+      "body": "・Olive Youngの店舗売上に占める外国人客の割合は33%（2022年は2%）。\n・Agodaでの12〜1月の韓国の宿泊の海外からの検索は前年の2倍。\n・韓国は2028年に外国人客3,000万人を目標としている。",
+      "note": "Agodaが買い物と宿泊を組み合わせた特典で韓国の訪問客を取り込んでいる。日本のホテルでも、近くの商業施設と組んだOTA限定の特典を話す材料になる。",
+      "sources": [
+        {
+          "url": "https://en.10minhotel.com/top-news-hospitality-summary/ota-news-hospitality/",
+          "label": "en.10minhotel.com"
+        }
+      ],
+      "id": "ota-286"
+    },
     {
       "date": "2026-12-09",
       "dateLabel": "12/9（水）",
