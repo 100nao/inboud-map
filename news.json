@@ -17,20 +17,68 @@
     }
   ],
   "counts": {
-    "items": 605,
+    "items": 607,
     "dates": 78,
-    "industry": 378,
+    "industry": 379,
     "industryDates": 72,
-    "ota": 227,
+    "ota": 228,
     "otaDates": 72,
     "themes": {
-      "海外OTA": 187,
+      "海外OTA": 188,
       "国内OTA・旅行会社": 94,
       "新規開業ホテル": 94,
       "新規フライト情報": 128
     }
   },
   "items": [
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-450",
+      "headline": "宿泊施設向け予約管理システム「Check Inn」に不正アクセス（12/5早朝）。確定予約の宿泊者情報・予約内容・施設スタッフ情報が流出した可能性、予約確認を装ったWhatsApp等の不審メッセージも確認",
+      "body": "・Check Inn株式会社のお知らせ（12/7付）。\n・流出の可能性があるのは、システムに登録された確定済み予約の予約者・宿泊者情報（氏名・電話番号・メールアドレス・住所、入力されていれば生年月日・国籍・パスポート番号など）、予約内容（施設名・予約番号・宿泊日・プラン・料金・予約メモ・事前チェックインの回答）、利用施設スタッフの氏名・メールアドレス・所属施設。\n・解約済み施設で残っていた予約データも対象。\n・クレジットカード番号（保存なし）、パスワード、本人確認書類の画像、同行者情報は流出していないとしている。\n・確認当日に脆弱性を修正し、署名鍵の差し替えとトークン無効化を実施、改ざんや不正課金は確認されていないと説明。\n・影響施設数は公表されていない。",
+      "note": "・tripla Link（12/3公表）に続く宿泊系システムの事案。OTA予約の偽メッセージ詐欺と同じ手口（予約確認を装ったWhatsApp等）が宿泊客に届いているため、利用施設とは宿泊客への注意喚起と、OTA経由予約の問い合わせが来た際の対応を確認しておく。\n・Check Innを使っているかは施設ごとに確認が必要（影響範囲は未公表）。",
+      "sources": [
+        {
+          "url": "https://checkinn.jp/wp-content/uploads/2026/12/checkinn-notice-20261207.pdf",
+          "label": "checkinn.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-287",
+      "headline": "Booking.com、Tourism Economicsの日本経済効果レポートを発表。2025年に同社で宿泊予約した訪日・国内旅行者の日本での消費は3.1兆円、波及効果を含む総産出額6.5兆円・雇用45万4,000人と推計",
+      "body": "・Booking.com Japanのプレスリリース（12/9）。\n・Oxford Economics傘下のTourism Economicsが推計。\n・GDPへの貢献額は3.3兆円（直接分1.6兆円）、賃金8,940億円。\n・支出に占める宿泊・飲食の割合は訪日旅行者61%、国内旅行者45%で、宿泊・飲食以外は訪日39%（小売23%・交通11%・娯楽5%）、国内55%（交通・小売各19%）。\n・産業別GDP貢献は卸売・小売業9,780億円（30%）、宿泊・飲食業7,270億円（22%）。\n・宿泊支出の推計にはBooking.comのデータを使ったと説明している。",
+      "note": "・Booking.comが日本で「地域経済への貢献」を前面に出し始めた材料。自治体・DMOや宿泊税の議論が進む中で、OTA各社の対外発信の一例として押さえておく。\n・手数料や契約条件に関する発表ではない。数値はBooking.com経由の予約に限った推計で、日本市場全体のシェアを示すものではない点に注意。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000465.000015916.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "dateLabel": "12/10（木）",
