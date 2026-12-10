@@ -17,20 +17,132 @@
     }
   ],
   "counts": {
-    "items": 622,
+    "items": 626,
     "dates": 79,
-    "industry": 391,
+    "industry": 394,
     "industryDates": 73,
-    "ota": 231,
+    "ota": 232,
     "otaDates": 73,
     "themes": {
       "海外OTA": 190,
-      "国内OTA・旅行会社": 95,
-      "新規開業ホテル": 94,
-      "新規フライト情報": 138
+      "国内OTA・旅行会社": 96,
+      "新規開業ホテル": 95,
+      "新規フライト情報": 140
     }
   },
   "items": [
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-463",
+      "headline": "タイガーエア台湾、米子＝台北（桃園）線を2027年夏ダイヤ（3/28〜）から週2往復→週3往復に増便（日本海テレビ 12/9報道）　11月の搭乗率81.6%で16か月連続8割超",
+      "body": "・発表日：2026/12/9（日本海テレビ。複数の関係者への取材、鳥取県知事とタイガーエア台湾幹部の会談で正式に明らかになる見通し）。\n・現在の週2往復から1往復増えて週3往復。増える曜日・時刻はまだ出ていない。\n・鳥取県によると、11月の米子＝台北便の搭乗者は2,643人、搭乗率は81.6%。搭乗者の多くは外国人。",
+      "note": "山陰（米子・松江・境港・大山）に台湾からの座席が週1往復分増える。鳥取・島根のホテルには、2027年春以降の台湾向け在庫と、Trip.comの台湾市場向けの露出を早めに話せる。",
+      "sources": [
+        {
+          "url": "https://news.ntv.co.jp/n/nkt/category/society/nk09648046174c4873a56f857004c87c05",
+          "label": "news.ntv.co.jp"
+        },
+        {
+          "url": "https://www.nnn.co.jp/articles/-/843261",
+          "label": "nnn.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-464",
+      "headline": "ジェットスター・ジャパン、成田＝香港線の冬ダイヤ：12/20まで週7→週4に減便、12/29〜2027/2/22は毎日に戻し、2/23〜3/27は再び週4（AeroRoutes 8/31）　機材は大半の期間でA321LR（238席）",
+      "body": "・発表日：2026/8/31（AeroRoutes。同社の冬ダイヤ計画）。\n・週4便（減便）の期間は11/3〜12/20と2027/2/23〜3/27。12/21〜28は火曜を除く週6便、12/29〜2/22は毎日運航。\n・GK027 成田19:30発→香港23:45着、GK028 香港01:10発→成田06:20着。機材はA320からA321LR（238席）へ置き換える日が多い。\n・12/17〜18の臨時便（GK27/28）は別掲（10/28）。",
+      "note": "香港発の成田便は、年末年始〜春節期だけ毎日に戻り、その前後は週4便に減る。成田・東京東側のホテルは、香港からのLCC客を12月下旬〜2月に集中して取りにいく話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/260831-gknw26hkg",
+          "label": "aeroroutes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-465",
+      "headline": "開業の追加：「Rakuten STAY VILLA 富良野」（富良野市中御料、全18室・全室100㎡以上・定員8〜10名、キッチン付き）が12/10開業、「スーパーホテル東広島八本松天然温泉」（広島県東広島市、148室）が12/10開業",
+      "body": "・Rakuten STAY VILLA 富良野は、楽天ステイの北海道内3施設目。一部の部屋にサウナ付き、富良野スキー場まで車で約5分、1室39,600円から（楽天 PR TIMES 12/10）。\n・スーパーホテル東広島八本松天然温泉は148室、天然温泉付き（トライシー等）。\n・同日報道の「HOTEL R9 The Yard 安中」（1/25開業）は12/10に掲載済み。",
+      "note": "富良野は多人数・長期滞在向けのヴィラ型が増える。富良野・美瑛のホテルには、グループ・家族向けの広い部屋やキッチン付きプランをTrip.comで見せる話につなげる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000554.000021228.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://daybydayjapan.com/story/1210-9b8148/",
+          "label": "daybydayjapan.com"
+        },
+        {
+          "url": "https://news.dellows.jp/1324913/",
+          "label": "news.dellows.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-291",
+      "headline": "JTBとMSCクルーズ ジャパン、客船を使った教育旅行で連携協定（12/10）　中学・高校・大学向けに船上の国際交流・キャリア教育・語学プログラムを共同開発、2027年秋以降に展開",
+      "body": "・日本発着の「MSCベリッシマ」のクルーズで実施する計画。乗組員との交流、船上の職業紹介、平和学習と寄港地観光などを用意する。\n・海外の旅費高や教員の負担増で教育旅行が難しくなる中、移動・宿泊・食事・学びを一つにまとめられるとしている。\n・世界で運航するMSCの船を使うフライ＆クルーズも検討する。",
+      "note": "教育旅行の一部がクルーズに移ると、寄港地・発着港（横浜・神戸など）の前泊・後泊の団体需要が出る。港に近いホテルとは、学校団体の前後泊の受け方を話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261210-160992",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://www.travelvoice.jp/english/20261210-160992",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "dateLabel": "12/11（金）",
