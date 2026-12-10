@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,152 @@
     }
   ],
   "counts": {
-    "items": 617,
-    "dates": 78,
-    "industry": 389,
-    "industryDates": 72,
-    "ota": 228,
-    "otaDates": 72,
+    "items": 622,
+    "dates": 79,
+    "industry": 391,
+    "industryDates": 73,
+    "ota": 231,
+    "otaDates": 73,
     "themes": {
-      "海外OTA": 188,
-      "国内OTA・旅行会社": 94,
+      "海外OTA": 190,
+      "国内OTA・旅行会社": 95,
       "新規開業ホテル": 94,
       "新規フライト情報": 138
     }
   },
   "items": [
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-288",
+      "headline": "Agoda、Metaの個人向けAIエージェント「Muse」の韓国ローンチ（12/10）に合わせ、旅行プラットフォームとして初めてMuseのコネクターに。チャット内でホテル・航空券・アクティビティを検索・予約",
+      "body": "・Agodaのプレスリリース（PR Newswire、12/10ソウル発）。\n・MuseアプリのユーザーがAgodaのAI旅行アシスタントとつながり、目的地探しからホテル・フライト・アクティビティの予約までをAgodaで直接完結できる。\n・韓国のMuseアプリ（iOS/Android）とmuse.aiで利用可能。\n・Meta Koreaは、ユーザーがアクセス範囲を選び、実行前に承認する仕組みだと説明。\n・MuseはEUで先行展開しており、ホテルではAccorが自社予約・ロイヤルティ基盤を直接接続している（12/8既報）。",
+      "note": "・韓国は訪日の最大市場の一つ。韓国人客のホテル探しが「AIエージェントのチャット内」で完結し始めると、Agoda上の掲載内容（写真・設備・口コミ・料金の分かりやすさ）がAIの推薦に直結する。韓国比率の高い施設とはAgodaの掲載情報の充実度を点検しておく。\n・Agoda側の手数料や露出プログラムの変更ではない。日本でのMuse提供は未発表。",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/apac/news-releases/agoda-becomes-first-travel-platform-to-seamlessly-connect-with-metas-muse-in-korea-302962689.html",
+          "label": "prnewswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-461",
+      "headline": "Uber Japan「国内移動・旅行トレンドレポート2026」を初公表。訪日客の利用割合は富士河口湖町が首位、伸びは小谷村。空港利用は羽田が最多、人気スポット3位にteamLab Planets TOKYO",
+      "body": "・トラベルボイス（12/10）、Uber Japanのプレスリリース。\n・2025年11月〜2026年10月の国内利用データを分析し、200以上の国・地域の利用者を確認。\n・訪日客の利用割合が高いエリアは富士河口湖町・倶知安町（ニセコ）・白馬村・富士吉田市・小谷村・箱根町など。\n・前年からの伸びは小谷村・太宰府市・鎌倉市・箕面市・三鷹市の順。\n・国・地域別の利用は米国が最多で台湾・韓国・豪州・香港が続き、伸びはトルコ・インド（いずれも約2倍）・ロシア・マレーシア・イスラエル。\n・人気スポットは清水寺・伏見稲荷大社・teamLab Planets TOKYO・USJ・大阪城・金閣寺・竹林の小径・浅草寺・東京ディズニーシー・錦市場。\n・空港での利用は羽田・福岡・成田・那覇・関西の順。",
+      "note": "・都内では羽田空港、豊洲（teamLab）、浅草、舞浜方面への移動が目立つという材料。欧米豪客の多い施設との打合せで、空港アクセスや周辺スポットの訴求（掲載ページの「アクセス」情報）を見直すきっかけに使える。\n・Uber利用者に限ったデータで、訪日客全体の構成を示すものではない点に注意。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261210-160989",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-289",
+      "headline": "AI経由の旅行予約はまだ1%未満、ただし予約の主導権争いが本格化へ。Google中東責任者「中東では旅行者の70〜80%がAIで旅行を調べる」、TUI CEO「メタサーチとOTAには多くの課題」",
+      "body": "・Skift（12/10、Skift Global Forum East）でGoogleのCharbel Sarkis氏（MENA地域ビジネスディレクター）は、中東では旅行者の70〜80%がAIで旅行を調べ、欧州でも半数超（長距離は70%超）だが、生成AIプラットフォーム上で完結する旅行予約は1%未満と説明。\n・MakeMyTripはインド旅行者の85%がオンライン予約時にAIを使うと述べた。\n・PhocusWire（12/9）によると、TUIのEbel CEOは決算説明会でAIが自然流入を圧迫しているとし、メタサーチ・OTAに課題が多いとの見方を示した。\n・CFOはAI時代の流通コストの仕組みはまだ見えないとしつつ、差別化された商品は自動的に上位に表示されやすいと述べた。",
+      "note": "・「AIが調べ、どこで予約させるか」の争いは、Agoda・Accor×Muse（項目1・12/8既報）と同じ流れ。ホテルとの打合せでは、OTA経由・直販のどちらでもAIが拾える掲載情報の整備が先行投資になる、という整理で触れられる程度。\n・数字は中東・欧州・インドの話で、日本の利用率は示されていない。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/10/google-wants-ai-to-book-trips-not-just-plan-them/",
+          "label": "skift.com"
+        },
+        {
+          "url": "https://www.phocuswire.com/news/distribution/tui-group-ceo-expects-ai-hurt-metaseach-companies-otas",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-462",
+      "headline": "九州ふっこう応援割の続報：一休が熊本第2弾（60%・上限2万円、1/4〜1/31泊）を12/10正午に開始。じゃらんは長崎・佐賀を12/11 10〜12時頃に再開予定、楽天トラベルは新規取得できる九州枠なし",
+      "body": "・一休.comの特設ページ（12/10更新）によると、熊本第2弾は予約期間12/10正午〜2027/1/30正午、宿泊1/4〜1/31チェックアウト分、割引60%（1人1予約あたり上限2万円）。\n・じゃらんnetの特設ページ（12/10更新）は、長崎県（第2期）と佐賀県が予算上限で停止中だが12/11 10〜12時頃に受付再開予定と告知。\n・じゃらんの熊本第2期は宿泊1/4〜2/22チェックアウトで、予算上限により停止中。\n・旅行情報サイトの確認では、楽天トラベルは12/9に出た宮崎県の1泊用クーポン（先着1,119枚）が12/10朝までに上限に達し、新たに取れる九州のクーポンはないとしている。",
+      "note": "・九州の話で東京の担当施設への直接影響はない。補助枠がOTAごとに開閉する状況が続いており、同様の需要喚起策が他地域で出た場合のチャネル別の動き（一休・じゃらん・楽天の枠の差）の参考に。\n・楽天の状況は第三者サイトの確認によるもので、楽天トラベル公式の告知は未確認。",
+      "sources": [
+        {
+          "url": "https://www.ikyu.com/special/01/kyushuouen",
+          "label": "ikyu.com"
+        },
+        {
+          "url": "https://www.jalan.net/kyushu-shien/",
+          "label": "jalan.net"
+        },
+        {
+          "url": "https://touristjapan.jp/2026/12/10/travel-news-20261210/",
+          "label": "touristjapan.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dateLabel": "12/11（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-290",
+      "headline": "一休.com「48時間セール」12/10正午〜12/12正午。品川プリンス15,108円〜、ザ・ゲートホテル東京 by HULIC 24,279円〜、ニューオータニ27,698円〜など（ポイント即時利用後）",
+      "body": "・TRAICY（12/10）。\n・2名1室の料金一例（一休ポイント即時利用時）として、フェニックス・シーガイア・オーシャン・タワー13,960円〜、ザ ロイヤルパークホテル アイコニック 大阪御堂筋14,427円〜、品川プリンスホテル15,108円〜、ホテルグランヴィア京都16,303円〜、ホテルニューグランド17,755円〜、ヒルトン横浜19,871円〜、第一ホテル東京23,463円〜、ザ・ゲートホテル東京 by HULIC 24,279円〜、ホテルニューオータニ27,698円〜などを挙げている。\n・一休の日セール（ホテル・リゾートSP、12/19正午まで・12/10既報）と並行。",
+      "note": "・一休は12月にセールを重ねており、都内の大型・シティホテルが参加。参加施設とは、ポイント即時利用後の実質価格と他チャネル（Trip.com含む）の料金差を確認しておくとパリティの話がしやすい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261210395803/",
+          "label": "traicy.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "dateLabel": "12/10（木）",
