@@ -17,9 +17,9 @@
     }
   ],
   "counts": {
-    "items": 607,
+    "items": 617,
     "dates": 78,
-    "industry": 379,
+    "industry": 389,
     "industryDates": 72,
     "ota": 228,
     "otaDates": 72,
@@ -27,10 +27,258 @@
       "海外OTA": 188,
       "国内OTA・旅行会社": 94,
       "新規開業ホテル": 94,
-      "新規フライト情報": 128
+      "新規フライト情報": 138
     }
   },
   "items": [
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "Airwefly（航旅圈）集計：2026年11月の中国大陸＝日本の運航便は2,603便で前年同月（5,125便）の半分、▲49.2%　就航路線数は97から42へ（12/1報道）",
+      "body": "・冬春（2026/10/25〜2027/3/27）の週あたり計画便数は、前年の冬春比で▲49.51%。停止する路線は53路線（522便）、増える路線は5路線（50便）で、増える5路線のうち4路線は東京行き。\n・11月の便数を前年同月と比べると、中国大陸＝大阪は65%超の減、中国大陸＝東京は22%の減。最も便数が多い路線は上海＝大阪で前年比▲45%、上海（浦東）＝東京（成田）は▲25%、上海（浦東）＝東京（羽田）は前年11月より18便増えた。\n・日本の航空会社の冬春の計画便数は、ANAは変わらず、JALは+7.5%、ピーチは+50%、スプリング・ジャパン（春秋航空日本）は▲50%。\n・中日線の便数シェアは、中国東方航空16.5%、JAL14.9%、ANA13.5%で、日本の2社が中国国際航空と春秋航空を上回って2位・3位になった（同記事）。",
+      "note": "中国大陸からの直行便は、東京（特に羽田）に残る一方、大阪や地方の路線で減りが大きい。大阪・地方のホテルは、中国発の客数が戻る前提で在庫や料金を組まず、台湾・韓国・香港などほかの市場を厚くする話をしやすい。東京は、減り幅が小さい分、上海発の需要をどう取るかの材料になる。",
+      "sources": [
+        {
+          "url": "https://news.qq.com/rain/a/20261201A0G4QS00",
+          "label": "news.qq.com"
+        }
+      ],
+      "id": "industry-460"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "中国東方航空、上海（浦東）＝新千歳線を10/25から週3便（水・金・日）→毎日に増便（8/31報道、12/7に海外報道で改めて確認）",
+      "body": "・MU279は浦東08:20発→新千歳12:30着、MU280は新千歳13:30発→浦東17:10着（sky-budget）。\n・機材はsky-budgetがA321、Travel Daily MediaがA330-300と伝えていて、報道で食い違う。\n・同じ冬ダイヤでは、北京大興＝羽田も11/27から週2便→週4便に増えている（別掲）。\n・Travel Daily Media（12/7）は、同社が冬の需要と年末年始に向けて日中2路線を増便したとしている。",
+      "note": "北海道の冬（スキー・温泉）向けに、上海から新千歳への座席が週3便分増える。札幌・道内のホテルは、中国（上海）発の冬需要の取り込みを、在庫や料金の話に使える。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/08/31/china-eastern-airlines-increase-cts-pvg-oct2026/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://www.traveldailymedia.com/china-japan-flights-more-than-halve-in-first-11-months-of-2026/",
+          "label": "traveldailymedia.com"
+        }
+      ],
+      "id": "industry-459"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "海南航空、北京＝関西線と北京＝成田線の機材を12/19からA330-300に大型化（12/4報道）　関西線は週5便（A321neoから変更）、成田線は週3便（737-800から変更、1/14〜1/23は除く）",
+      "body": "・報道は機材の変更だけを伝えていて、便数を増やす・減らすとは書いていない（関西線は週5便、成田線は週3便と記載）。\n・海口＝成田は週1便で、737-800の運航を続ける。\n・発表元はAeroRoutes（12/4付）。",
+      "note": "北京発の座席数が冬から年末年始にかけて増える。大阪・東京のホテルは、北京発の団体や個人旅行の動きを見る材料になる（便数は変わらず、増えるのは1便あたりの座席数）。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261204-hunw26jp",
+          "label": "aeroroutes.com"
+        }
+      ],
+      "id": "industry-458"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "中国東方航空、長崎＝上海線を2027/3/27まで全便欠航（9/10に長崎県へ連絡、9/18報道）　2025年12月から続く欠航を冬ダイヤ全期間に延長",
+      "body": "・当初は10/23までの欠航が決まっていたが、冬ダイヤの最終日（2027/3/27）まで延びた。\n・欠航の理由は「市場原因」と報じられている。長崎県は「情報収集を続けたい」としている。",
+      "note": "長崎では、2027年3月末まで上海からの直行便が戻らない。長崎のホテルは、中国発の直行客を前提にした在庫や料金の見込みを置かず、韓国・台湾など別の市場を見る形になる。",
+      "sources": [
+        {
+          "url": "https://www.fnn.jp/articles/-/1116984",
+          "label": "fnn.jp"
+        }
+      ],
+      "id": "industry-457"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "スターラックス航空、関西＝台北（桃園）線を2027/1/15〜3/27に期間増便（11/4報道）　夜便を追加して週14往復（1日2往復）→週21往復（1日3往復）に",
+      "body": "・増える便は、関空を夜に出発する3便目で、往復とも週7往復。\n・既存は1日2往復。期間中は1日3往復になる。\n・使用機材の記載は、会員限定部分のため確認できていない。",
+      "note": "春節（2027年2/6）と春休みの時期に、関西＝台北の座席が1日1往復ぶん増える。関西・大阪のホテルは、台湾からの2〜3月の需要に向けた在庫・料金の準備の話に使える。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/353628",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "id": "industry-456"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "チャイナエアライン、台中＝那覇線を2027/1/16〜3/27に1日2往復へ期間増便（AeroRoutes 11/16）　第2便を追加、機材はA321neo（235席）",
+      "body": "・CI310（台中09:45発→那覇12:15着）とCI312（17:30発→20:00着）、復路はCI311（那覇13:15発）とCI313（21:00発）の毎日運航。\n・JALとマンダリン航空が、この路線のCI310/311で10/25からコードシェアを始めている。",
+      "note": "台中＝那覇が春節と春休みの時期に1日2往復になる。沖縄のホテルは、台湾中部発の個人客に向けた在庫・料金の準備の材料にできる。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261116-ci1q27rmqoka",
+          "label": "aeroroutes.com"
+        }
+      ],
+      "id": "industry-455"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "チャイナエアライン、台北（桃園）＝新千歳線を12/16〜2027/3/27に1日2往復へ増便（発表日：2026/7/23、旅報は11/2に春節向けとして紹介）",
+      "body": "・追加便はCI2130（桃園05:00発→新千歳09:40着）とCI2131（新千歳10:40発→桃園14:15着）、A321neo。\n・既存のCI130/131（桃園08:35発→新千歳13:20着、新千歳14:40発→桃園18:15着）は777-300ERで毎日運航。\n・同社は札幌のほか、富山と釧路にも臨時便・チャーター便を設定している。",
+      "note": "台湾から北海道の冬の座席が、12月中旬から3月末まで毎日1往復ぶん増える。札幌・道内のホテルは、台湾発の冬・春節の需要に向けた在庫・料金の話に使える。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/260723-cinw26cts",
+          "label": "aeroroutes.com"
+        },
+        {
+          "url": "https://www.ttnmedia.com/?p=144600",
+          "label": "ttnmedia.com"
+        }
+      ],
+      "id": "industry-454"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "チャイナエアライン、富山＝台北の臨時便を2027/1/12〜3/5に14往復（富山県 10/19発表）　台湾から富山へのインバウンド専用チャーター、A321neo（180席）",
+      "body": "・運航日は1/12・16・20・24・28、2/1・5・9・13・17・21・25、3/1・5の計14往復（定期便に追加）。\n・1/12の富山発と3/5の台北発は旅客の搭乗なし（空輸）。\n・時刻や機材は予告なく変わる場合がある。",
+      "note": "北陸（富山）に台湾から、春節を含む1〜3月に臨時便が入る。富山・北陸のホテルは、台湾発の団体・個人客の宿泊需要の確認材料になる。",
+      "sources": [
+        {
+          "url": "https://www.pref.toyama.jp/8002/kouhou/20261019.html",
+          "label": "pref.toyama.jp"
+        }
+      ],
+      "id": "industry-453"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "エバー航空、福岡＝台北（桃園）線の増便分（BR104/103）を2027/3/27まで延長（旅報 11/30）　増便期間は週最高16往復、釜山線も2027/1/1〜3/27に週4往復を追加",
+      "body": "・福岡線のBR104/103は火・金の運航（A321）で、これまでの予定は2026/12/31まで。\n・これに既存の毎日2往復（BR106/105は787、BR102/101はA321）を加えると、増便期間の最高は週16往復。\n・釜山線（日本ではなく韓国）のBR194/193は1/1〜3/27に週4便（3・4・6・7）を追加（参考）。",
+      "note": "福岡＝台北の座席が、春節と春休みの時期まで厚い形で続く。福岡・九州のホテルは、台湾発の2〜3月の需要に向けた在庫・料金の準備の材料にできる。（既掲載の10/12の増便は、10/3〜12/29に火・木・土を追加するという内容）",
+      "sources": [
+        {
+          "url": "https://www.ttnmedia.com/?p=145584",
+          "label": "ttnmedia.com"
+        }
+      ],
+      "id": "industry-452"
+    },
+    {
+      "date": "2026-12-10",
+      "dateLabel": "12/10（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "headline": "エバー航空、青森＝台北線の2027年夏ダイヤ（3/28〜10/30）の毎日運航が決定（青森県 11/4発表）　週7便、A321（184席）",
+      "body": "・台北（桃園）09:55発→青森14:20着、青森15:30発→台北18:40着。\n・夏ダイヤも冬と同じ毎日運航を維持する。",
+      "note": "青森＝台北の毎日運航が、2027年の夏ダイヤ全期間で続く。青森・東北のホテルは、台湾発の夏秋の需要を見込んだ在庫・料金の準備に使える。",
+      "sources": [
+        {
+          "url": "https://www.pref.aomori.lg.jp/release/2026/81723.html",
+          "label": "pref.aomori.lg.jp"
+        }
+      ],
+      "id": "industry-451"
+    },
     {
       "date": "2026-12-10",
       "dateLabel": "12/10（木）",
