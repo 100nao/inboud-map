@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,176 @@
     }
   ],
   "counts": {
-    "items": 626,
-    "dates": 79,
-    "industry": 394,
-    "industryDates": 73,
-    "ota": 232,
-    "otaDates": 73,
+    "items": 632,
+    "dates": 80,
+    "industry": 395,
+    "industryDates": 74,
+    "ota": 237,
+    "otaDates": 74,
     "themes": {
-      "海外OTA": 190,
-      "国内OTA・旅行会社": 96,
+      "海外OTA": 193,
+      "国内OTA・旅行会社": 98,
       "新規開業ホテル": 95,
-      "新規フライト情報": 140
+      "新規フライト情報": 141
     }
   },
   "items": [
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-292",
+      "headline": "HIS 2026年10月期決算：売上3,903億円（+4.6%）・営業利益100億円（−13.6%）・最終赤字20.9億円。国内ホテルは中国客減少などで利益横ばい。今期は営業利益125億円、下期に新基幹システムで取扱商品を拡充",
+      "body": "・トラベルボイス（12/11）、HISの決算発表（12/11）。\n・経常利益は87.9億円（−22.8%）で、6月の修正予想を全項目で下回った。\n・旅行事業は売上3,222億円（+4.2%）・営業利益69.2億円（−28.1%）。\n・日本発海外旅行の取扱高は3,195億円（+7.4%）と伸びたが、中東情勢による欧州ツアーの不催行と値付け後の円安で粗利率が低下。\n・ホテル事業は売上271億円（+7.5%）・営業利益40.0億円（+10.4%）で、国内ホテルは2月以降の日中関係悪化に伴う中国訪日客の減少、万博特需の反動、販促費・運営コスト増で利益横ばい、海外ホテル（台湾・ソウル・トルコ）が伸びた。\n・グアムリーフホテル関連のリース解約損57.9億円や減損17.1億円を特別損失に計上。\n・2027年10月期予想は売上4,200億円・営業利益125億円・純利益70億円。\n・新中計「HIS Group Vision 2030 BEYOND」で2030年に総取扱高1兆円・営業利益250億円を目指す。",
+      "note": "・HISの自社ホテルでも「中国客減で国内ホテルの利益が横ばい」と開示された。中国依存の高い都内施設との打合せで、同業の実例として使える。\n・下期稼働の新基幹システムで「取扱商品を拡充」とあり、HIS経由の国内宿泊の仕入れ・在庫連携の方法が変わるかは未発表。HISと取引のある施設には今後の案内を確認しておく。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261211-161007",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-293",
+      "headline": "Booking.comの予約API（Reservations API）で障害。12/12 1:25〜4:04（日本時間）に予約・変更のチャネルマネージャーへの取り込みが遅延。12/10夜にも欧州の別のチャネルマネージャーで予約の自動取り込みが止まる事案",
+      "body": "・豪州のチャネルマネージャーResly（障害情報をPingoruが転載）によると、Booking.comが予約APIの障害を報告。\n・12/11 16:25 UTC（日本時間12/12 1:25）に始まり、19:04 UTC（同4:04）に復旧。\n・障害中はBooking.com側が予約のタイムアウトを防ぐ「グローバルホールド」をかけ、施設側の対応は不要で、復旧後に順次取り込まれるとしている。\n・別件で、ドイツのHotelNetSolutions（RateDistributor）は、12/10 13:00〜15:15（現地時間。\n・日本時間21:00〜23:15）にBooking.comの予約が自動で取り込まれなかったとし、Booking.comからのメール通知と照合し、漏れがあればPMSへ手入力するよう顧客に呼びかけた。",
+      "note": "・日本のサイトコントローラー（TEMAIRAZU・ねっぱん・TL-リンカーン等）への影響は未確認。Booking.comの在庫が多い施設には、12/10夜〜12/12未明に入ったBooking.com予約がPMSに反映されているか、エクストラネットと照合するよう伝えると親切。\n・オーバーブッキングや予約漏れがあった場合はBooking.comのパートナーサポートへの連絡が必要。",
+      "sources": [
+        {
+          "url": "https://pingoru.io/providers/resly/incidents/12532679",
+          "label": "pingoru.io"
+        },
+        {
+          "url": "https://pingoru.io/providers/hotelnetsolutions/incidents/12531745",
+          "label": "pingoru.io"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": true,
+      "id": "industry-466",
+      "headline": "HISと大韓航空が業務協力の覚書（12/11）。12/17の大韓航空・アシアナ航空統合で大韓航空の日本就航都市は15空港→19空港に。仁川経由の周遊や「＋1泊韓国」の商品を共同で販売",
+      "body": "・HISのリリース（12/11）。\n・統合後の新「大韓航空」は日本19空港（仙台・宮崎の新規運航、12/23からの広島新規就航、大分の運航再開を含む）と、仁川発の国際線で世界103都市・週1,420便を持つ。\n・連携項目は、地方空港発着の需要創出、仁川トランジット商品（ソウル1泊・滞在型プラン等）の造成、全国規模の共同プロモーション、現地パートナーとの連携・データ活用。\n・記念の特別商品も発売。",
+      "note": "・主に日本発の海外旅行（アウトバウンド）の話。訪日側では、統合で韓国系の日本路線が地方空港まで広がる点を押さえておく程度。東京（羽田・成田）発着の便数の変化は今回のリリースに記載なし。",
+      "sources": [
+        {
+          "url": "https://www.his.co.jp/news/21057.html",
+          "label": "his.co.jp"
+        }
+      ],
+      "flightTags": [
+        "新規",
+        "再開"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-294",
+      "headline": "楽天トラベル「得旅キャンペーン」：エントリーした掲載施設の国内宿泊でポイント最大15倍（1/31泊〜2/28は15倍）、予約は12/22 9:59まで。スーパーSALE（12/28まで）と並行",
+      "body": "・TRAICY（12/11）。\n・予約期間は12/1 10:00〜12/22 9:59。\n・キャンペーンページの掲載施設の宿泊（日帰り・デイユース含む）が対象で、12/1チェックイン〜2027/1/31チェックアウトは10倍、1/31チェックイン〜2/28チェックアウトは15倍（通常の1%分を含む）。\n・12/31チェックイン〜1/31チェックアウトは楽天モバイル契約者にさらに1%を追加。\n・エントリーが必要。",
+      "note": "・閑散期の1〜2月の需要を早めに取りに行く施策。楽天の参加施設は、ポイント分を含めた実質価格で他チャネル（Trip.com含む）より安く見えることがある。1〜2月の需要が弱い施設とは、Trip.com側のキャンペーンでの対抗策を話す材料に。\n・ポイントの原資を誰が負担するかは記事に記載なし。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261211395620/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Vrbo",
+      "categoryLabel": "Vrbo",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-295",
+      "headline": "Vrbo（Expedia Group）が2月から新たな滞在基準：チェックアウトは10時より前にできない・チェックインは16時より遅くできない、Wi-Fiの別料金禁止、ベッドメイクや洗濯などのチェックアウト時の家事の要求禁止",
+      "body": "・Expediaのニュースルーム（12/10、米オースティン発）。\n・新基準では、最も早いチェックアウト時刻を10時、最も遅いチェックイン時刻を16時とし、Wi-Fiを提供する場合は別料金を取れない。\n・タオルをまとめる程度の依頼は可能だが、シーツをはがす・洗濯・掃除などは求められず、守らなかった客への追加料金やデポジットからの請求も禁止。\n・物件固有の作業は予約前に示せば可。\n・2月から適用。",
+      "note": "・民泊・バケーションレンタル向けの規約で、ホテルの契約条件には直接関係しない。Airbnbのハウスルール新方針（11/17既報）と同じ流れで、民泊と競合する施設との話題程度。日本の物件への適用範囲は発表に明記なし。",
+      "sources": [
+        {
+          "url": "https://www.expedia.com/newsroom/new-vrbo-policies-bring-clearer-check-in-and-checkout-times-fewer-checkout-chores-and-no-separate-wi-fi-fees/",
+          "label": "expedia.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-296",
+      "headline": "Trip.com Groupと嘉会医療（Jiahui Health）が戦略提携（12/11）。訪中客向けに健康診断・歯科・眼科・中医体験などの医療と旅行のセット商品を、香港・マカオ、東南アジア、欧米市場向けに発売",
+      "body": "・Longbridge（12/11、中国メディア観点網などを引用）と新浪財経（12/11）。\n・両社は医療と越境旅行を組み合わせたサービスで海外の顧客を受け入れる。\n・まず相談・付き添い・中医の文化体験・標準化された健康診断・歯科・眼科などの軽い医療から始め、最初の商品は香港・マカオ、東南アジア、欧米の市場向け。",
+      "note": "・中国へのインバウンド（訪中）向けの施策で、日本のホテルとの契約には関係しない。Trip.comが訪中旅行の商品を広げている、という会社の動きとして押さえる程度。",
+      "sources": [
+        {
+          "url": "https://longbridge.com/en/events/3487002",
+          "label": "longbridge.com"
+        },
+        {
+          "url": "https://finance.sina.com.cn/roll/2026-12-11/doc-inkcuspf4828028.shtml",
+          "label": "finance.sina.com.cn"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "dateLabel": "12/11（金）",
