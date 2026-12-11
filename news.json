@@ -17,20 +17,268 @@
     }
   ],
   "counts": {
-    "items": 632,
+    "items": 641,
     "dates": 80,
-    "industry": 395,
+    "industry": 400,
     "industryDates": 74,
-    "ota": 237,
+    "ota": 241,
     "otaDates": 74,
     "themes": {
-      "海外OTA": 193,
-      "国内OTA・旅行会社": 98,
-      "新規開業ホテル": 95,
-      "新規フライト情報": 141
+      "海外OTA": 196,
+      "国内OTA・旅行会社": 99,
+      "新規開業ホテル": 96,
+      "新規フライト情報": 145
     }
   },
   "items": [
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-467",
+      "headline": "グレーターベイ航空、新千歳＝香港線を12/12〜2027/1/15に期間増便　毎日1往復（週7）→1日2往復（週14）、機材は737MAX9",
+      "body": "・発表日：2026/12/11（sky-budget 12/11掲載、12/12から運航）。\n・これまでのHB880/881便（毎日）に、平日はHB2882/2883便、土日はHB2886/2887便を追加する。\n・増便分の時刻：HB2882 香港07:15→新千歳12:55、HB2883 新千歳13:55→香港19:10（月〜金）、HB2886 香港01:15→新千歳07:00、HB2887 新千歳10:00→香港15:00（土日）。",
+      "note": "年末年始〜1月中旬の北海道に、香港からの座席が倍になる。札幌・ニセコ・小樽のホテルには、香港市場向けの年末年始在庫とTrip.comの香港向け露出を、この期間に厚くする話ができる。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/12/gba-increasects-hkg/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-468",
+      "headline": "タイガーエア台湾、岡山＝台北（桃園）線を2027年夏ダイヤから週9→週10往復、米子＝台北（桃園）線を2027/4/7から週2→週3往復に増便（12/11正式発表）",
+      "body": "・発表日：2026/12/11（タイガーエア台湾。鳥取県知事とのオンライン会見）。\n・岡山線は土曜にIT714/715便を追加し、木・土・日は1日2往復。IT715 岡山17:55→台北20:00、IT714 台北12:50→岡山16:30（A320、180席）。開始日はsky-budgetの見出しでは2027/4/3。岡山＝高雄線（週3）と合わせ、岡山と台湾は週13往復になる。\n・米子線は4/7から週3往復。増便分の航空券は1月上旬に発売（12/9の日本海テレビ報道の正式発表）。\n・両路線で片道1,799台湾ドル（税別）からのセールを実施。",
+      "note": "山陰・岡山に台湾からの座席が春から増える。倉敷・岡山・鳥取・松江のホテルには、2027年4月以降の台湾向け在庫と、週末の2便体制に合わせた土日の在庫を早めに話せる。",
+      "sources": [
+        {
+          "url": "https://focustaiwan.tw/business/202612110011",
+          "label": "focustaiwan.tw"
+        },
+        {
+          "url": "https://sky-budget.com/2026/12/12/tiger-air-taiwan-increase-okj-tpe-2/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://quick.ksb.co.jp/article-17125286/",
+          "label": "quick.ksb.co.jp"
+        },
+        {
+          "url": "https://www.ettoday.net/news/20261211/3287002.htm",
+          "label": "ettoday.net"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-469",
+      "headline": "香港エクスプレス、高松＝香港線（UO643/642）を2027/1/13・20・27に運休　該当週は週4往復→週3往復（高松空港の1月時刻表）",
+      "body": "・発表日：不明（高松空港の「国際線次月の時刻表」で12/12に確認）。\n・UO643は月・水・金・日に高松14:30発→香港18:00着。1月は13日・20日・27日（いずれも水曜）が運休。\n・同じ時刻表では、春秋航空の高松＝上海線も運休中。",
+      "note": "1月の高松は香港便が一部の水曜で減る。高松・小豆島周辺のホテルには、1月中旬〜下旬の平日の香港客の取りこぼしに注意し、日本人や台湾・韓国向けで平日を埋める話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.takamatsu-airport.com/timetable/inte-next.php",
+          "label": "takamatsu-airport.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-470",
+      "headline": "ユナイテッド航空、新千歳＝サンフランシスコ線を12/11に就航　北海道と北米本土を結ぶ初の直行便、冬季の季節便で週3往復（787-9）",
+      "body": "・発表日：2026/5（季節便の開設発表）。12/11にサンフランシスコ発の初便、新千歳発は12/12から。\n・冬季限定の季節便で週3往復、機材は787-9（日経・sky-budget 12/11）。\n・新千歳には12月にエア・カナダのバンクーバー線も就航する。",
+      "note": "北海道に北米本土から直行で来られるようになった。ニセコ・ルスツ・富良野・札幌のホテルには、米国西海岸からの長期滞在のスキー客向けに、連泊・広い部屋の在庫をTrip.comで見せる話につなげる。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/11/united-launch-cts-sfo/",
+          "label": "sky-budget.com"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOFC116YH0R11C26A2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-297",
+      "headline": "Metaの「Muse」が12/10に台湾で提供開始、旅行はKlook・KKday・Agoda・エバー航空など初回11社と連携　KlookはMuse上で予約作成まで対応",
+      "body": "・Klookは世界4,600超の目的地、約42.6万件の体験商品をMuseに接続。会話から提案・比較し、注文を作ってKlookの決済画面へつなぐ（聯合新聞網 12/11）。\n・KKdayは台湾の初回パートナー。Instagramの「いいね」や保存から好みを読み、北海道のスキーレッスンなどを提案。KKpointsも貯まる。\n・各社の機能は順次公開。注文や支払いは利用者の確認が必要。\n・Museの日本（10/23）・EU（12/7）・韓国（12/10）での提供は別掲。",
+      "note": "台湾の旅行者は、AIとの会話から日本の体験や宿を選び始める。台湾客の多いホテルには、AIに拾われやすいように、各OTAの施設情報（写真・設備・アクセス・繁体字の説明）を整える話につなげる。",
+      "sources": [
+        {
+          "url": "https://travel.udn.com/travel/story/7934/9932760",
+          "label": "travel.udn.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-298",
+      "headline": "ホッパーCEO「AIエージェントが比較・予約を代わりに行う時代、OTAの役割と取引額約12%の手数料モデルが問われる」　残る価値は決済・フィンテック・保証商品・在庫",
+      "body": "・ホッパーのフレッド・ラロンドCEOの発言（トラベルボイス 12/11、PhocusWire）。\n・AIエージェントが比較画面の役目を代わるため、マーケットプレイス型のOTAの立ち位置が「不透明」になるとした。\n・航空会社がAIのアクセスを遮断しても、顧客を追い出すだけで解決にならないとも述べた。",
+      "note": "AI経由の予約が増えると、OTA各社は手数料に見合う価値（決済・保証・会員特典）をより強く打ち出す。ホテルとは、Trip.comの会員・決済・多言語対応がどう送客に効くかを具体的に話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261211-161000",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://www.phocuswire.com/news/technology/agentic-ai-leaves-travel-marketplaces-role-unclear-hopper-ceo-says",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-299",
+      "headline": "JPモルガン、Airbnb株の投資判断を「オーバーウェイト」に引き上げ（12/11）、目標株価を202ドル→225ドルに　「独占的な在庫を持つため、AIエージェントもAirbnbを経由せざるを得ない」",
+      "body": "・アナリストは、Airbnbの宿泊数の伸びはオンライン旅行市場全体を大きく上回ると評価（CNBC 12/11）。\n・成長の理由に、短期貸し（民泊）の利用拡大、AIの旅程づくり、変動料金、柔軟な支払いを挙げた。ホテル・サービス・体験の事業も上振れ要因とした。\n・世界の短期貸し市場は2025年に約1,490億ドル、2033年に約3,620億ドルになる見通し（Grand View Research）。Airbnb株は年初から約36%上昇。",
+      "note": "民泊・バケーションレンタルの成長が続く見方が強い。グループ・家族客を民泊と取り合う都心やリゾートのホテルには、広い部屋・キッチン付きの部屋をTrip.comで目立たせる話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
+          "label": "cnbc.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-300",
+      "headline": "HIS、大型セール「初夢フェア2027」を12/18〜2027/2/8に開催　ソウル3日間2万4,800円から、サハラ砂漠の流星群やエジプトの皆既日食など体験型ツアーも",
+      "body": "・HISの年始恒例の大型セール（トラベルボイス 12/11、HIS）。\n・価格例はソウル3日間2万4,800円から。サハラ砂漠で流星群を見る「流星旅」は49万9,000円〜57万9,000円。\n・エジプトの皆既日食ツアーなど、体験型の商品をそろえる。",
+      "note": "年始は旅行会社の海外セールが日本人の予算を取り合う時期。国内のホテルは、1〜2月の日本人の平日需要が海外に流れやすいので、早期予約・連泊の割引をTrip.comや国内OTAで同じ時期に出す話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261211-161008",
+          "label": "travelvoice.jp"
+        },
+        {
+          "url": "https://www.his.co.jp/news/21056.html",
+          "label": "his.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dateLabel": "12/12（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-471",
+      "headline": "12/11開業：「RESI STAY UMELIA KYOTO」（京都市・梅小路、全23室・全室5〜6名・キッチンと洗濯機付き、京都水族館まで徒歩3分）　同日、常磐興産がスパリゾートハワイアンズ隣接の旅館「ときわの宿 浜とく」（全60室）の運営を開始",
+      "body": "・RESI STAY UMELIA KYOTOは43.05〜50.74㎡の3タイプ。2027/3/18チェックインまで、全予約サイトで30%オフの開業記念キャンペーン（公式サイトは最大51%オフ）（レジステイ）。\n・「ときわの宿 浜とく」は既存の和風温泉旅館で、ハワイアンズまで徒歩約3分。これでハワイアンズの宿泊施設は5施設・536室になる（常磐興産、トラベルボイス 12/11）。",
+      "note": "京都はグループ・家族向けの大部屋の宿が増えている。京都駅周辺のホテルとは、4名以上の部屋や連結ルームを前に出し、開業キャンペーンの価格とTrip.com上の料金パリティを確認する話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.atpress.ne.jp/news/649981",
+          "label": "atpress.ne.jp"
+        },
+        {
+          "url": "https://resistay.jp/ja/facilities/umelia-kyoto/",
+          "label": "resistay.jp"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000351.000018649.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "dateLabel": "12/12（土）",
