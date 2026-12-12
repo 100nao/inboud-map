@@ -17,20 +17,156 @@
     }
   ],
   "counts": {
-    "items": 650,
+    "items": 655,
     "dates": 81,
-    "industry": 403,
+    "industry": 405,
     "industryDates": 75,
-    "ota": 247,
+    "ota": 250,
     "otaDates": 75,
     "themes": {
-      "海外OTA": 199,
+      "海外OTA": 202,
       "国内OTA・旅行会社": 102,
-      "新規開業ホテル": 97,
+      "新規開業ホテル": 98,
       "新規フライト情報": 147
     }
   },
   "items": [
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-475",
+      "headline": "豊島区の民泊規制が12/16から適用。区内全域で営業は春・夏・冬休みの年約120日に、区内約7割では新規開設不可。区は12/11、既存事業者にも例外なく適用すると発表。大田区も12/7に新規を制限する改正条例を可決（2027/4/1施行）",
+      "body": "・朝日新聞（12/11）によると、区内で民泊を営む549事業者のうち、区が「適正」と認めたのは5事業者（1%未満）だけで、救済策は設けず一律適用を決めた。\n・日経（2025/12/2）によると、条例は2025年12月に可決され、1年の経過措置を経て2026/12/16から期間（年180日→約120日）と区域の制限を適用する。\n・民泊開業支援事業者の解説記事（12/11）によると、豊島区の届出住宅は1,776件（11/16時点、23区で新宿・墨田・渋谷に次ぐ多さ）。\n・大田区は12/7に住居専用地域などでの新規民泊を不可とする改正条例を可決（施行2027/4/1）。\n・板橋区・品川区は条例案を審議中、足立区は素案の意見募集中。\n・朝日によると、23区すべてで独自規制が設けられることになり、新宿区は住宅地などで既存事業者も含めて営業を禁止する方針。",
+      "note": "・池袋・大塚など豊島区の施設との打合せで、春・夏・冬休み以外の期間に民泊の供給が減る点を話題にできる。グループ・長期滞在の需要がどの程度ホテルに移るかは未確認。\n・需要の受け皿として、ファミリー・グループ向けの多人数部屋の在庫や料金の出し方を見直す提案の材料になる。",
+      "sources": [
+        {
+          "url": "https://www.asahi.com/articles/ASVDC265QVDCOXIE020M.html",
+          "label": "asahi.com"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOCC0249B0S5A201C2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://note.com/kreis_minpaku/n/n45151a29fdd5",
+          "label": "note.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-307",
+      "headline": "Booking.comがパートナー向けサポートにAIを導入する方針。1ケースを1人の担当者が最後まで受け持ち、少なくとも48時間ごとに進捗を連絡。つながるまでの待ち時間と本人確認の手間も改善対象に（パリのパートナーイベント「Elevate 2026」、提供時期は未発表）",
+      "body": "・Travolution（12/9、12/10更新）とHospitality Tech Edition（12/12）。\n・約250のパートナーが集まったElevate 2026で、カスタマーサービス責任者のStephen Booth氏が2つのツールを説明した。\n・①パートナー向けのAI：簡単な質問への回答、定型作業、適切な解決窓口への案内。\n・②サポート担当者向けのコパイロット：ケース履歴の要約、パートナーの意図の特定、過去のやり取りの表示、会話の緊張度の判定、次の対応の提案。\n・あわせてチームを専門化し、1ケース1担当、48時間ごとの更新を目指す。\n・同氏は「待ち時間と、やっとつながったときの本人確認という特に苦痛なプロセスに取り組む必要がある」と述べた。\n・10/19には、施設登録の手続きに組み込んだ会話エージェント（パートナー向けヘルプセンターの内容だけで回答）を約2,000件の会話で検証したと公表している。",
+      "note": "・フランス市場向けの発表で、日本のパートナーサポートに適用される時期は未確認。\n・12/12未明の予約API障害（12/12既報）のような事案で、施設がBooking.comのサポートに問い合わせる際の負担を聞くきっかけになる。Trip.com側の担当者体制や応答の速さを比べて示せると、差別化の話題になる。",
+      "sources": [
+        {
+          "url": "https://www.travolution.com/en/distribution/booking-com-wants-to-integrate-ai-into-support-for-its-partners",
+          "label": "travolution.com"
+        },
+        {
+          "url": "https://hospitalitytechedition.com/articles/booking-com-ai-partner-support-48-hour-case-updates/",
+          "label": "hospitalitytechedition.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-476",
+      "headline": "野村不動産「ノーガ新宿御苑」（ノーガホテル4軒目、72室）が2027/7/15開業。新宿御苑前駅から徒歩2分、10/15から予約受付",
+      "body": "・ウイングトラベル（12/11）。\n・野村不動産のノーガホテル4軒目で、新宿御苑前駅から徒歩2分、10/15から予約受付。",
+      "note": "・新宿御苑は担当外の新宿エリアのため参考。",
+      "sources": [
+        {
+          "url": "https://www.jwing.net/news/116507",
+          "label": "jwing.net"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-308",
+      "headline": "年末のセールが重なる：Agoda「12.12 年末セール」（予約12/5〜18、チェックイン2027/3/17まで、「年末を15% OFF」と告知）、楽天トラベル「ホテルチェーンスペシャルオファー」（12/1〜28、一部ホテルブランドで併用最大28%オフ）",
+      "body": "・旅行情報ブログ（12/11、Agodaの公式セールページを引用）：「12.12 Festive Sale」で、対象は期間中に作成された特定のアゴダ予約。\n・施設ごとに割引率の表示が異なり、クーポンコードの記載はない。\n・TRAICY（12/12）：楽天トラベルは12/1 10:00〜12/28 9:59に、一部のホテルブランドを対象に国内宿泊20%・10%・8%・5%・4%引きのクーポンを配布し、併用で最大28%引き。\n・宿泊は2027/11/30まで（お盆・シルバーウィークは除外）。",
+      "note": "・年末〜春の需要を前倒しで取るセールが各社で重なる時期。参加施設には、セール価格が他チャネルとの料金の見え方（パリティ）にどう響くかと、割引の原資を誰が負担しているかを確認しておく。原資の負担については各社の発表に記載なし。",
+      "sources": [
+        {
+          "url": "https://omochi-travel.com/sale-agoda-20261211/",
+          "label": "omochi-travel.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261212395661/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-309",
+      "headline": "Booking Holdings出資のAI旅行エージェント「Vayo」がiMessageで使えるように（非公開ベータ会員向け）。リールやリンク、スクリーンショット、予約確認メールを送ると旅程にひも付け、承認を得て予約。空室や価格の変化も通知",
+      "body": "・PhocusWireの週次ニュースまとめ（12/11）。\n・旅行者がリール、リンク、スクリーンショット、予約確認メールを送ると、Vayoが該当する旅行に結び付けて計画と照合し、旅行者の承認を得て予約できる。\n・空室状況、雪の状態、チケット価格などを見張り、変化があればテキストで知らせる。\n・Vayoの予約代行開始（Booking.com経由は全員Genius L3相当、11/18既報）の続報。",
+      "note": "・日本での提供は未確認。AIエージェント経由の予約はまだごく一部（12/11既報）で、OTAのAI動向として押さえる程度。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/travel-tech-news-briefs/2026/december-11",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "dateLabel": "12/13（日）",
