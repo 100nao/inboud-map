@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,268 @@
     }
   ],
   "counts": {
-    "items": 641,
-    "dates": 80,
-    "industry": 400,
-    "industryDates": 74,
-    "ota": 241,
-    "otaDates": 74,
+    "items": 650,
+    "dates": 81,
+    "industry": 403,
+    "industryDates": 75,
+    "ota": 247,
+    "otaDates": 75,
     "themes": {
-      "海外OTA": 196,
-      "国内OTA・旅行会社": 99,
-      "新規開業ホテル": 96,
-      "新規フライト情報": 145
+      "海外OTA": 199,
+      "国内OTA・旅行会社": 102,
+      "新規開業ホテル": 97,
+      "新規フライト情報": 147
     }
   },
   "items": [
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-472",
+      "headline": "香港エクスプレス、香港＝福岡線に深夜便を12/15〜2027/3/26に追加　月・火・木・金・日の週5往復を上乗せ（一部の日は1日5往復）、香港02:55発→福岡07:10着",
+      "body": "・発表日：2026/11/10ごろ（Flyday.hk 掲載、運航は12/15から）。\n・追加便は香港02:55→福岡07:10、福岡08:10→香港11:05。月・火・木・金・日に運航し、既存便に週5往復を上乗せする。\n・増便は2027/3/26までの予定。",
+      "note": "香港から福岡に朝7時に着く便ができる。博多・天神のホテルには、早朝到着客向けのアーリーチェックインや荷物預かりをTrip.comのホテル情報で見せる話ができる。",
+      "sources": [
+        {
+          "url": "https://flyday.hk/hkexpress-japan-flight-ticket/",
+          "label": "flyday.hk"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-473",
+      "headline": "チャイナエアライン、787-9の投入予定を2027年2月→2027/7/1に延期　台北（桃園）＝福岡（CI110/111・CI116/117）と台北（桃園）＝関西（CI172/173）の一部便が対象、便数は変わらず",
+      "body": "・発表日：2026/12/11（AeroRoutes 12/11、sky-budget 12/13）。\n・これまでは2027年2月から福岡・関西線に787-9を順次投入する予定だった（sky-budget 7/9）。\n・関西線のCI156/157は2027/8/1から787-9に変える予定。台北＝ソウル（仁川）線にも投入する。\n・機材の変更だけで、週の便数は変わらない。計画はまた変わる可能性がある。",
+      "note": "福岡・関西の台湾線は、機材が大きくなる時期が夏にずれた。座席数が増えるのは2027年夏以降と見て、福岡・大阪のホテルとは台湾向けの夏の在庫計画を話す材料にする。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/cht/261211-cins27787",
+          "label": "aeroroutes.com"
+        },
+        {
+          "url": "https://www.flyforpoints.com/ja/%e3%83%81%e3%83%a3%e3%82%a4%e3%83%8a%e3%82%a8%e3%82%a2%e3%83%a9%e3%82%a4%e3%83%b3-787%e5%b0%b1%e8%88%aa%e5%bb%b6%e6%9c%9f/",
+          "label": "flyforpoints.com"
+        },
+        {
+          "url": "https://sky-budget.com/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-301",
+      "headline": "Expedia GroupのB2B責任者パレデス氏「スピードより実行と信頼」　CarTrawler・Tiqetsの買収は自社開発より速く、2027年は統合の年で下期にフル稼働",
+      "body": "・Phocuswright Conferenceのインタビュー（PhocusWire 12/11）。\n・Booking Holdingsがスピードを重視するのに対し、Expediaは実行と信頼を優先すると話した。\n・AIで販売の仕組みを作るのは簡単になるが、運休などのトラブル時の顧客対応の価値はむしろ上がると見ている。",
+      "note": "ExpediaはB2Bの買収を2027年にまとめる。ホテルとは、Expedia経由の卸先（B2B）が増える前提で、Trip.comとの料金パリティを確認する話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/technology/expedia-group-b2b-chief-puts-execution-trust-ahead-speed-travel",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-302",
+      "headline": "HomeToGo、短期旅行パッケージのGetAway Groupの残り49%を取得し完全子会社に　企業価値は約5,400万ユーロ、2026年の売上約3,600万ユーロ見込み",
+      "body": "・HomeToGoは2024年1月に51%を3,100万ユーロで取得していた（PhocusWire 12/11）。\n・GetAwayはドイツ・オーストリア・スイスでKurzurlaubなどのブランドを運営する。2026年の調整後EBITDAは約1,300万ユーロの見込み。\n・取引は数日中に完了する予定。",
+      "note": "欧州のバケーションレンタル大手が、宿泊付きパッケージを強めている。日本への直接の影響は小さいが、欧州OTAの再編の話題として持っておく。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/finance/hometogo-sees-benefit-from-investment-in-getaway-group-acquires-remaining-stake",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-303",
+      "headline": "ムスリム向け予約サイトHalalbookingが追加資金200万ドル（Capital Mills）と出資100万ドルを調達　2027年にアジア太平洋など新市場へ",
+      "body": "・Capital Millsからの200万ドルは売上連動型の融資で、2025年の300万ドルに続く2回目（PhocusWire 12/11）。\n・資金はヨーロッパでの成長、北米・中央アジア・アジア太平洋への進出、新しい言語版、B2B販売の拡大に使う。\n・2026年1〜9月のリピーターの予約は14%増えた。",
+      "note": "ムスリム向けの旅行サイトがアジア太平洋に広げる。ハラール対応の食事や礼拝スペースがあるホテルには、その情報をTrip.comの施設情報にも載せておく話ができる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/finance/halalbooking-secures-fresh-investment",
+          "label": "phocuswire.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-304",
+      "headline": "旅行業の倒産、2026年1〜11月は33件で過去10年の最多　前年通年24件の1.4倍、旅行代理店が22件、資本金5,000万円未満が31件（帝国データバンク 12/12）",
+      "body": "・コロナ禍の2021年（30件）も上回った。対象は負債1,000万円以上の法的整理。\n・原因は中国客の急減、円安による日本人の海外旅行離れ、貸切バスや添乗員の費用増など。\n・OTAとの競争で、コスト増を価格に乗せられない小さな旅行会社が多い。ゼロゼロ融資の返済も重い。",
+      "note": "地域の小さな旅行会社が減り、団体の送客が細る地域が出てくる。団体に頼ってきた地方のホテルとは、個人客向けにTrip.comなどOTAでの販売を広げる話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.tdb.co.jp/report/industry/20261212-travelagency26y1-11/",
+          "label": "tdb.co.jp"
+        },
+        {
+          "url": "https://travelvision.jp/news/detail/news-125593",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-305",
+      "headline": "アゴーラホスピタリティーグループが旅行業に参入、第3種旅行業で「AGORA TRAVEL」を12/10開始　堺の2ホテルを軸に宿泊・会議・交通をまとめて手配",
+      "body": "・運営はグループ会社のアゴーラアライアンス（アゴーラ PR TIMES 12/11）。\n・個人旅行・訪日旅行、MICE、企業・団体旅行、スポーツ団体旅行、教育旅行、ガイド・通訳の手配を扱う。\n・まずは「ホテル アゴーラ リージェンシー 大阪堺」「ドーセット バイ アゴーラ 大阪堺」のある堺エリアから始める。",
+      "note": "ホテル会社が自分で旅行の手配まで始めた。団体・MICEに強いホテルとは、個人客はOTAで、団体は自社で、という販売の分け方を確認する話ができる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000003.000196118.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUC10ALO0Q6A211C2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-306",
+      "headline": "Relux、12/7〜16の10日間限定でポイントアップ　約230軒以上で最大44%付与（最高はJust Sleep大阪心斎橋）",
+      "body": "・還元率は宿泊日・宿・会員ステータスで変わる（トライシー 12/12）。\n・ポイントは予約時に「ポイント即利用」で使える。一部クーポンとも併用できる。\n・11/2〜11にも同じ形のポイントアップがあった（別掲）。",
+      "note": "国内OTAが年末に向けてポイント還元を強めている。ホテルとは、他社の高還元期間に合わせて、Trip.comでも同じ時期にクーポンやセールを入れる話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261212395975/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://rlx.jp/pointup/",
+          "label": "rlx.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dateLabel": "12/13（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-474",
+      "headline": "開業の追加：ロイヤルホテル、京都市内に4軒目の新ホテルを2029年6月開業予定（国内外25軒目、建物を15〜20年賃借）　中央観光（ホテル鐘山苑）は忍野村に全18室の「別邸 うみざ富士」を2027年春開業予定",
+      "body": "・ロイヤルホテルの新ホテルは地上4階建てを賃借する。所在地・ブランド・客室数はまだ発表していない（日経・読売 12/11、ロイヤルホテル 12/10）。\n・「別邸 うみざ富士」は山梨県南都留郡忍野村のホテル鐘山苑の隣。予約開始日や料金は決まりしだい公式サイトで案内する（中央観光 PR TIMES、旅行新聞 12/11）。",
+      "note": "京都はリーガ系の4軒目が2029年に加わり、富士山麓には小さな高級宿が増える。富士五湖エリアのホテルとは、少室数の高単価宿との違い（客室数・アクセス）をTrip.comでどう見せるかを話す材料にする。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUF108470Q6A211C2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://www.yomiuri.co.jp/local/kansai/news/20261211-GYO1T00077/",
+          "label": "yomiuri.co.jp"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000182681.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://umizafuji.com/",
+          "label": "umizafuji.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "dateLabel": "12/12（土）",
