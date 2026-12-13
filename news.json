@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,204 @@
     }
   ],
   "counts": {
-    "items": 655,
-    "dates": 81,
-    "industry": 405,
-    "industryDates": 75,
-    "ota": 250,
-    "otaDates": 75,
+    "items": 662,
+    "dates": 82,
+    "industry": 409,
+    "industryDates": 76,
+    "ota": 253,
+    "otaDates": 76,
     "themes": {
-      "海外OTA": 202,
-      "国内OTA・旅行会社": 102,
-      "新規開業ホテル": 98,
-      "新規フライト情報": 147
+      "海外OTA": 203,
+      "国内OTA・旅行会社": 104,
+      "新規開業ホテル": 99,
+      "新規フライト情報": 150
     }
   },
   "items": [
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-477",
+      "headline": "スターラックス航空、高雄＝神戸線・高雄＝沖縄（那覇）線を2027/1/1に開設　いずれも毎日1往復（週0→週7）、高雄＝神戸は初の直行定期便",
+      "body": "・発表日：2026/8/21（スターラックス航空。台湾の表定班表〈TDX、12/12更新〉でも12/28の週から週7便で登録）。\n・神戸線：JX361 神戸13:15→高雄16:00、JX360 高雄08:25→神戸12:15。\n・那覇線：JX363 那覇21:00→高雄22:05、JX362 高雄17:15→那覇20:00。那覇＝高雄は既存の他社便（ジェットスター・ジャパンなど）に加わる形。\n・同じ班表では、スターラックスの台北（桃園）＝神戸線は12/28の週から週9→週7便になる。",
+      "note": "年明けから台湾南部（高雄）の客が神戸・沖縄に直行で来られる。神戸・三宮、那覇・恩納のホテルには、1月以降の台湾向け在庫と、高雄発の朝着・夕着に合わせたアーリーチェックイン／レイトチェックアウトの見せ方を話せる。",
+      "sources": [
+        {
+          "url": "https://latestnews.starlux-airlines.com/ja-JP/about-us/travel-advisories/advisories/latest-news/from-kaohsiung-to-kobe-okinawa",
+          "label": "latestnews.starlux-airlines.com"
+        },
+        {
+          "url": "https://kbs0830.com/tools/tw-jp-route-changes",
+          "label": "kbs0830.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-478",
+      "headline": "台湾＝日本の表定班表（TDX、12/12更新）で見えた変更：タイガーエア台湾の台北（桃園）＝羽田が12/28の週から週7→週4に減便、JALの桃園＝成田は1/25〜3/7に週7→週14など",
+      "body": "・発表日：不明（台湾交通部TDXの航空会社表定班表を集計したkbs0830の一覧、12/12更新。片道の週便数）。\n・減便・運休：タイガーエア台湾 桃園＝羽田 12/28の週から週7→4。チャイナエアライン 桃園＝釧路 12/28の週から表定は週2→0（10/21既報のチャーター24往復との関係は未確認）。スターラックス 桃園＝神戸 週9→7。\n・増便：スターラックス 桃園＝名古屋（中部）1/4の週から週7→8（往路のみ）。スターフライヤー 桃園＝北九州 1/18の週から週3→7（2/8の週から週3に戻る）。タイガーエア台湾 桃園＝福岡 1/25の週から週9→11（3/1の週から9）。JAL 桃園＝成田 1/25の週から週7→14（3/8の週から7）。ピーチ 桃園＝関西・桃園＝成田 1/25〜2/14は各週21→25（往路のみ）。\n・ほかに、タイ・ライオンエアの桃園＝関西が週4→5、桃園＝那覇が週3→4、タイ・エアアジアの桃園＝那覇が週5→7。",
+      "note": "羽田はタイガーエアの台湾便が年末から減るが、成田はJALとピーチが春節期に増える。東京のホテルとは、1月下旬〜2月中旬の台湾向け在庫を成田・東側エリア中心に厚くする話ができる。名古屋・北九州・福岡も春節期に台湾からの座席が増える。",
+      "sources": [
+        {
+          "url": "https://kbs0830.com/tools/tw-jp-route-changes",
+          "label": "kbs0830.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-479",
+      "headline": "香港航空、香港＝東京線を12/18〜2027/1/3に1日6便（週42便）、香港＝沖縄（那覇）線を12/18〜1/4と1/29〜2/21に1日2便（週14便）に増便",
+      "body": "・発表日：2026/11/11（香港航空の20周年セールと同時に告知、MeetHK掲載）。\n・東京線は年末年始の17日間、1日6便に。沖縄線は年末年始と春節期に1日2便。\n・通常期の便数は記事に記載なし。",
+      "note": "年末年始・春節に香港から東京・沖縄への座席が増える。東京・那覇のホテルには、12/18〜1/3と1/29〜2/21の香港向け在庫を開けておき、Trip.comの香港サイトでの露出を強める話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.meethk.com/165383/",
+          "label": "meethk.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-310",
+      "headline": "リクルート「じゃらんnet」関連システムに不正アクセス（12/10検知）　最大4,559人のメール・予約情報等、うち氏名・住所等は最大3,524人、カード情報（先頭6桁・末尾4桁・有効期限等）は最大2,490人",
+      "body": "・12/10に「じゃらんレンタカー」への不審なアクセスを検知し、同日22:30ごろ関連サービスの一部を停止、12/11 10:30ごろ再開。\n・漏えいの可能性：①メール・ニックネーム・会員ランク・保有ポイント・保有クーポン・予約情報（最大4,559人）、②ユーザID・氏名・生年月日・住所・電話番号など（最大3,524人）、③カード番号の先頭6桁と末尾4桁・有効期限・名義（最大2,490人）。セキュリティコードとログインパスワードは含まない。\n・ログインの仕組みを見直し、既存のログイン情報を無効化。対象者には順次連絡する。",
+      "note": "Check Inn・tripla・手間いらずに続き、予約まわりの情報漏えいが国内OTAにも及んだ。ホテルには、Trip.comの決済・個人情報の扱いを安心材料として伝え、なりすましメールへの注意をゲスト向けに出すかも一緒に確認する。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261214396374/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-311",
+      "headline": "近畿日本ツーリスト「近ツー感謝ウィーク 12月」を12/11〜12/24正午に開催　国内宿泊は2027/11/30泊まで対象、ホテルオークラ東京ベイ5,500円〜・三井ガーデンホテルプラナ東京ベイ4,110円〜など",
+      "body": "・毎月第2金曜から14日間の企画。国内宿泊、JR＋宿泊、飛行機＋宿泊が対象。\n・旅行期間：国内宿泊は12/11〜2027/11/30泊、JR＋宿泊は12/12〜2027/3/31出発、飛行機＋宿泊は12/12〜2027/11/30出発。\n・料金例（おとな1名）：ホテル アジール奈良2,970円〜、東京ベイ舞浜ホテル ファーストリゾート6,156円〜、ザ・ホテル東山 京都 東急6,836円〜など。\n・5月までの旅行が対象の「新春お年玉キャンペーン2027」（最大10,000円割引）も実施。",
+      "note": "舞浜・東京ベイのホテルが低価格で並んでいる。同エリアのホテルとは、国内旅行会社のセール料金とTrip.comの料金の差（パリティ）を確認する話につなげる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261213396336/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.knt.co.jp/cpn/thanksweek/",
+          "label": "knt.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-312",
+      "headline": "福岡空港とTrip.comが共同キャンペーン：福岡空港国際線発の米国・カナダ・豪州行き乗継便をTrip.comで予約すると、現地用eSIM（5GB・5日間）を無料提供　予約は12/20まで",
+      "body": "・予約期間：2026/11/23〜12/20。搭乗期間：2027/5/31まで。対象はすべてのTrip.com会員。\n・対象は福岡空港国際線発、アメリカ・カナダ・オーストラリア行きの対象乗継便（路線・航空会社・経由地はキャンペーンページで確認）。\n・福岡空港の「Fly from Fukuoka」が12/6に告知。",
+      "note": "空港とTrip.comの連携の事例。地方空港のある地域のホテルとは、空港・自治体とTrip.comの共同キャンペーンに乗る形で、アウトバウンドだけでなく訪日向けの宿泊特典も組めないか話せる。",
+      "sources": [
+        {
+          "url": "https://flyfromfukuoka.jp/tripcom_fiac_canpaign2026_na_au/",
+          "label": "flyfromfukuoka.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-480",
+      "headline": "「edit x seven 淡路島」（兵庫県洲本市、全59室、オーシャンフロント、プール＆サウナ）が2027年4月開業（FHG hotels、12/14報道）　別府では「UNWIND HOTEL & BAR 別府」が2026年秋→2027年2月開業に",
+      "body": "・edit x seven 淡路島：fav hospitality group（FHG hotels）。全59室、海に面したプールとサウナ付き。TRAICY 12/14掲載、開業は2027年4月（ダイジェストの出典では4/1）。\n・UNWIND HOTEL & BAR 別府：グローバルエージェンツが旧ホテルサンバリーを改修し2027年2月開業（12/10発表）。9階に温泉・クールルーム・ソルトケーブなどの温浴フロア。開業日・予約開始日・料金は後日発表。これまでの情報では2026年秋開業予定だった。",
+      "note": "淡路島はグループ・家族向けの大型客室のリゾートが増えている。関西のホテルとは、春の淡路島・神戸の周遊需要の取り込みを話せる。別府は開業が2月にずれたため、春節〜春の在庫の立ち上げ時期を確認する。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/all/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://editxseven.com/awajishima/",
+          "label": "editxseven.com"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000552.000007264.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "dateLabel": "12/13（日）",
