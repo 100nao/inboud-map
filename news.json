@@ -17,20 +17,104 @@
     }
   ],
   "counts": {
-    "items": 662,
+    "items": 665,
     "dates": 82,
     "industry": 409,
     "industryDates": 76,
-    "ota": 253,
+    "ota": 256,
     "otaDates": 76,
     "themes": {
-      "海外OTA": 203,
-      "国内OTA・旅行会社": 104,
+      "海外OTA": 205,
+      "国内OTA・旅行会社": 105,
       "新規開業ホテル": 99,
       "新規フライト情報": 150
     }
   },
   "items": [
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-313",
+      "headline": "Googleが、ホテル予約をAI Modeの中で完結させる「Universal Commerce Protocol（UCP）for Lodging」を進めている。9月に始め、大手OTA・ホテルグループと連携。Googleの中東責任者は「OTAになるつもりはない、マーケットメーカーだ」と発言（12/9）",
+      "body": "・Googleの開発者向けページでは、OTAやホテルが空室・料金・予約手続きをAI Modeなどに直接つなぎ、チャットの中で予約を完了できる仕組みと説明している。\n・販売者（Merchant of Record）はOTA・ホテルのままで、宿泊者データや会員特典も保持する。\n・オンボーディングと仕様は「近日公開」で、ウェイトリストを受付中。\n・同責任者は、AI Mode内の広告を海外で拡大中で、米国ではホテル向けに試験中とも説明（Skift Global Forum East）。",
+      "note": "・日本での提供開始時期や参加企業は確認できていない。Meta「Muse」（Accorが直接接続）と同じく、AIアシスタントの中で直販とOTAが同じ在庫を取り合う構図。ホテルとの打合せでは、Googleの無料予約リンクやホテル広告と合わせて、AI経由の予約をどこで受けるか（自社のCRSかOTAか）を話題にできる。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/09/how-search-agents-and-gen-ai-are-reshaping-travel-discovery/",
+          "label": "skift.com"
+        },
+        {
+          "url": "https://developers.google.com/hotels/ucp",
+          "label": "developers.google.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-314",
+      "headline": "阪急交通社の年末年始（12/26〜1/4出発）の予約は、募集型企画旅行で海外が前年比85%、国内が86%。日並び（今年は6連休、昨年は9連休）と物価高で慎重",
+      "body": "・海外の人気は1位台湾・2位ヨーロッパ・3位韓国で、韓国とハワイは前年比1.2倍。\n・中国と中東は回復が遅れ、全体を押し下げている。\n・国内は1位近畿・2位関東・3位東海で、都心から行きやすい近郊の温泉と沖縄が伸びている。\n・国内の出発ピークは12/31、1/3、1/4で、年明けにも分散（調査日11/25）。",
+      "note": "・JTB（国内3,808万人・−2.0%）、楽天トラベル（訪日客の予約泊数が約1.3倍）に続く年末年始の見通し。パッケージ旅行の国内需要は弱めだが、関東の近郊温泉は伸びている。都内のホテルでは、年明け（1/3〜4）の需要と訪日客の取り込み状況を確認したい。",
+      "sources": [
+        {
+          "url": "https://www.hankyu-hanshin.co.jp/release/2026/12/512f44538a1174db3fcd3ae8b0e98548f98a50e7.pdf",
+          "label": "hankyu-hanshin.co.jp"
+        },
+        {
+          "url": "https://www.kankokeizai.com/2612140800kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dateLabel": "12/14（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-315",
+      "headline": "American Expressが、AIでカード会員にホテルを提案する機能を追加（12/9）。「Wishlist Builder」に希望を文章で伝えると、Fine Hotels + ResortsやThe Hotel Collectionの施設などを提案する",
+      "body": "・Amex Travelアプリで、18歳以上の本会員・家族会員が使える。\n・提案には自社のAI推薦エンジン（加盟店をまたいで集計した利用データなど）を使う。\n・2026年1〜9月の旅行手数料収入は5億1,500万ドル（前年同期は4億5,000万ドル）。",
+      "note": "・日本で提供されるかは確認できていない。カード会社もAIで高級ホテルへの送客を強めている。ラグジュアリーホテルとの打合せで、カード会社の送客プログラムとOTAの露出を比べる話題にできる。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/10/amex-wants-a-say-in-your-hotel-choice-before-the-card-comes-out/",
+          "label": "skift.com"
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20261209172595/en/American-Express-Introduces-AI-Powered-Experiences-that-Make-Travel-and-Dining-Discovery-More-Personal",
+          "label": "businesswire.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "dateLabel": "12/14（月）",
