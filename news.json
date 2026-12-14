@@ -17,20 +17,176 @@
     }
   ],
   "counts": {
-    "items": 678,
+    "items": 684,
     "dates": 83,
-    "industry": 416,
+    "industry": 419,
     "industryDates": 77,
-    "ota": 262,
+    "ota": 265,
     "otaDates": 77,
     "themes": {
-      "海外OTA": 208,
+      "海外OTA": 211,
       "国内OTA・旅行会社": 108,
       "新規開業ホテル": 101,
       "新規フライト情報": 155
     }
   },
   "items": [
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-322",
+      "headline": "Skift「Megatrends 2027」：AIエージェントでOTAは「顧客を持つ小売」から「在庫を卸す供給者」へ移行が加速。Expedia B2Bは7〜9月期の取扱高112億ドル（+19%）で全体の約3分の1",
+      "body": "・Skiftが12/14に公開。\n・MetaのAI「Muse」にNYのホテルを頼むと、Expedia／Hotels.comを自動で比べ、Expediaで予約。\n・OTAのサイトは一度も表示されなかったという事例を紹介。\n・Expedia B2B取扱高は7〜9月期に112億ドル（+19%）、消費者向け事業の+7%を上回る。\n・取引先は約7万5,000社。\n・同日の別記事では、Stiploがバルセロナの659ホテルについてAIの旅行回答2万7,000件超を分析。\n・独立系ホテルはチェーンよりAIの回答から外れやすく、その差は8倍という。",
+      "note": "・AI経由やB2B経由の予約が増えると、どの販路で売られているかがホテルから見えにくくなる。料金の配信先（卸先）を把握できているかを確認する話題になる。\n・独立系ホテルには、施設情報（写真・設備・説明文）の充実がAI時代の露出に効くと伝えやすい。\n・数字は米国中心の分析。日本での比率は未確認。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/14/ai-agents-are-transforming-how-otas-make-money/",
+          "label": "skift.com"
+        },
+        {
+          "url": "https://skift.com/2026/12/14/ai-raises-the-stakes-for-control-of-hotel-distribution/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-488",
+      "headline": "ヒルトン、日本の事業説明会（12/14報道）。日本人の国内旅行増を狙い、フォーカスサービスブランド（テンポ・スパーク・ハンプトン）の導入を目指す。リブランドを段階的に行う「グレーラベル」も紹介",
+      "body": "・日本の運営ホテルは38軒、パイプライン13軒。\n・パートナーホテル等を含めると55軒、パイプライン込みで70軒弱。\n・パイプラインの8割超がラグジュアリー・ライフスタイル。\n・ウォルドーフ・アストリア東京日本橋は2027年秋開業予定。\n・キャノピーは赤坂を予定。\n・京都に新ブランド「モットbyヒルトン」。\n・「スパーク」は日本のビジネスホテルのリブランド向け（コンバージョン専用）。\n・日本の38軒の約40%がリブランド。\n・グレーラベル：既存名のままヒルトンのシステムに加わり、後でブランドを変える。\n・浦和ロイヤルパインズホテルは12/23から予約可能になり、2027年7月に「ダブルツリーbyヒルトン さいたま浦和」へ。",
+      "note": "・都内・埼玉の独立系やビジネスホテルが外資ブランドに替わる動きが続く。リブランド後は予約経路がチェーンの直販・会員プログラム寄りになりやすいため、担当ホテルの運営方式や契約の更新時期を把握しておく。\n・浦和ロイヤルパインズはNaoki Teamのエリア（埼玉）。12/23以降に予約システム・販路が変わる可能性があり、在庫・料金の連携を確認しておきたい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261214396446/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "categoryLabel": "Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-323",
+      "headline": "エクスペディア「国内年末特大セール」、会員向けに国内の対象ホテルを最大40%オフ（予約は12/21まで、宿泊は2027/5/31まで）",
+      "body": "・12/10開始。\n・12/10〜12は各日正午から対象5ホテルの指定客室を最大75%オフで販売（各ホテル1日1室・計5室限定）。\n・池袋のホテルメトロポリタンのアンバサダースイートも対象。\n・会員向けセールの宿泊対象期間は2026/12/10〜2027/5/31（一部対象外の日程あり）。\n・割引は室料のみで、税・手数料は対象外。",
+      "note": "・楽天スーパーSALE（12/28まで）、一休、Agodaの年末セールと時期が重なる。オフピークの1〜3月の在庫をどのOTAのセールに出すか、ホテルと話す材料になる。\n・Trip.comの年末施策と比べる材料にもなる。",
+      "sources": [
+        {
+          "url": "https://dsk.ne.jp/news/expedia_domestic_year_end_sale_202612.html",
+          "label": "dsk.ne.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-489",
+      "headline": "九州ふっこう応援割の続報：楽天トラベルが熊本第2弾を12/14 10時に販売開始（宿泊単体は先着上限で終了、楽パック1泊のみ残枠）、近畿日本ツーリストは熊本・長崎の宿泊のみを12/14 10時に再開",
+      "body": "・楽天の熊本第2弾は宿泊が2027/1/4〜2/22チェックアウト。\n・熊本・鹿児島は60%割引、上限は宿泊単体1泊2万円。\n・外国語サイトの予約、JR付きパッケージ、周遊は対象外。\n・まとめサイト（ホテトク）の12/14夜の情報では、国内宿泊1泊・2泊は先着上限で終了し、楽パック1泊60%OFFのみ残枠。\n・近ツーは熊本（最大60%）・長崎（最大50%）の宿泊のみを再開し、対象は12/25宿泊分まで。\n・鹿児島は再開当日に終了。",
+      "note": "・九州の話で、都内・埼玉の担当ホテルには直接の影響は小さい。国内需要が補助のある地域に流れる例として押さえる程度。\n・楽天の外国語サイトは対象外で、訪日客向けの販路には効かない。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261214395954/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.knt.co.jp/kyushu-ouenwari/",
+          "label": "knt.co.jp"
+        },
+        {
+          "url": "https://hotetoku.com/deals/kyushu-fukkou-ouenwari-2026",
+          "label": "hotetoku.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-490",
+      "headline": "沖縄県恩納村、宿泊税基金条例を可決（12/11）。2027/2/1施行、税収は年5億5,000万円を見込む",
+      "body": "・12月定例会の最終本会議で全会一致で可決。\n・村が把握している宿泊施設は503軒。\n・税収は受け入れ態勢の充実などに充てる予定（沖縄タイムス、12/13）。",
+      "note": "・宿泊税の導入が全国の観光地に広がる流れの一例。首都圏では千葉県内（千葉市・浦安市など）の条例案が12/17〜18に採決予定で、そちらの結果に注目。",
+      "sources": [
+        {
+          "url": "https://www.okinawatimes.co.jp/articles/-/1987427",
+          "label": "okinawatimes.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Airbnb",
+      "categoryLabel": "Airbnb",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-324",
+      "headline": "Airbnb、北京で「2026年中国パートナー大会」（12/13公表）。中国の旅行者の海外旅行は興味ベースに多様化と説明し、釜山観光公社と覚書を締結",
+      "body": "・各国の在中国観光局、航空・決済・免税などのパートナーが参加。\n・Airbnb中国事業責任者は、中国の旅行者がスポーツ観戦やポップカルチャー、アウトドアなど興味を軸に旅程を組む傾向を紹介。\n・イタリア政府観光局とは、鉄道・民泊・ハイキングを組み合わせた商品を推進。\n・韓国観光公社などと「中国旅行者の訪韓トレンド報告（第2期）」も発表。",
+      "note": "・中国からの旅行先として韓国の誘致が活発に。日本は中国客の減少が続いており、訪日回復の時期を読む参考になる程度。\n・日本向けの施策の発表はなし。",
+      "sources": [
+        {
+          "url": "https://news.airbnb.com/zh/airbnb%E7%88%B1%E5%BD%BC%E8%BF%8E2026%E5%B9%B4%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C%E4%BC%99%E4%BC%B4%E5%A4%A7%E4%BC%9A%E5%9C%A8%E4%BA%AC%E6%88%90%E5%8A%9F%E4%B8%BE%E5%8A%9E",
+          "label": "news.airbnb.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "dateLabel": "12/15（火）",
