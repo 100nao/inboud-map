@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,372 @@
     }
   ],
   "counts": {
-    "items": 665,
-    "dates": 82,
-    "industry": 409,
-    "industryDates": 76,
-    "ota": 256,
-    "otaDates": 76,
+    "items": 678,
+    "dates": 83,
+    "industry": 416,
+    "industryDates": 77,
+    "ota": 262,
+    "otaDates": 77,
     "themes": {
-      "海外OTA": 205,
-      "国内OTA・旅行会社": 105,
-      "新規開業ホテル": 99,
-      "新規フライト情報": 150
+      "海外OTA": 208,
+      "国内OTA・旅行会社": 108,
+      "新規開業ホテル": 101,
+      "新規フライト情報": 155
     }
   },
   "items": [
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-481",
+      "headline": "中国国際航空、2027/1/22〜3/2（杭州発着は3/1まで）の日本線4路線を全便ワイドボディ（A330）に大型化　北京首都＝羽田は1日5便・北京首都＝関西は1日2便、杭州＝関西は週5便・杭州＝成田は週4便で、便数は据え置き",
+      "body": "・発表日：2026/12/14（AeroRoutesが国航の1Q27スケジュールとして掲載）。春節を含む期間に、便数は変えず機材を大きくして座席を増やす。\n・北京首都＝羽田：CA133/134・CA167/168をA321ceo/neo→A330-300に。期間中は1日5便（週35便）すべてA330-200/-300。\n・北京首都＝関西：CA161/162をA321neo→A330-300に。1日2便（週14便）すべてA330-300。\n・杭州＝関西（週5便）・杭州＝成田（週4便）：A321→A330-300。\n・中国のブログ記事（12/14、飛友情報として）では、中国東方航空が運休中の上海＝沖縄・上海＝広島の再開を準備中、春秋航空の上海＝関西は現在1日6便とされる（日付・便数の公式発表は未確認）。",
+      "note": "12/19からの海南航空に続き、中国の大手が春節期の日本線を「機材の大型化」で増やす。羽田・成田・関西に近い東京・大阪のホテルとは、1/22〜3/2の中国本土向け在庫と料金を早めに開けておく話ができる。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261214-ca1q27jp",
+          "label": "aeroroutes.com"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LE1R14FV0556EEP4.html",
+          "label": "163.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-482",
+      "headline": "タイガーエア台湾、成田＝台中線を2027/3/28に開設　火・日の週2往復（週0→週2）、同社の成田路線は台北（桃園）・高雄と合わせ3路線に",
+      "body": "・発表日：2026/12/14（TRAICY・sky-budget報道）。\n・IT791 成田11:50→台中14:30、IT790 台中15:30→成田19:55（火・日）。\n・同路線はスターラックス航空が現在1日1往復を運航しており、3/28からは週4往復の見通し（TRAICY）。",
+      "note": "台湾中部（台中）から成田への選択肢が夏ダイヤから増える。成田・千葉と東京東側のホテルとは、4月以降の台湾向け在庫と、昼着・夕方発に合わせたチェックイン／アウトの見せ方を話せる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261214396462/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://sky-budget.com/2026/12/14/tiger-air-taiwan-launch-nrt-rmq-2/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-483",
+      "headline": "スターラックス航空、福岡＝台北（桃園）線に2027/2/3〜3/24の水曜便を追加し週12→週13往復に（12/14報道）　投資家説明会では2027年に北東アジアの座席供給を前年比46%増やす計画",
+      "body": "・発表日：2026/12/14（TRAICY）。12/1〜1/17は週10往復、1/18〜3/27は月・木を足して週12往復、さらに2/3〜3/24は水曜も運航して週13往復。機材はA321neoまたはA330neo。\n・JX843 福岡12:10→桃園13:50、JX842 桃園07:45→福岡11:00（木曜は福岡15:00発・桃園09:45発）。\n・12/11の機関投資家向け説明会（sky-budget 12/14）：2027年3月時点の日本就航地は成田・関西・中部・神戸・新千歳・函館・仙台・高松・福岡・熊本・那覇・下地島の12空港。北東アジアは13都市・週190便（全体の52%）。2027年初めに高雄＝神戸・高雄＝那覇を開設、台中拠点は2027年末に週100便を目指す。",
+      "note": "春節期の福岡は台湾からの座席がさらに増える。福岡・博多のホテルとは2月の台湾向け在庫を、ほかの就航地（仙台・高松・熊本・函館など）のホテルとは、2027年の台湾からの増便を見込んだ通年の在庫の出し方を話せる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261214396349/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://sky-budget.com/2026/12/14/starlux-airlines-news2027/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-484",
+      "headline": "タイ・エアアジア、高雄＝成田線と台北（桃園）＝新千歳線を2027/3/28から運休する計画（AeroRoutes 12/14）　いずれも夏ダイヤは週2便で予約を受けていた（週2→週0）",
+      "body": "・発表日：2026/12/14（AeroRoutes。エアアジアグループが先週のスケジュール更新で2027年上期の10路線を取りやめ）。\n・高雄＝成田（A320neo、週2便）と桃園＝新千歳（A320neo、週2便）を3/28から取りやめ。夏ダイヤは週2便だけ予約を受けていた。\n・同じ更新で、エアアジアXのクアラルンプール＝杭州・西安なども6月から取りやめ。",
+      "note": "台湾からの以遠権便（第三国の航空会社）が夏から減る。新千歳・成田とも台湾便はほかの会社が多く影響は小さいが、北海道のホテルとは、4月以降の台湾からの座席を航空会社別に確認しておく。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261214-akfdd71h27",
+          "label": "aeroroutes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-485",
+      "headline": "仙台＝香港線、冬は最大週10便に　香港エクスプレスが12/3〜2027/2/25に週5→毎日（週7）、グレーターベイ航空が12/17〜2/27に月・木・土の週3便で運航再開",
+      "body": "・発表日：不明（仙台空港の発表・航空会社の運航情報をまとめた12/9の香港メディア、sky-budgetの12月就航予定一覧）。\n・香港エクスプレス：UO890 香港09:00→仙台14:05、UO891 仙台15:00→香港19:40。毎日運航の最終日は2/25と2/28の2説あり。\n・グレーターベイ航空：12/17から再開、月・木・土の週3便。両社合わせて月・木・土は1日2便。",
+      "note": "香港から東北（仙台・蔵王・銀山温泉）への雪の需要に向けた座席が増えている。宮城・山形のホテルとは、12月下旬〜2月の香港向け在庫と、Trip.comの香港サイトでの雪・温泉プランの見せ方を話せる。",
+      "sources": [
+        {
+          "url": "https://yautravel.com/1056/%e2%9c%88%ef%b8%8f%e9%a6%99%e6%b8%af%e7%9b%b4%e9%a3%9b%e4%bb%99%e5%8f%b0%e5%a2%9e%e8%87%b3%e6%af%8f%e6%97%a5%e4%b8%80%e7%8f%ad%ef%bc%8112%e6%9c%8817%e6%97%a5%e8%b5%b7%e5%a4%a7%e7%81%a3%e5%8d%80/",
+          "label": "yautravel.com"
+        },
+        {
+          "url": "https://sky-budget.com/2026/12/01/japan-international-flight-dec2026/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-316",
+      "headline": "米国のAIエージェント「Instinct」、テキストのやりとりだけでBooking.com・Expediaのホテルを予約できるように（12/14）　対象は事前払い（Pay Now）料金、取引と予約後の対応はBooking.comが持つ",
+      "body": "・まず米国のユーザー向け。行き先・予算・設備の希望を文章で伝えると、Booking.comやExpediaの候補を出し、同じチャットの中で予約まで進める。アカウント連携なしのゲスト予約も可。\n・支払い前に総額と取消条件を表示。Booking.com分はStripeのリンクで支払い、Booking.comの決済の仕組みで処理し、取引と予約後の対応はBooking.comが持つ。\n・Instinctはカレンダー・メール・カード明細から好みを学び、予約後の値下がりを知らせる、遅着やアーリーチェックインをホテルに連絡するなどの機能もある。デモ動画では北海道のスキー旅行も例に出ている。",
+      "note": "AIエージェントからの予約も、裏側はOTAの在庫・料金で動く流れが広がっている。ホテルには、OTA上の料金・取消条件・設備情報を正確にそろえておくことが、AI経由の予約でもそのまま効くと伝えられる。",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/technology/instinct-launches-text-to-book-hotel-integration-booking-expedia",
+          "label": "phocuswire.com"
+        },
+        {
+          "url": "https://news.booking.com/bookingcom-and-instinct-partner-to-offer-bookings-by-text/",
+          "label": "news.booking.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-317",
+      "headline": "Trip.com Group、中国のホテルチェーン「亜朶（Atour）」のADS 394.74万株（約1億6,528万ドル）の売却を届け出（Form 144、売却予定日12/14）",
+      "body": "・亜朶（ナスダック：ATAT）の関係者であるTrip.com Groupが、制限付き株式の売却届（Form 144）を提出（21財経 12/15）。\n・対象は394.74万ADS、時価は合計約1億6,527.63万ドル。保有するのは全額出資子会社のTrip.com Travel Singapore。",
+      "note": "Trip.comの投資・資本政策の動き。ホテルとの商談に直接の影響はないが、中国のホテルチェーンとの関係を聞かれたときの事実として押さえておく。",
+      "sources": [
+        {
+          "url": "https://finance.eastmoney.com/a/202612153955088947.html",
+          "label": "finance.eastmoney.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-318",
+      "headline": "同程旅行、Trip.com Groupへの旅行素材の供給契約（宿泊・交通チケット・ツアー・入場券）と、テンセントの決済契約（手数料0.6〜1.0%）を2027〜2029年の3年で更新",
+      "body": "・同程旅行（香港上場、0780）が12/14に通函を公表。12/9付で2つの継続的な関連取引の契約を更新。\n・Trip.com Group（子会社C-Travel International）向け：同程が宿泊予約・交通チケット・ツアー・観光地入場券などの旅行プラットフォーム関連サービスを提供。\n・テンセント向け：WeChat Payなどによる支払い・決済サービス、料率は一般に0.6〜1.0%。期間はいずれも2027/1/1〜2029/12/31。",
+      "note": "中国のOTA同士でも在庫を融通し合う関係が続く。中国本土の客は同程経由でも日本のホテルを見ているため、中国市場向けの料金・在庫の出し方を考えるときの背景として使える。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-14/doc-inkecisi2381566.shtml",
+          "label": "finance.sina.com.cn"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-319",
+      "headline": "リクルート「じゃらんnet」、12/14未明のメンテナンス中に関連システムへの不審なアクセスを再び検知しサービスを一時停止、同日15:10ごろから順次再開　12/10〜11の不正アクセス（最大4,559人分）に続く",
+      "body": "・12/14 2:00〜8:00のシステムメンテナンス中に、外部からの不審なアクセスを検知（日本経済新聞）。メンテナンスに続いて「じゃらんnet」と関連サービスを停止し、15:10ごろから順次再開（リクルート発表、ABEMA TIMES）。\n・リクルートでは「カーセンサーnet」も不審なアクセスでサービスを停止したと報じられている。\n・12/10〜11には「じゃらんレンタカー」への不正アクセスで最大4,559人分（うちカード情報は最大2,490人）の情報漏えいの可能性を公表したばかり。",
+      "note": "12/14の日中、じゃらん経由の予約が半日近く止まった。ホテルとは、その時間帯の予約の取りこぼしをTrip.comなど他チャネルで補えるよう、在庫を一つのOTAに寄せすぎない配分を話す材料になる。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUC142H60U6A211C2000000/",
+          "label": "nikkei.com"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10297314",
+          "label": "times.abema.tv"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-320",
+      "headline": "令和トラベル「NEWT Award 2026」：海外の旅行先はソウルが首位、台北・ホノルル・セブが前年と同順位、ダナンが初の10位（12/9）　会員調査では海外旅行を断念した人の66.9%が「航空券・ホテルが想定より高い」",
+      "body": "・2025/12/1〜2026/11/30に帰着・チェックアウトした募集型ツアーとホテルの取扱額で集計。5位シンガポール、以下香港・グアム・釜山・バンコク・ダナン。ダナンはツアー参加人数が前年の約2.5倍。\n・フライト総合はジンエアーが首位、ピーチ、エアソウルが続く。海外ホテルはノボテル アンバサダー ソウル 東大門が総合と5つ星で首位。\n・会員調査（11/14〜24、1,499人）：費用面で海外旅行に行きにくくなった95.1%。断念経験は60.6%で、理由は「航空券・ホテルが想定より高い」66.9%、「燃油サーチャージ・諸税」33.3%。節約のため「観光・体験」を削った人は3.6%にとどまる。",
+      "note": "日本人の海外旅行は近場のアジアに集中し、価格に敏感になっている。国内旅行に振り向く層も多いので、東京のホテルとは国内OTAのセール時期に合わせた料金と、体験付きプランで単価を守る話ができる。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125625",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-321",
+      "headline": "旅行会社・OTAの社員の投票で選ぶ第40回「にっぽんの温泉100選」（観光経済新聞社）：下呂温泉が初の1位、23年連続1位だった草津温泉は2位、3位は道後温泉",
+      "body": "・観光経済新聞12/14号で発表。旅行会社やOTAの社員の投票で決める。\n・霧島温泉が前回32位→11位、人吉温泉（59位）・阿蘇温泉郷（64位）・杖立温泉（68位）も大きく順位を上げ、鹿児島・熊本の躍進が目立った（7月の熊本地震後の応援票の可能性）。\n・実行委員会特別賞は、みなかみ町、箱根DMO（箱根温泉観光協会）、YUBARA LOOP（湯原温泉）。",
+      "note": "国内の旅行会社・OTAが売りたい温泉地の順位でもある。温泉地のホテル・旅館とは、ランキングの話題に合わせて、訪日向けにもTrip.comで温泉の魅力を出す話につなげられる。",
+      "sources": [
+        {
+          "url": "https://www.kankokeizai.com/2612150630kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-486",
+      "headline": "「山の上ホテル 東京」（千代田区神田駿河台、全24室）が2027/8/20に再開業、12/14から公式サイトで宿泊予約を開始　スーペリア1室2名82,000円〜（税・サ別）、運営はPlan・Do・See",
+      "body": "・発表日：2026/12/14（Plan・Do・See）。1954年開業の旧山の上ホテルを、明治大学が取得し竹中工務店が改修、Plan・Do・Seeが運営する。\n・客室は旧35室→24室に減らして1室を広く。ヴォーリズ設計（1937年竣工）の外観・階段・タイル・窓を残す。\n・「てんぷら山の上」「バー ノンノン」「葡萄酒ぐら モンカーヴ」が名前を引き継ぎ、1階に洋食のオールデイダイニングを新設。",
+      "note": "御茶ノ水・神保町エリアに高単価の小規模ホテルが戻ってくる。周辺のホテルとは、2027年夏以降のエリアの単価の上がり方を見ながら、料金の見直しを話す材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000171.000051750.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125627",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dateLabel": "12/15（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-487",
+      "headline": "12/15開業：「HOTEL THE MITSUI HAKONE」（箱根町小涌谷、全126室・全室天然温泉付き）　ほか「FAV LUX 旭川」（64室）が2027/2/1、分散型の「風の 津山」（7室）が3/19、白石市の「薬湯の宿 不忘」（18室）が12/24プレオープン",
+      "body": "・HOTEL THE MITSUI HAKONE：三井不動産。約14haの敷地に全126室、全室に天然温泉とバルコニー／テラス。HOTEL THE MITSUI KYOTOに続くブランド2軒目で、運営は三井不動産リゾートマネジメント。\n・FAV LUX 旭川（fav hospitality group）：7タイプ全64室、最上階にルーフトップのスパ＆サウナ。2名1室17,900円〜（素泊まり）、開業記念の30%割引プランを販売中。JR旭川駅から徒歩7分（TRAICY 12/15）。\n・風の 津山（岡山県津山市、風のヘリテージ）：鶴山館・衆楽園の余芳閣・旧梶村家住宅など歴史的建造物を使う分散型、全7室、2027/3/19開業（ホテルバンク 12/10）。\n・薬湯の宿 不忘（宮城県白石市・鎌先温泉）：旧「湯守 木村屋」の建物で12/24プレオープン、本オープンは2027/2/3予定、18室（河北新報12/8の報道をホテルバンクが12/13に紹介）。",
+      "note": "箱根に高級温泉ホテルが1軒増え、年末年始から箱根の上位価格帯の比較相手になる。箱根・旭川・津山のホテルとは、新しい競合の料金帯（箱根の高級帯、旭川の17,900円〜）を踏まえた料金の位置づけを話せる。",
+      "sources": [
+        {
+          "url": "https://www.mitsuifudosan.co.jp/corporate/news/2026/0713_01/",
+          "label": "mitsuifudosan.co.jp"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261215379552/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://hotelbank.jp/new-hotels/okayama-kazeno-tsuyama-2703open/",
+          "label": "hotelbank.jp"
+        },
+        {
+          "url": "https://hotelbank.jp/lifestyle/kamasaki-onsen-kimuraya-fubo-open-2026-12/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "dateLabel": "12/14（月）",
