@@ -17,9 +17,9 @@
     }
   ],
   "counts": {
-    "items": 698,
+    "items": 704,
     "dates": 84,
-    "industry": 425,
+    "industry": 431,
     "industryDates": 78,
     "ota": 273,
     "otaDates": 78,
@@ -27,10 +27,154 @@
       "海外OTA": 216,
       "国内OTA・旅行会社": 111,
       "新規開業ホテル": 102,
-      "新規フライト情報": 160
+      "新規フライト情報": 162
     }
   },
   "items": [
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-497",
+      "headline": "ANA、国際線の燃油サーチャージを2027年1月1日〜2月28日の発券分から引き上げ（12/14発表、政府に認可を申請中）",
+      "body": "・日本発の片道1人あたり、欧州・北米・中東・オセアニアは62,000円→65,000円、ハワイは38,500円→40,400円で、全方面で上がる。\n・12/31までに発券すれば今の額のまま。",
+      "note": "・日本人の海外旅行では、年内の駆け込み発券と年明けの様子見が起きそう（見方であり、予測データではない）。日本発の運賃の話なので、訪日客の運賃に影響するかはこの発表からは分からない。",
+      "sources": [
+        {
+          "url": "https://touristjapan.jp/2026/12/15/travel-news-20261215/",
+          "label": "touristjapan.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-498",
+      "headline": "WTTCが日本政府を表彰。2026年の訪日客の消費額は633億ドル（約10兆円）と予測",
+      "body": "・WTTC「2026年経済影響調査」の中間報告では、日本の旅行・観光産業のGDP貢献は3,458億ドル（約56兆円、GDPの8.1%）、雇用は590万人（前年比+4.8%）の見通し。\n・訪日客の消費額は633億ドル（約10兆円）と予測（円換算は1ドル162円でトラベルボイスが計算）。\n・官民連携が評価され、「グローバル・チャンピオン・アワード」を受けた。",
+      "note": "・需要全体の話として、打合せの最初に使える。実際の数字は、本日16:15に出るJNTOの11月訪日外客数で確認する。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261215-161020",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-499",
+      "headline": "世界の都市総合力ランキング2026：東京は総合・観光客の視点ともに2年連続の2位。ハイクラスホテルの客室数は12位→5位",
+      "body": "・森記念財団の「GPCI 2026」。\n・東京は外国人訪問者数が3位→2位、ハイクラスホテルの客室数（今年からミシュラン掲載ホテルも評価に加えた）が12位→5位、空港アクセス時間が36位→25位に上がった。\n・国際コンベンション件数は3位→5位に下がった。\n・総合ではソウルが初めて5位に入った。",
+      "note": "・都内でハイクラスホテルが増えている話として、上位ホテルとの競争環境を説明するのに使える。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261214-161017",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-500",
+      "headline": "静岡県小山町、宿泊税条例を可決（12/14）。1人1泊100〜400円で、2027年10月以降に施行予定",
+      "body": "・素泊まり料金（税抜）が6,000円未満なら100円、6,000円以上3万円未満なら200円、3万円以上なら400円。\n・施行は総務大臣の同意を得てから。\n・千葉市・浦安市・鴨川市は12/17に、南房総市は12/18に宿泊税条例案を採決する予定。",
+      "note": "・担当外のエリアだが、首都圏の周りでも宿泊税の導入が続いている。千葉県内の採決結果は次回以降に確認する。",
+      "sources": [
+        {
+          "url": "https://news.at-s.com/article/2119954",
+          "label": "news.at-s.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-501",
+      "headline": "九州ふっこう応援割の続報：福岡は12/15の宿泊分で終了。佐賀・長崎は12/16 10時頃に楽天トラベルとじゃらんで再開予定",
+      "body": "・楽天トラベルの「5と0のつく日」は、12月は12/15〜17の3日間。\n・九州ふっこう応援割は福岡が12/15の宿泊分で終わり、佐賀・長崎は楽天トラベルとじゃらんで12/16 10時頃に再開する予定（まとめサイトの情報）。",
+      "note": "・年末の国内OTAのセールが続いている。応援割が実際に再開したかは、各OTAの公式ページで確認する。",
+      "sources": [
+        {
+          "url": "https://hotetoku.com/deals/kyushu-fukkou-ouenwari-2026",
+          "label": "hotetoku.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-502",
+      "headline": "新潟のトキエアが民事再生法の適用を申し立て（12/15）。負債は約93億円で、全便の運航は続ける",
+      "body": "・東京地裁に申し立て、受理された。\n・運航と約200人の雇用を続けながら、新しいスポンサーを選んで立て直す方針。",
+      "note": "・東京発着の国際線には影響しない。地方の航空網の参考情報。",
+      "sources": [
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOCC1502V0V11C26A2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "dateLabel": "12/16（水）",
