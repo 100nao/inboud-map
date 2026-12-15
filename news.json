@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,388 @@
     }
   ],
   "counts": {
-    "items": 684,
-    "dates": 83,
-    "industry": 419,
-    "industryDates": 77,
-    "ota": 265,
-    "otaDates": 77,
+    "items": 698,
+    "dates": 84,
+    "industry": 425,
+    "industryDates": 78,
+    "ota": 273,
+    "otaDates": 78,
     "themes": {
-      "海外OTA": 211,
-      "国内OTA・旅行会社": 108,
-      "新規開業ホテル": 101,
-      "新規フライト情報": 155
+      "海外OTA": 216,
+      "国内OTA・旅行会社": 111,
+      "新規開業ホテル": 102,
+      "新規フライト情報": 160
     }
   },
   "items": [
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-491",
+      "headline": "チャイナエアライン、広島＝台北（桃園）線を2027/3/28から週6→週7往復に増便　月曜も運航して毎日運航に（広島県・広島空港 12/15発表）、毎日運航は2020年2月以来約7年ぶり",
+      "body": "・発表日：2026/12/15（広島県・広島空港）。現在は月曜を除く1日1往復（週6往復）。2027年夏ダイヤ初日の3/28から月曜便を足し、週7往復（毎日）にする。\n・利用が伸びており、2026年10月の搭乗率は85.8%（広島テレビ）。\n・広島空港の中国本土線は、中国東方航空の上海線が10/24で運休して以降ない。台湾線が広島のおもな中華圏の直行便になっている。",
+      "note": "広島・瀬戸内に台湾からの直行便が毎日入るようになる。広島市内・宮島周辺のホテルとは、4月以降の台湾向けの在庫を週末だけでなく平日も開け、桜・夏休みの時期の料金を早めに決めておく話ができる。",
+      "sources": [
+        {
+          "url": "https://news.ntv.co.jp/n/htv/category/society/ht446796b833df499890152a517d965188",
+          "label": "news.ntv.co.jp"
+        },
+        {
+          "url": "https://sp.m.jiji.com/article/show/3932968",
+          "label": "sp.m.jiji.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-492",
+      "headline": "大韓航空とアシアナ航空が12/17に統合、アシアナは12/16で単独運航を終了（最終便は成田20:00発の仁川行きOZ1073）　統合後の日本路線は19空港・週412往復の計画（大韓単独の夏ダイヤは15空港・週247往復）",
+      "body": "・アシアナの便はすべて大韓航空の「KE」便名に一本化。アシアナは12/16でスターアライアンスも脱退（sky-budget 12/16）。\n・統合後の2026年冬ダイヤの日本路線は19空港・週412往復の計画。アシアナが運航してきた広島なども大韓航空の路線網に加わる（Aviation Wire 12/15）。\n・羽田・成田・関西・神戸・福岡などの短距離路線で増便する計画。重なる路線は出発時刻をずらして選びやすくする。\n・ANAとの提携は終わり、JALとの協業を広げる（Aviation Wire）。",
+      "note": "韓国から日本の地方空港への便は、便名がKEにまとまるだけで当面は維持される。地方のホテルとは、大韓航空の仁川乗り継ぎで入る欧米・アジアの客も含めて、韓国線のある空港周辺の在庫の出し方を話せる。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/356504",
+          "label": "aviationwire.jp"
+        },
+        {
+          "url": "https://sky-budget.com/2026/12/16/asiana-airlines-closes-its-doors-today-december-16th-after-38-years-of-operation/",
+          "label": "sky-budget.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-493",
+      "headline": "韓国LCCの冬の機材大型化：トリニティ航空が成田＝仁川線の1往復（TW241/242）を2027/1/15〜3/1にA330-900neoに、ジンエアーが仁川＝福岡線の1日5往復のうち3往復を12/17〜1/31に220席のA321neoに（便数は据え置き）",
+      "body": "・トリニティ航空（旧ティーウェイ航空）：成田＝仁川は最大1日6往復。うちTW241 仁川08:35→成田10:55、TW242 成田12:10→仁川14:55を、1/15〜3/1に737系からA330-900neoに替える（AeroRoutes 12/15）。\n・ジンエアー：仁川＝福岡は1日5往復。12/17からLJ461/462、12/18からLJ421/422・LJ455/456の3往復を、737-800から220席のA321neoに替える。同社がA321neoを国際線に使うのは初めて（AeroRoutes 12/15）。",
+      "note": "年末年始〜春節の韓国→東京・福岡は、便数を変えずに座席が増える。成田・都内東側と博多のホテルとは、1〜2月の韓国向けの在庫を少し厚めに開けておく話ができる。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261215-tw1q27339",
+          "label": "aeroroutes.com"
+        },
+        {
+          "url": "https://www.aeroroutes.com/eng/261215-ljdec26fuk",
+          "label": "aeroroutes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-494",
+      "headline": "エアロK、茨城＝清州線を12/20〜2027/2/28に期間運休　火・土の週2往復→週0（12/19まで運航）、茨城＝仁川線は運休を継続",
+      "body": "・発表日：2026/12/15（TRAICY）。\n・12/19までは火・土の週2往復（A320）。RF383 茨城17:05→清州19:40、RF384 清州14:00→茨城16:00。\n・12/20〜2/28は運休し、茨城空港の韓国線は冬の間なくなる。",
+      "note": "茨城県内や北関東のホテルでは、冬（12/20〜2月）は韓国からの直行便の客が見込めない。韓国向けの在庫は、成田・羽田から入る客向けの見せ方に切り替える話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261215387421/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-495",
+      "headline": "国交省、ICAN2026でウズベキスタン・ウガンダなど6カ国と航空当局間の枠組みに合意（12/14発表）　日本＝ウズベキスタンの定期旅客便枠は両国合わせ週2便→各国週7便（計14便、羽田を除く）",
+      "body": "・発表日：2026/12/14（国土交通省航空局）。赤道ギニアで12/7〜11に開かれたICAO主催の航空交渉会議で合意・署名（Aviation Wire）。\n・ウズベキスタン：羽田を除く日本の空港との定期旅客便枠を、両国合わせて週2便から各国週7便ずつ計14便に拡大。貨物便は各国週3便、季節運航・観光チャーターは便数制限なし（同国運輸省）。現在の定期便はウズベキスタン航空のタシケント＝成田のみで、関西線は運休中。\n・ウガンダ：羽田を除く日本の空港との旅客・貨物の定期便が運航可能に。ザンビア・コートジボワール・モザンビーク・ガイアナを含む6カ国すべてで、第三国の航空会社を含むコードシェアが可能に。",
+      "note": "すぐに便が増えるわけではないが、中央アジアから成田・関西への便を増やせる枠ができた。成田・関西周辺のホテルとは、今後の就航発表を見てから話す材料として押さえておく。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/356463",
+          "label": "aviationwire.jp"
+        },
+        {
+          "url": "https://www.travelvision.jp/news/news-125655",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-325",
+      "headline": "Trip.com、2027年の旅行トレンド予測を発表（12/15）：2027年1〜3月の海外旅行先別の航空券予約数で東京が世界1位、大阪・札幌もトップ10入り　雪景色の旅行先の検索では札幌が世界1位",
+      "body": "・Trip.com Groupのデータ。2027年1〜3月の海外旅行先別の航空券予約数は、東京・ソウル・バンコク・大阪・香港の順。日本は東京・大阪・札幌の3都市がトップ10。\n・ベトナムのニャチャン（+108%）・ダナン（+96%）など定番以外も伸びる。長距離路線の航空券予約は+35%。\n・2026年12月〜2027年2月、雪景色の旅行先64都市の宿泊予約の約8割はスキー目的でない旅行先。検索ランキングで札幌が世界1位、函館・旭川・高山もトップ10。旭川の航空券検索は前年同期比+106%、登別はホテル予約の95%が温泉付き施設。\n・家族旅行の航空券予約は+38%、世代別では50歳以上の伸びがいちばん大きい。",
+      "note": "1〜3月の東京・大阪・札幌は、Trip.com上でも世界の旅行先の上位にいる。東京のホテルとは、春節を含む1〜3月の在庫を早めに開けること、家族向け・温泉付きの部屋を写真と条件で目立たせることを話せる。",
+      "sources": [
+        {
+          "url": "https://jp.trip.com/newsroom/wintertrend26-jp/",
+          "label": "jp.trip.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-326",
+      "headline": "Airbnb、ルフトハンザグループの「Miles & More」とグローバル提携（12/15）　3,900万人超の会員が、世界中のAirbnbの宿泊・一部の体験とサービスで1ユーロ＝1マイルを貯められるように",
+      "body": "・12/15開始。Miles & Moreのサイトから入り、Airbnbのアカウントを連携すると、宿泊と一部の体験・サービスの予約でマイルがたまる（1ユーロにつき1マイル）。\n・Miles & Moreは欧州最大のマイレージプログラム。Airbnbは「旅は航空便だけではない」として、旅行者がすでに使っている会員プログラムでの還元を広げる。",
+      "note": "欧州の旅行者にとって、民泊でもマイルがたまるようになる。欧州客の多い東京・京都のホテルとは、Airbnbとの比較で、Trip.comの会員特典や連泊割引の見せ方を話せる。",
+      "sources": [
+        {
+          "url": "https://news.airbnb.com/airbnb-and-lufthansa-group-miles-more-announce-global-partnership-more-than-39-million-members-can-now-earn-miles-on-airbnb-worldwide",
+          "label": "news.airbnb.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-327",
+      "headline": "Agoda、デリバリー大手foodpandaの有料会員「pandapro」と提携（12/15）　台湾・香港・シンガポールなどアジア8市場の会員に、Agodaの最上位「VIP Diamond」を12カ月無料で付与し、対象ホテルを10%オフ",
+      "body": "・対象はシンガポール・マレーシア・香港・フィリピン・パキスタン・バングラデシュ・カンボジア・台湾の8市場（TNGlobal 12/15）。\n・VIP DiamondはAgodaの会員の最上位で、対象のVIP料金が最大25%オフなどの特典がある。開始記念で対象ホテルの予約が10%オフ。\n・pandaproはすでに配車（TADA・Bolt・LINE GOなど）とも提携しており、旅行まで特典を広げる。",
+      "note": "台湾・香港の客がAgodaの上位会員料金で日本のホテルを見る機会が増える。台湾・香港の客が多いホテルとは、Agodaの会員向け料金と、Trip.comでの料金・特典の差がどう見えるかを確かめておく話ができる。",
+      "sources": [
+        {
+          "url": "https://technode.global/2026/12/15/delivery-heros-foodpanda-adds-agoda-travel-perks-to-pandapro-subscription-in-8-asian-markets/",
+          "label": "technode.global"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-328",
+      "headline": "インドのOTA「ixigo」、Yatra India（インド最大の法人旅行サービス）の支配株を取得へ（12/14契約）　1株110ルピー、最初に55.59%、最大62.66%（総額は最大1,081.49クロール＝約108億ルピー）",
+      "body": "・Yatra Online, Inc.（ナスダック：YTRA）が子会社を通じて、Yatra Indiaの株式を最大62.66%（完全希薄化後）、1株110ルピーの現金でixigo（Le Travenues Technology）に売る契約を結んだ（12/14）。\n・最初のクロージングで55.59%を取得してixigoの子会社にする。インドの一般株主向けに、同じ価格で最大26%の公開買付けも行う。取得額は最大1,081.49クロール（約108億ルピー、Moneycontrol）。\n・Yatraは大中堅の法人顧客1,300社超、ホテル掲載8万超。ixigoは法人出張分野に足場を築き、航空券・ホテル事業を強める。",
+      "note": "インドのOTAの再編。インドからの出張・旅行の窓口が集約されていくので、インド客を受けるホテルとは、法人出張向けの料金・在庫をどの販路で出すかを確かめる材料になる。",
+      "sources": [
+        {
+          "url": "https://investors.yatra.com/press-releases/press-release-details/2026/Yatra-to-sell-controlling-stake-to-ixigo/default.aspx",
+          "label": "investors.yatra.com"
+        },
+        {
+          "url": "https://www.moneycontrol.com/news/consumer/travel-consumer/ixigo-to-acquire-up-to-62-66-stake-in-yatra-for-rs-1-081-49-crore-14103827.html",
+          "label": "moneycontrol.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-329",
+      "headline": "海外OTAに旅行業法は適用できるか：観光庁が海外の旅行業制度・消費者保護の仕組みの調査に着手（法改正の方向性は未定）、国内OTAとの規制負担の差が論点に（トラベルビジョン 12/15）",
+      "body": "・観光庁は、今後の旅行業法の運用や旅行業のあり方を考える基礎資料として、海外の旅行業制度や消費者保護の仕組みを調べている。現時点で法改正など具体的な方向性は決まっていない。\n・海外OTAへの旅行業法の適用や、国内OTAとの競争条件は業界で課題とされてきた。三浦雅生弁護士は、国内OTAと海外OTAでは規制上の負担に差があると指摘。\n・KabuK Styleの砂田憲治CEOは、海外事業者への適用について具体的な改正案を示している。",
+      "note": "すぐに制度が変わる話ではないが、海外OTAの日本での扱いが議論に上がっている。ホテルから聞かれたときは、観光庁が調査を始めた段階で方向性は未定、と事実だけを伝える。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/news-125188",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-330",
+      "headline": "リクルート、「じゃらん観光ガイド」でも不正アクセス（12/15発表）　旅行記を作った会員最大357人のニックネーム・年代・性別などが漏えいの可能性　ANAは12/14夜に会員サービスを再開したが、「ANAトラベラーズ」の国内ダイナミックパッケージは新規予約・予約確認ができない状態が続く",
+      "body": "・じゃらん：12/14 2:00〜8:00の定期メンテナンス中に「じゃらん観光ガイド」への不審なアクセスを検知。漏えいの可能性があるのはニックネーム・年代・性別・ハッシュ化ID・旅行記の入力内容で、氏名・住所・電話・メール・カード情報・パスワードは含まれない。旅行記の記録・計画機能は停止中（TRAICY 12/15）。12/12発表の「じゃらんnet」「じゃらんレンタカー」最大4,559人とは別件。\n・ANA：12/12から止めていたマイレージクラブの会員向けサービスを12/14 21時ごろ再開、個人情報の漏えいはなし。ただし「ANAトラベラーズ」の国内ダイナミックパッケージは新規予約・予約確認ができず、照会・取消は国内ツアーデスクへの連絡が必要。ホテル・レンタカーは一部を除きログインせずに予約できる（Aviation Wire 12/15）。",
+      "note": "じゃらんに続き、ANAの航空券＋宿泊のパッケージ販売も止まったまま。国内の航空券付きプランの割合が高いホテルとは、止まっている間の取りこぼしを、Trip.comの国内向け料金・在庫で補う話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261215396676/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/356433",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-331",
+      "headline": "HIS、初の共創プログラム「HIS OPEN INNOVATION PROGRAM」を始動　12/14〜2027/2/12に共創パートナーを募集、店舗・ホテル・テーマパークを実証の場として提供し、出資・M&Aも視野",
+      "body": "・募集テーマは、日本人の海外旅行者数の拡大、店舗の新たな価値の創出、新しい旅行商品・コンテンツ・ブランドの開発。自由テーマに「教育」「ヘルスケア」「気候変動への適応」「防災」（トラベルボイス 12/15）。\n・採択した相手には、HISの顧客基盤やグローバルネットワークを使った販路開拓に加え、国内外の店舗・ホテル・テーマパークを実証実験の場として提供する。成果を見て協業・事業化、出資・M&Aを検討する。",
+      "note": "HISは旅行事業の利益が落ちる中で、新しい商品や販路を外部と組んで作ろうとしている。HISと取引のあるホテルとは、共同企画の宿泊商品などの提案先として押さえておく。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261215-161018",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-332",
+      "headline": "国内OTA・旅行会社の販売施策：一休.com「48時間セール」（12/15正午〜12/17正午、ホテルニューグランド14,535円〜・品川プリンス15,548円〜など）、ジャルパック「女満別空港を使って網走に泊まろう」（JALダイナミックパッケージで網走市内に1泊以上、1人8,000円を助成）",
+      "body": "・一休.com：12/15正午〜17正午。2名1室の一例はホテルニューグランド14,535円〜、ザ ロイヤルパークホテル アイコニック 大阪御堂筋15,246円〜、品川プリンスホテル15,548円〜、ホテルグランヴィア京都15,871円〜、ヒルトン横浜19,871円〜、第一ホテル東京23,463円〜（ポイント即時利用時、TRAICY 12/15）。\n・ジャルパック：「JALふるさと応援割」。往路か復路に女満別空港を使い、網走市内の指定宿泊施設に1泊以上する人に1人8,000円を助成。販売は2027/3/19まで、申込は出発10日前まで、2/1〜28出発は対象外、予定数に達し次第終了（TRAICY 12/15）。",
+      "note": "一休は12/10〜12に続き短い間隔で48時間セールを重ねている。都内・横浜の上位ホテルとは、一休のセール価格と並んだときのTrip.comの料金の見え方を確かめておく話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261215396513/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261215396270/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dateLabel": "12/16（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-496",
+      "headline": "「コンフォートホテル富山南口」（富山市宝町、全184室）が2027/4/12開業、12/15から予約受付　コンフォートブランドの国内100軒目　長野県茅野市の「横谷温泉旅館」（休館前80室）は事業譲渡を受けたコアグローバルマネジメントが改修し2027年に再開業予定",
+      "body": "・コンフォートホテル富山南口：チョイスホテルズジャパン（12/15発表）。JR富山駅南口から徒歩6分、地上9階・全184室・全室禁煙。富山の水辺とガラス文化をテーマにした内装、全室に八尾和紙のアートパネル。無料朝食とライブラリーカフェ付き。\n・横谷温泉旅館：1923年創業の温泉旅館。コアグローバルマネジメントが2026/9/2に借地権付建物を取得し、事業譲渡で営業を引き継いだ（12/2公表）。改修のため休館中で、2027年の開業予定（HotelBank 12/15）。",
+      "note": "富山駅周辺に184室のビジネスホテルが加わり、4月以降の駅周辺の料金競争に影響する。富山駅周辺のホテルとは、春（4〜5月）の料金と、訪日向けの在庫の出し方を早めに話せる。",
+      "sources": [
+        {
+          "url": "https://www.choice-hotels.jp/news/detail.php?id=2188",
+          "label": "choice-hotels.jp"
+        },
+        {
+          "url": "https://hotelbank.jp/investment/yokoya-onsen-ryokan-80-rooms-business-transfer-okutateshina-5km-stock-required-adr-2026/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "dateLabel": "12/15（火）",
