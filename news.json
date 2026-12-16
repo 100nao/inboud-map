@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,148 @@
     }
   ],
   "counts": {
-    "items": 704,
-    "dates": 84,
-    "industry": 431,
-    "industryDates": 78,
-    "ota": 273,
-    "otaDates": 78,
+    "items": 709,
+    "dates": 85,
+    "industry": 433,
+    "industryDates": 79,
+    "ota": 276,
+    "otaDates": 79,
     "themes": {
-      "海外OTA": 216,
-      "国内OTA・旅行会社": 111,
-      "新規開業ホテル": 102,
-      "新規フライト情報": 162
+      "海外OTA": 218,
+      "国内OTA・旅行会社": 112,
+      "新規開業ホテル": 103,
+      "新規フライト情報": 163
     }
   },
   "items": [
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-503",
+      "headline": "サウディア、成田＝リヤド線の就航を再延期（12/16）　新しい就航日は未定で、夏スケジュール以降の航空券も販売停止（当初は11/17から週3往復の予定）",
+      "body": "・当初は11/17から週3往復で開設する予定だったが、中東情勢を受けて延期し、2027/1/16運航便まで販売を止めていた。\n・今回は新しい就航日を示さずに再延期（予定の週3往復→未定、週0のまま）。\n・予約客には、中国南方航空（広州経由）・中国東方航空（北京大興経由）・エミレーツ航空（ドバイ経由）への振替を案内する。",
+      "note": "・サウジアラビアと日本を結ぶ直行便は当面できない。中東からの訪日は引き続きドバイ・ドーハなどの経由便が中心になる（見方）。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261216396693/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "companies": false,
+      "id": "industry-504",
+      "headline": "「The Carlyle Tokyo（ザ・カーライル東京）」が京橋に2032年開業へ（東京建物 12/16発表）　NYの「The Carlyle」が日本初進出、全83室でRosewood Hotel Groupが運営",
+      "body": "・京橋三丁目東地区第一種市街地再開発事業の建物に開業する。東京メトロ銀座線「京橋」駅直結。\n・全83室で、客室は最小約71㎡・平均約85㎡。\n・ニューヨークのライブダイニング「Café Carlyle」を設ける。これまでNYの1軒だけだったブランドが、ドバイと日本に広がる。",
+      "note": "・東京駅〜銀座のウルトララグジュアリーの供給がさらに増える。開業は先だが、京橋・八重洲・銀座の高級ホテルとは、中長期の単価や客層の話題にできる。",
+      "sources": [
+        {
+          "url": "https://tatemono.com/news/20261216.html",
+          "label": "tatemono.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-333",
+      "headline": "Uber、南アフリカでアプリ内のホテル予約「Hotels on Uber」を開始（12/16報道）　宿泊在庫はExpedia Groupが提供、アフリカで初の提供市場",
+      "body": "・Uberのアプリの中で、ホテルの検索・料金比較・口コミ確認・予約ができる。\n・宿泊在庫はExpedia Groupが供給する（B2B）。\n・南アフリカはアフリカで最初の提供市場。",
+      "note": "・Expediaの在庫は、配車アプリやAIエージェントなど外部の入口に広がっている。Expediaに出している料金・在庫が、思わぬ販路でも見られる前提で条件を確認しておきたい。",
+      "sources": [
+        {
+          "url": "https://kiwebmedia.com/2026/12/16/uber-expands-into-digital-travel-in-south-africa-with-expedia-powered-hotel-booking-platform/",
+          "label": "kiwebmedia.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-334",
+      "headline": "Klook・KKday、ベトナムのSun Group（S.H.E）とそれぞれ2027年の戦略提携を締結（12/10 フーコック）　KlookはSun Worldの入場券販売を2026年の約140%に増やす目標",
+      "body": "・12/10にフーコックで開かれたSun Groupの顧客会議で、KlookとKKdayがそれぞれ2027年の提携に署名した。\n・Klookは、アジア太平洋・北米の10の重点市場で、販売枚数を約4割増やす目標。\n・KKdayは、北東アジア向けにベトナムの観光地の販売を強める。",
+      "note": "・体験OTAは、ベトナムなどアジアの他の観光地と大型の販売契約を結んでいる。日本の宿・体験も、Klook・KKdayの販促枠をどう取るかがアジアの客の取り合いになる（見方）。",
+      "sources": [
+        {
+          "url": "https://en.vietnamplus.vn/sun-group-klook-expand-global-partnership-ahead-of-apec-2027-travel-wave-post357147.vnp",
+          "label": "en.vietnamplus.vn"
+        },
+        {
+          "url": "https://sungroup.com.vn/en/tin-tuc/sun-hospitality-entertainment-sun-group-and-kkday-forge-strategic-partnership-to-boost-vietnams-tourism-appeal-in-northeast-asia-19226",
+          "label": "sungroup.com.vn"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-335",
+      "headline": "国内OTA・旅行会社の販売施策：楽天トラベル「最高級宿スペシャルオファー」（12/11〜2027/1/20、最大30%オフ）、近ツー「新春お年玉キャンペーン2027」のクーポンが利用可能に（交通＋宿泊15万円以上で1万円引き）",
+      "body": "・楽天トラベル：宿クーポン（最大20%）と楽天トラベルクーポン（10%）の併用で最大30%オフ。予約は12/11 10時〜2027/1/20 9:59。\n・近畿日本ツーリスト：新春お年玉キャンペーン2027。旅行は12/26〜2027/5/31、予約は1/31まで。交通＋宿泊は15万円以上で1万円引き、国内宿泊は9万円以上で3,000円引きなど。\n・日本旅行：東京・横浜ラグジュアリーキャンペーン（対象ホテルが1回の旅行につき5,000円引き、12/24予約・12/30宿泊まで）。",
+      "note": "・年末年始〜春の国内需要を、各社がクーポンで取りに来ている。都内の高単価ホテルとは、楽天の最高級宿企画や日本旅行のラグジュアリー企画への参加状況を確認し、Trip.com側の露出・料金と比べる話ができる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261217396794/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://touristjapan.jp/2026/12/16/travel-news-20261216/",
+          "label": "touristjapan.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "dateLabel": "12/16（水）",
