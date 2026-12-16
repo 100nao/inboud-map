@@ -17,20 +17,192 @@
     }
   ],
   "counts": {
-    "items": 709,
+    "items": 716,
     "dates": 85,
-    "industry": 433,
+    "industry": 438,
     "industryDates": 79,
-    "ota": 276,
+    "ota": 278,
     "otaDates": 79,
     "themes": {
-      "海外OTA": 218,
+      "海外OTA": 220,
       "国内OTA・旅行会社": 112,
       "新規開業ホテル": 103,
-      "新規フライト情報": 163
+      "新規フライト情報": 164
     }
   },
   "items": [
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-505",
+      "headline": "11月の訪日客は362.3万人（前年比+3.0%）で、11月として過去最多（JNTO、12/16）。中国は−39.5%、1〜11月の累計は−2.0%",
+      "body": "・国・地域別では、韓国96.8万人（+17.4%）、台湾60.1万人（+10.8%）、中国34.0万人（−39.5%）、米国32.3万人（+6.8%）、香港21.8万人（+5.1%）。\n・重点23市場のうち17市場が11月として過去最多。\n・韓国は1〜11月の累計が1,026.6万人で、1つの市場として初めて年1,000万人を超えた。\n・1〜11月の累計は3,826.7万人（−2.0%）で、2025年の年間（4,268.3万人）を441.7万人下回る。\n・JNTOは紅葉の時期、東南アジアの祝日、円安を追い風に挙げ、中国は渡航の注意喚起と減便で低調が続くと説明している。",
+      "note": "・打合せの最初に使える最新の数字。中国からの客が減った分を、韓国・台湾・欧米が補っている構図を説明できる。年間では前年割れになりそうなので、中国の比率が高いホテルには、韓国・台湾・欧米向けの露出を強める提案につなげやすい。12月分からは中国の前年比の基準が大きく下がる点に注意（12/14既報）。",
+      "sources": [
+        {
+          "url": "https://www.jnto.go.jp/news/press/20261216_monthly%20.html",
+          "label": "jnto.go.jp"
+        },
+        {
+          "url": "https://www.travelvoice.jp/20261216-161043",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-506",
+      "headline": "USEN-ALMEXのビジネスホテル向け予約管理システム「Wincal」のサーバー5台に不正アクセス（12/16第1報）。予約者の個人情報が漏れた可能性を調査中",
+      "body": "・12/10に不審な通信を見つけ、サーバー5台への第三者による不正アクセスを確認し、セキュリティパッチを当てた。\n・12/15に対象の施設へ第1報を出した。\n・予約者の個人情報が漏れた可能性、影響の範囲、原因は、外部の専門機関によるフォレンジック調査で確認する。\n・クレジットカード情報はサーバーに保持していないと説明している。\n・5台以外のサーバーやほかのサービスへの影響は、今のところ確認されていない。",
+      "note": "・Check Inn（12/5）、じゃらん（12/12〜15）に続く、宿泊業界のシステムへの不正アクセス。対象の施設名は公表されていないので、担当のビジネスホテルがWincalを使っているかを確認する。施設から聞かれたら公表された範囲で答え、続報を待つ。",
+      "sources": [
+        {
+          "url": "https://www.usen-almex.jp/news/release/20261216.html",
+          "label": "usen-almex.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-507",
+      "headline": "観光庁、民泊の取り締まりを強化。夜間・休日の苦情窓口を新宿区・墨田区・京都市で12/17から試行し、12/21から仲介サイトが届出の情報と照合できるように",
+      "body": "・コールセンター（0120-342-231）は12/17 17時から当面の間、平日17時〜翌8時30分と土日祝（年末年始を含む）の終日に受け付ける。\n・連絡がつかないなど対応しない事業者を把握し、自治体に記録を渡す。\n・「民泊制度運営システム」を改修し、12/21から住宅宿泊仲介業者が物件を載せるときに行政の届出データと照合できるようにする。\n・届出書類の写しを偽造した無届の民泊が載るのを防ぐ狙い。",
+      "note": "・Airbnbなどの仲介サイトから無届の民泊が減れば、都内（特に墨田区）でホテルと民泊の競争環境が少し変わる可能性がある。豊島区の民泊規制（12/16適用、12/13既報）とあわせて、ホテル側には追い風の話として紹介できる。千葉市・浦安市・鴨川市の宿泊税条例案は12/17、南房総市は12/18に採決予定。",
+      "sources": [
+        {
+          "url": "https://www.mlit.go.jp/kankocho/news06_00068.html",
+          "label": "mlit.go.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Trip.com",
+      "categoryLabel": "Trip.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-336",
+      "headline": "Trip.comの香港株が12/16に3.23%下落。証券会社が10〜12月期は国内旅行需要の弱さで伸びが鈍る可能性を指摘",
+      "body": "・Tiger Brokersの記事によると、12/16の香港市場でTrip.comは3.23%安のHK$334.8。\n・7〜9月期はやや予想を上回り、Trip.com（海外向け）の売上は前年比+50%超だった。\n・一方で、ある証券会社のリポートは、中国国内の旅行需要が弱く、10〜12月期の売上の伸びと調整後EBITに圧力がかかる可能性を指摘した。\n・前年の水準が高いため、2027年1〜3月期の伸びも鈍る可能性があるとしている。",
+      "note": "・社外の株価・アナリストの見方で、会社の公式の見通しではない。海外向けの事業は好調という見方も含まれている。",
+      "sources": [
+        {
+          "url": "https://www.itiger.com/news/1163996826",
+          "label": "itiger.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-508",
+      "headline": "LOTポーランド航空、成田＝ワルシャワ線を2027/3/27から毎日運航に。夏ダイヤは最大週13便",
+      "body": "・今は週4〜5便。\n・3/27から夜に成田を出る便を毎日運航にし、夏ダイヤでは午前に成田を出る便を週3〜6便追加する。\n・2026年は日本路線の就航10周年で、売上が過去最高だったと説明している（12/15報道）。",
+      "note": "・中欧・東欧から東京への到着の席が増える。来夏の欧州からの需要（都内に泊まる人）の参考になる。",
+      "sources": [
+        {
+          "url": "https://www.jwing.net/news/116613",
+          "label": "jwing.net"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-337",
+      "headline": "Booking.com、フランスのオレロン島で宿泊税を納めなかったとして、控訴審で罰金が90万ユーロに増額（12/16報道）",
+      "body": "・Le MondeとSud Ouestによると、宿泊税を自治体に納めていなかったとして、控訴審で罰金が引き上げられた。\n・訴訟費用などを含めると約93.5万ユーロ。",
+      "note": "・フランスでの訴訟で、日本の契約や宿泊税の徴収方法に当てはまるかは確認されていない。日本でも宿泊税を導入する自治体が増えているので、OTAが税をどう扱うかの参考情報。",
+      "sources": [
+        {
+          "url": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+          "label": "lemonde.fr"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dateLabel": "12/17（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-509",
+      "headline": "九州ふっこう応援割の続報：楽天トラベルは佐賀・宮崎が上限に達し、長崎は12/16夕時点で残枠。じゃらんは長崎・佐賀を12/16 10時に再開",
+      "body": "・じゃらんで長崎・佐賀が12/16 10時に再開した。\n・楽天トラベルは佐賀・宮崎が上限に達し、長崎はまだ取れる（12/16夕時点、まとめサイトの情報）。",
+      "note": "・応援割の残りの枠は各OTAの公式ページで確認する。",
+      "sources": [
+        {
+          "url": "https://hotetoku.com/deals/deal-rakuten-kyushu-fukko-2026",
+          "label": "hotetoku.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "dateLabel": "12/17（木）",
