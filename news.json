@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,266 @@
     }
   ],
   "counts": {
-    "items": 716,
-    "dates": 85,
-    "industry": 438,
-    "industryDates": 79,
-    "ota": 278,
-    "otaDates": 79,
+    "items": 726,
+    "dates": 86,
+    "industry": 443,
+    "industryDates": 80,
+    "ota": 283,
+    "otaDates": 80,
     "themes": {
-      "海外OTA": 220,
-      "国内OTA・旅行会社": 112,
-      "新規開業ホテル": 103,
-      "新規フライト情報": 164
+      "海外OTA": 223,
+      "国内OTA・旅行会社": 114,
+      "新規開業ホテル": 104,
+      "新規フライト情報": 168
     }
   },
   "items": [
+    {
+      "id": "industry-510",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "日中便の12月提供座席数は61万1,475席（前年比−28.6%）・2,697便、過去1年で最も緩やかな減少幅に（SCMP 12/17報道・OAGデータ）",
+      "body": "・航空データOAGによると、2026年12月の中国大陸＝日本路線は提供座席数61万1,475席（前年同月比−28.6%）、運航便数2,697便（3月の2,711便以来の高水準）となった。\n・7月の−58.2%を底に減少幅が縮小しており、円安による訪日意欲と収益面から中国系航空会社の運航回復の兆しが指摘されている（12/17〜18時点で中国大陸・香港・台湾発着の新規就航・増減便・運休の個別発表はなし）。",
+      "note": "日中路線は依然前年割れながら最悪期を脱しつつある水準。中国系キャリアの春節向け増便・機材大型化の動きが出次第、都内ホテルの中国向け在庫・レート戦略に反映できるよう注視。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.scmp.com/economy/china-economy/article/3378473/china-japan-flights-hit-political-spat-see-mildest-monthly-decline-year",
+          "label": "scmp.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-511",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "キャセイパシフィック航空、リージョナル路線向けA330-300にフルフラットの新ビジネスクラス「アリア・スタジオ」を2027年1月から順次投入（Aviation Wire 12/18報道）",
+      "body": "・キャセイパシフィック航空は、客室改修するエアバスA330-300型機の一部に、全席フルフラット・全席通路アクセスの新ビジネスクラス「アリア・スタジオ（Aria Studio）」を2027年1月から順次投入する。\n・4K個人用モニターやワイヤレス充電・Bluetoothに対応し、2028年末までに全A330のビジネスクラスをフルフラット化する計画。",
+      "note": "香港＝日本線でも主力のA330の快適性が向上し、香港発の富裕層・ビジネス客の獲得力が上がる動き。都内のラグジュアリー・アッパーアップスケール帯ホテルとの商談トピックに使える。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/356840",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-512",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "JALグループ、国際線の燃油サーチャージを2027年1月1日〜2月28日発券分から引き上げ（12/17発表）　中国・香港・本土〜台湾など東アジア線は片道16,900円、欧米豪は片道65,000円",
+      "body": "・JALとJTAは、2027年1〜2月発券分の国際線燃油サーチャージをゾーンT（25,000円基準）へ引き上げる。\n・日本発片道あたり韓国・那覇〜台湾線は7,400円、それ以外の東アジア線（中国・香港・本土〜台湾など）は16,900円、タイ・シンガポール等は35,000円、ハワイは40,400円、欧米豪は65,000円（往復13万円）。ANA（12/14発表）に続く値上げ。",
+      "note": "日系大手のサーチャージ引き上げで日本発海外旅行の総コストが上昇。訪日側の航空券価格への影響は外資キャリア次第だが、国内旅行シフトの追い風になりうる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261217397162/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/356796",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-513",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "スカイマーク、新中期経営計画（2026〜2030年度）で羽田軸の国内線集中へ転換　国際定期便は見直し（12/17発表）",
+      "body": "・スカイマークは2026〜2030年度の中期経営計画を発表し、規模拡大路線を見直して31機体制・羽田発着を軸とする国内線集中の効率重視へ転換する。\n・737-800型機は2030年代前半に全機退役予定とし、国際定期便の就航計画は見直す方針。",
+      "note": "中堅邦社が国際線参入を見直し国内線に注力する動き。羽田発着の国内ビジネス・観光需要の安定供給につながる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261217397220/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/356810",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "ota-338",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Booking.com、第三者の本人確認サービス経由でデータ侵害を警告（12/17報道）　ID確認書類・提出画像などが露出した可能性",
+      "body": "・BleepingComputerが12/17に報道。Booking.comが利用する第三者の本人確認（ID認証）サービス事業者で不正アクセスが発生し、本人確認時に提出された身分証明書の情報・画像・確認結果が露出した可能性がある。\n・Booking.comは自社システムへの侵入はないとしつつ、影響対象者へフィッシング詐欺への注意を呼びかけている。",
+      "note": "Booking.com関連ではフィッシング被害がホテル現場でも課題になりやすい。施設側にも不審メール・連絡への注意喚起や、Trip.comの直販・公式サポート体制の安心感を伝える話題になる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+          "label": "bleepingcomputer.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-339",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Airbnb、ライブイベント向けチケット販売事業を拡大へ（PhocusWire 12/17報道）　コンサート・スポーツ・フェスの提携責任者を募集",
+      "body": "・Airbnbがライブイベント（コンサート・スポーツ・フェス）のチケット販売を強化するため、チケット担当のパートナーリードを募集しているとPhocusWireが12/17に報道。\n・チェスキーCEOはQ3決算で「旅行の全領域にAPI/MCPを展開し、アプリ完結を目指す」と表明しており、2026年は空港送迎（Welcome Pickups）・荷物預かり（Bounce）・体験（Tripadvisor）など宿泊外の拡張を加速している。",
+      "note": "海外OTA各社が「宿泊＋体験・イベント・移動」のスーパーアプリ化を競う流れ。Trip.comでもライブ・イベント連動の宿泊パッケージや周辺体験セットの訴求が引き続き重要。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.phocuswire.com/news/online/airbnb-continues-build-ticketing-business",
+          "label": "phocuswire.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-340",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Booking.com、決済大手EBANXと提携しブラジル旅行者向けに分割払い対応を拡大（12/17発表）＋「2027年の旅行トレンド9選」発表（12/17報道）",
+      "body": "・Booking.comは12/17、中南米決済大手EBANXと提携し、ブラジル人旅行者向けに分割払いなど現地決済の選択肢を拡大すると発表。\n・また32か国・地域28,230人を対象にした「2027年の旅行トレンド予測9選」（観光経済新聞12/17報道）では“Off-Script（台本にとらわれない旅）”を掲げ、81%が「どこへ行きたいかよりどう感じたいか」で旅先を選びたいと回答した。",
+      "note": "海外OTAは新興国向けの現地決済・分割払い対応でコンバージョンを底上げする動き。トレンド調査の「体験・感情重視」はホテルのコンセプトプラン提案にも活用できる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423479/0/en/ebanx-partners-with-booking-com-to-expand-payment-access-for-brazilian-travelers.html",
+          "label": "globenewswire.com"
+        },
+        {
+          "url": "https://www.kankokeizai.com/2612172000kks/",
+          "label": "kankokeizai.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-341",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "じゃらんnet、「九州ふっこう応援割」の大分県分を12/18午前10時〜正午ごろに再販売開始（12/17発表）",
+      "body": "・リクルートは「じゃらんnet」で、九州ふっこう応援割の大分県（宿泊単体、12/25宿泊分まで）を12/18午前10時〜正午ごろから再販売すると12/17に発表。\n・割引率は50%（宿泊単体は1泊上限2万円）。楽天トラベルでも大分県など一部県で12/18 10時からの再販が予定されている。",
+      "note": "国内OTA各社が九州応援割の追加枠・キャンセル再販を小刻みに投入中。対象エリアのホテルでは国内OTAのクーポン消化スピードと自社DC在庫のバランス確認が必要。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261217397146/",
+          "label": "traicy.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-342",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "東急・阪急阪神HD・阪急阪神ホテルズ・昭文社、関西の平日周遊プロジェクト「the NEXT KANSAI Tourism」始動（12/17発表）　定額宿泊「TsugiTsugi」に大阪5ホテル参画",
+      "body": "・東急・阪急阪神HD・阪急阪神ホテルズ・昭文社の4社は12/17、関西の平日需要創出を目指す「the NEXT KANSAI Tourism」を開始。\n・東急の定額宿泊サービス「TsugiTsugi」にホテル阪急グランレスパイア大阪など大阪市内の5ホテルが新規参画し、初回2か月無料キャンペーン（〜2027/1/7）や「ことりっぷ」の情報発信を組み合わせる。",
+      "note": "国内のサブスク型宿泊プラットフォームが大手電鉄系ホテルと組んで平日稼働の底上げを図る動き。平日ボトム対策の事例として参考になる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261217397160/",
+          "label": "traicy.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "industry-514",
+      "date": "2026-12-18",
+      "dateLabel": "12/18（金）",
+      "weekday": "金",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "「コートヤード・バイ・マリオット新横浜駅」（全203室、新横浜駅直上）が12/18開業　旧ホテルアソシア新横浜をリブランド",
+      "body": "・JR東海とマリオットによる「コートヤード・バイ・マリオット新横浜駅」（神奈川県横浜市、全203室）が2026/12/18にリブランド開業。新幹線・新横浜駅直上の立地で、仕事に使えるラウンジを新設。\n・同日には大阪の「ソラリア西鉄ホテル大阪本町」（202室）なども開業し、12/17には「KOKO HOTEL Residence 浅草二天門」（39室）が開業した（ホテル開業リストの計6施設を開業済へ更新）。",
+      "note": "新横浜エリア初のマリオット系リブランド開業。東海道新幹線直結で東京・横浜のインバウンド・ビジネス需要の受け皿になるため、周辺エリアの競合動向として押さえておきたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000095.000160429.html",
+          "label": "prtimes.jp"
+        },
+        {
+          "url": "https://travel.watch.impress.co.jp/docs/news/2150097.html",
+          "label": "travel.watch.impress.co.jp"
+        }
+      ],
+      "companies": false
+    },
     {
       "date": "2026-12-17",
       "dateLabel": "12/17（木）",
