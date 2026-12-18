@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,204 @@
     }
   ],
   "counts": {
-    "items": 727,
-    "dates": 86,
-    "industry": 444,
-    "industryDates": 80,
-    "ota": 283,
-    "otaDates": 80,
+    "items": 735,
+    "dates": 87,
+    "industry": 449,
+    "industryDates": 81,
+    "ota": 286,
+    "otaDates": 81,
     "themes": {
-      "海外OTA": 223,
-      "国内OTA・旅行会社": 114,
-      "新規開業ホテル": 104,
-      "新規フライト情報": 168
+      "海外OTA": 225,
+      "国内OTA・旅行会社": 115,
+      "新規開業ホテル": 105,
+      "新規フライト情報": 172
     }
   },
   "items": [
+    {
+      "id": "industry-516",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "トリニティ航空（旧ティーウェイ航空）、羽田＝釜山・中部＝ソウル（仁川）・神戸＝ソウル（仁川）の3路線を12/18に一挙開設（いずれも毎日1往復・週0→週7）",
+      "body": "・トリニティ航空（2026年9月にティーウェイ航空から社名変更）は2026/12/18、東京/羽田＝釜山、名古屋/中部＝ソウル（仁川）、神戸＝ソウル（仁川）の3路線を同日に新規開設（sky-budget 12/18報道）。\n・いずれも毎日1往復（週0→週7往復）。羽田＝釜山は深夜・早朝発着枠を活用（TW274 羽田05:00発／TW273 羽田00:30着、B737-800）、中部・神戸＝仁川線はB737-800/737-8を使用。",
+      "note": "年末繁忙期直前に首都圏・中部・関西から日韓3路線が一挙デイリー就航。羽田深夜早朝便は東京エリアの短期・週末訪日客（韓国）の取り込みに直結するため、金〜日曜の直前在庫・連泊設定の好材料。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/18/te-expand-jpn-dex2026/",
+          "label": "sky-budget.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-517",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "フィリピン航空、沖縄/那覇＝マニラ線を2027/3/28に新規開設（12/18発表）　水・金・日の週3往復（週0→週3、A321）",
+      "body": "・フィリピン航空は2027/3/28から沖縄/那覇＝マニラ線を開設すると発表（TRAICY 12/18報道）。\n・水・金・日曜の週3往復（週0→週3往復）、使用機材はA321型機。PR415 那覇11:30発→マニラ13:15着、PR416 マニラ07:05発→那覇10:30着で、同区間唯一の直行便となる。",
+      "note": "沖縄と東南アジア（フィリピン）を結ぶ単独直行便が2027年夏ダイヤから就航。沖縄エリアの東南アジア客開拓やマニラ経由の周遊需要につながる動き。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261218397891/",
+          "label": "traicy.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-518",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "サン・フーコック航空、東京/成田＝ホーチミン線の就航日を2027/2/26に正式決定・12/18販売開始（毎日1往復・週0→週7、A321NX）",
+      "body": "・ベトナムのサングループ傘下のフルサービスキャリア「サン・フーコック航空」が、同社初の日本路線となる東京/成田＝ホーチミン線の初便就航日を2027/2/26に正式決定し、12/18より日本国内で航空券販売を開始（sky-budget 12/18報道）。\n・毎日1往復（週0→週7往復）、A321NX（計208席：ビジネス8・エコノミー200）で成田第2ターミナルに乗り入れ（9G471 成田10:00発／9G470 成田08:30着）。",
+      "note": "11月に「2027年Q1開設予定」として報じられていた新規日本路線の日程・毎日運航・販売開始が確定。2月末からの春節後〜桜シーズンに向けたベトナム発訪日客の東京流入増として押さえておきたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/18/sun-phuquoc-airways%e3%80%80launch-nrt-sgn/",
+          "label": "sky-budget.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-519",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "エア・カナダ、札幌/新千歳＝バンクーバー線を12/17に冬季新規就航（12/18報道）　2027/3/26まで週3往復（週0→週3、B787-9）",
+      "body": "・エア・カナダは2026/12/17、札幌/新千歳＝バンクーバー線を開設（TRAICY 12/18報道）。2027/3/26までの冬季限定で運航する。\n・新千歳発火・金・日曜、バンクーバー発月・木・土曜の週3往復（週0→週3往復）。機材はB787-9型機（計298席：ビジネス30・プレエコ21・エコノミー247）。",
+      "note": "12/11就航のユナイテッド航空（新千歳＝サンフランシスコ）に続く北米〜北海道直行便。北米スキー富裕層の北海道直行＋東京経由周遊の動きにつながる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261218398048/",
+          "label": "traicy.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "ota-343",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Klook、米国IPOで最大5億ドルの調達を計画と報道（12/19報道）",
+      "body": "・香港拠点の旅行・体験予約プラットフォームKlook Travel Technologyが、米国株式市場でのIPOにより最大5億ドルの調達を計画し、金融アドバイザーと上場申請の準備を進めていると報じられた（AK&M 12/19報道）。\n・ソフトバンクグループやゴールドマン・サックス、HongShan（旧セコイア・チャイナ）などが出資し、累計調達額は10億ドル超。",
+      "note": "体験・タビナカ軸から宿泊・パッケージ領域へ拡張するKlookの上場準備が本格化。アジア発インバウンド送客での販促投資・ホテル提携強化の動きとして注視したい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.akm.ru/eng/news/hong-kong-based-klook-travel-technology-intends-to-raise-500-million-in-an-ipo/",
+          "label": "akm.ru"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-344",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Expedia",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Uber × Expedia Group、アルゼンチンでもアプリ内ホテル予約を開始（12/18報道）　南アフリカに続きBooking.com・Airbnbとの競合領域を拡大",
+      "body": "・UberがExpedia Groupとの提携により、アルゼンチンでアプリ内から宿泊施設の検索・比較・予約ができるホテル予約機能を提供開始（LA NACION 12/18報道）。\n・12/16報道の南アフリカ展開に続く動きで、ExpediaのB2B在庫供給網を通じてBooking.comやAirbnbと競合する宿泊予約領域へスーパーアプリ側からの参入が拡大。",
+      "note": "Expedia B2B在庫の外部パートナー供給（Uber等）が世界各国で急速に横展開中。ホテル側にとってはB2B卸レートが外部アプリ経由で露出・ディスカウントされる経路（パリティ管理・S率動向）を意識すべき流れ。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.lanacion.com.ar/economia/negocios/uber-suma-reservas-de-hoteles-en-la-argentina-competira-con-booking-y-airbnb-nid18122026/",
+          "label": "lanacion.com.ar"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-345",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "楽天トラベル、年末年始（12/26〜1/3）の訪日客予約泊数が前年同期比約1.3倍　東京・大阪も1.1倍超で全体をけん引（訪日ラボ 12/17報道）",
+      "body": "・楽天トラベルの年末年始（2026/12/26〜2027/1/3）旅行動向で、訪日旅行客の予約泊数が前年同期比約1.3倍に伸び、サービス全体の予約増をけん引（訪日ラボ 12/17報道）。\n・人気トップ5は東京・大阪・北海道・沖縄・静岡で、東京・大阪はライブ・イベントや訪日需要を背景に前年同期比1.1倍以上。人気上昇県は秋田・青森・島根で、青森は訪日客が泊数増に貢献。",
+      "note": "年末年始の東京・大阪は国内OTAでも訪日客主導で前年超えの強い需要。直前の残室コントロール・単価引き上げと、海外OTA（Trip.com等）での直前在庫・パリティ維持をセットで提案する材料になる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://honichi.com/news/2026/12/17/rakuten-travel-newyearholiday/",
+          "label": "honichi.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "industry-520",
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "藤田観光「箱根ホテル小涌園」、温泉半露天風呂付客室「プレミアムルーム」全40室を増設へ　2027/9/1開業予定（12/17発表）",
+      "body": "・藤田観光は「箱根ホテル小涌園」（神奈川県箱根町）に温泉半露天風呂付客室「プレミアムルーム」全40室を増設し、2027/9/1に開業すると発表（12/17発表、2027/1/2より公式HPで先行予約開始）。\n・2023年7月建て替え開業後の増室投資（予定投資額約38.8億円）で、ファミリー層や訪日客のプライベート温泉ニーズに対応。",
+      "note": "箱根エリアの高単価帯（温泉半露天風呂付）での大型増室投資。高ADR客室へのシフトは首都圏近郊リゾート全体の単価水準を押し上げる動きとして押さえておきたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000001277.000001368.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "companies": false
+    },
     {
       "date": "2026-12-18",
       "dateLabel": "12/18（金）",
