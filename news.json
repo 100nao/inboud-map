@@ -17,20 +17,168 @@
     }
   ],
   "counts": {
-    "items": 735,
+    "items": 741,
     "dates": 87,
-    "industry": 449,
+    "industry": 452,
     "industryDates": 81,
-    "ota": 286,
+    "ota": 289,
     "otaDates": 81,
     "themes": {
-      "海外OTA": 225,
-      "国内OTA・旅行会社": 115,
+      "海外OTA": 227,
+      "国内OTA・旅行会社": 116,
       "新規開業ホテル": 105,
-      "新規フライト情報": 172
+      "新規フライト情報": 173
     }
   },
   "items": [
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-521",
+      "headline": "気象庁・防災庁「北海道・三陸沖後発地震注意情報」発表（12/19 0:15）— 年末年始直前の北海道〜千葉182市町村対象",
+      "body": "・12/18 21:54に北海道東方沖でM7.4（北海道別海町で最大震度5弱）の地震が発生。\n・気象庁・防災庁は12/19 0:15に「北海道・三陸沖後発地震注意情報」を発表し、北海道〜千葉県の182市町村を対象に約1週間の防災対応を呼びかけた（巨大地震の発生確率は平常時の約0.1%に対し約1%程度、事前避難は呼びかけず）。",
+      "note": "・年末年始の繁忙期（12/25〜）直前の1週間に重なり、北海道・東北や千葉県（舞浜・成田周辺など）を中心に旅行控えやキャンセル問い合わせが増えるおそれ。事前避難の呼びかけではないため通常は施設所定のキャンセルポリシー適用だが、訪日客・国内客からの特例免除（フリーキャンセル）要請に備え、ホテル側と対応方針を事前確認しておきたい。",
+      "sources": [
+        {
+          "url": "https://www.jma.go.jp/jma/press/2612/19b/202612190045.html",
+          "label": "jma.go.jp"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261219398076/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-346",
+      "headline": "Google新ホテル広告「Search campaigns for Travel」移行、Koddiが2027年3月末までに先行切替へ — 一部で成果不足と指摘",
+      "body": "・ホテルチェーンやOTAのメタサーチ広告を運用するKoddiは、Google Hotel Adsの後継「Search campaigns for Travel」の技術対応を完了し、Googleの自動移行（2027年上半期予定）に先立ち2027年3月末までに顧客を段階移行すると発表（Hospitality.today、12/18）。\n・ただし一部領域で成果が期待を下回り調整中と明記。\n・客室単価連動のCPC設定は廃止され、切替前30日間の実績に基づく固定CPCへ変わる。",
+      "note": "・閑散期（1〜3月）に切替えると低い固定CPCのまま繁忙期に入るリスクがあり、ブッキングエンジンや代理店任せのホテルは「切替時期」と「切替後のCPC調整担当」の確認が必要。直販メタサーチのCPA変動は、Trip.comでの露出・販促提案を切り出すきっかけにもなる。日本市場の個別成果データは未公表。",
+      "sources": [
+        {
+          "url": "https://www.hospitality.today/article/koddi-will-move-its-hotels-into-googles-new-ad-campaigns-by-march-it-says-results-still-fall-short-in-places",
+          "label": "hospitality.today"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-347",
+      "headline": "HBX Group（旧Hotelbeds）、B2Bパートナー向け「Incentive Tracking Tool」公開 — 予約前インセンティブ試算とAPI連携に対応",
+      "body": "・ホテル卸大手のHBX Groupは12/18、配信パートナー向けにインセンティブ（販売報奨）の対象可否・発生額・実績をリアルタイム可視化する「Incentive Tracking Tool」と専用APIを公開（Travel Daily News、12/18）。\n・予約確定前に施設・マーケット・料金プラン別のインセンティブ見込み額を試算できるほか、予約後の確定額・取消（クローバック）の突合やBI連携にも対応。",
+      "note": "・B2B卸の現場で、旅行会社が「どのホテル・プランを売ると報奨が高いか」を予約時点で比較できる仕組みが高度化。ホテル側にとってはB2B卸の条件が送客優先度に直結しやすくなるため、Trip.comの直仕入れ（DC）とサプライヤー経由在庫（PF）の価格・条件バランスとパリティ管理の重要性がいっそう高まる。日本市場での個別導入状況は未確認。",
+      "sources": [
+        {
+          "url": "https://www.traveldailynews.com/mice-industry/incentive-travel/hbx-group-incentive-tracking-tool/",
+          "label": "traveldailynews.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-522",
+      "headline": "国内航空11社、2026年度年末年始（12/25〜1/3）予約状況 — 国際線は東アジア好調で+0.9%、国内線は−4.1%",
+      "body": "・ANA・JAL・スカイマークなど国内航空11社が12/18に発表した年末年始（12/25〜2027/1/3）の予約状況によると、11社合計の国際線予約数は65万8,588人（前年同期比+0.9%、予約率79.7%で−2.8pt）、国内線は303万7,465人（同−4.1%、予約率75.5%で−3.8pt）。\n・ANA国際線は東南アジア・中国・欧州が好調（+0.5%）、JAL国際線は全体−4.2%だが東アジアのみ+11.9%と前年超え（Aviation Wire、12/18）。",
+      "note": "・国内線は日並びや運賃高の影響で前年割れが目立つ一方、東アジア・東南アジア発着のインバウンド需要は年末年始も底堅い。都内ホテルの直前集客では、国内客頼みだと稼働が伸びにくい日程をアジア圏インバウンド（Trip.comの強み領域）で埋める提案が有効。下りピークは12/26、上り・国際線ピークは1/3。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/356931",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-523",
+      "headline": "JR東日本「えきねっと」に不正アクセス、JRE ID 13,336件が漏えい・ログイン一時停止（12/18）",
+      "body": "・JR東日本は12/18、「えきねっと」への不正アクセス（12/17 15:55検知）により利用者13,336人分のJRE IDが漏えいしたと発表（TRAICY、12/18）。\n・氏名・住所・クレカ情報・パスワード等の漏えいは未確認。\n・12/18 3:30からJRE IDログイン手順を変更（合言葉設定が必要）し、新規会員登録や「えきねっとQチケ」QR表示など一部機能を一時停止している。",
+      "note": "・12月のじゃらんnet・観光ガイド、USEN-ALMEX「Wincal」、Check Innに続き、国内の旅行・交通インフラを狙った不正アクセスが相次いでいる。ホテル側でもPMS・サイトコントローラー・OTA管理画面のパスワード使い回し防止や多要素認証（MFA）徹底が喫緊のテーマであり、訪問時の注意喚起として有用。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261218397917/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dateLabel": "12/19（土）",
+      "weekday": "土",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-348",
+      "headline": "アソビュー、ChatGPTプラグイン公開 — 全国約28,000件の体験プランを会話検索可能に（12/18）",
+      "body": "・体験予約サイト「アソビュー！」を運営するアソビューは、生成AI「ChatGPT」上で全国約620ジャンル・約28,000件のアクティビティ・体験プランを会話形式で検索できる「Asoview! ChatGPT Plugin」を公開（Travel Voice、12/18）。\n・アソビューへのログイン不要でChatGPTのプラグインメニューから利用できる。",
+      "note": "・海外OTAやGoogleに続き、国内の体験予約プラットフォームでもAI検索経由の送客導線づくりが進行。宿泊単体だけでなく「周辺体験＋宿泊」の文脈でAIに拾われる施設情報・周辺魅力の言語化を話題にする際の参考事例。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/english/20261218-161054",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
     {
       "id": "industry-516",
       "date": "2026-12-19",
