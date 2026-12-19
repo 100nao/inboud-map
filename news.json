@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,76 @@
     }
   ],
   "counts": {
-    "items": 741,
-    "dates": 87,
-    "industry": 452,
-    "industryDates": 81,
-    "ota": 289,
-    "otaDates": 81,
+    "items": 743,
+    "dates": 88,
+    "industry": 453,
+    "ota": 290,
+    "industryDates": 82,
+    "otaDates": 82,
     "themes": {
-      "海外OTA": 227,
+      "海外OTA": 228,
       "国内OTA・旅行会社": 116,
-      "新規開業ホテル": 105,
+      "新規開業ホテル": 106,
       "新規フライト情報": 173
     }
   },
   "items": [
+    {
+      "date": "2026-12-20",
+      "dateLabel": "12/20（日）",
+      "weekday": "日",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-349",
+      "headline": "Trip.com Group（携程）、組織再編を社内通知との報道（12/19〜20） — 「Travel Experience Business Unit」を新設、マーケティング部門はCFO王肖璠氏の管轄へ",
+      "body": "・Trip.com Group（携程）が全社向けメールで組織再編を通知したと中国メディアおよびAASTOCKS・GMT EIGHTなどが報道（12/19〜20）。\n・CMOの孫波（Sun Bo）氏が率いる「Travel Experience Business Unit（旅行体験事業部）」を新設し、マーケティング・広報（パブリックアフェアーズ）部門はグループCFOの王肖璠（Wang Xiaofan）氏へ報告する体制に変更。\n・ホテルCTOの向陽（Xiang Yang）氏はテクノロジーセンターへ異動し、戴暁茹（Dai Xiaoru）氏の管轄となる。関係者によれば、G2戦略の加速、マーケティング投資効率・ブランド力の向上、事業横断のAI・技術連携強化が狙い。",
+      "note": "・グループ全体での「旅行体験」強化と、ホテル技術基盤の横断統合（AI活用加速）を示す動き。日本のホテル営業の観点では、宿泊単体から周辺体験・パッケージを含めた露出連携や、今後のAI検索・レコメンド機能強化を前提としたコンテンツ整備の文脈として押さえておきたい。",
+      "sources": [
+        {
+          "url": "https://www.aastocks.com/en/usq/quote/stock-news-content.aspx?id=NOW.1556804&symbol=TCOM",
+          "label": "aastocks.com"
+        },
+        {
+          "url": "https://gmteight.com/flash/detail/1629002",
+          "label": "gmteight.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-524",
+      "date": "2026-12-20",
+      "dateLabel": "12/20（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "「ホテル101ニセコ（Hotel101-Niseko）」（北海道倶知安町・全482室）が12/20開業 — フィリピン発Hotel101の日本初進出、周辺3km供給の11.1%を占める大型コンドテル",
+      "body": "・フィリピンDoubleDragon傘下のHotel101 Globalが手がける日本初進出施設「Hotel101-Niseko」（北海道倶知安町ニセコひらふ、全482室）が12/20に開業（HotelBank 12/18・Innippon）。\n・全室21㎡・最大3名（クイーン1台＋シングル1台、キッチネット・ワークデスク付）の単一客室タイプ「HappyRoom」で統一。分譲ユニットは11/26時点で全482室完売済み。\n・HotelBank（メトロエンジン調査）によると、半径3km圏内の掲載客室在庫（402施設・4,349室）の11.1%を単独で占める大型供給で、冬のニセコ市場（1月倶知安エリア推定ADR 61,574円）での単価・稼働への影響が注目される。",
+      "note": "・ニセコひらふエリアに単一施設で482室（周辺3kmの約1割超）が加わるインパクトは大きい。高単価リゾート市場における外資系コンドテル型の大規模供給事例として、北海道・リゾート担当との需給・ADR議論の参考にできる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://en.hotelbank.jp/investment-development/hotel101-niseko-opens-dec-20-482-rooms-11-of-3km-stock-sold-out/",
+          "label": "en.hotelbank.jp"
+        },
+        {
+          "url": "https://innippon.news/articles/hotel101-niseko-opening/",
+          "label": "innippon.news"
+        }
+      ],
+      "companies": false
+    },
     {
       "date": "2026-12-19",
       "dateLabel": "12/19（土）",
