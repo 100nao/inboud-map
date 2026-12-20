@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,175 @@
     }
   ],
   "counts": {
-    "items": 749,
-    "dates": 88,
-    "industry": 459,
-    "industryDates": 82,
-    "ota": 290,
-    "otaDates": 82,
+    "items": 755,
+    "dates": 89,
+    "industry": 462,
+    "industryDates": 83,
+    "ota": 293,
+    "otaDates": 83,
     "themes": {
-      "海外OTA": 228,
-      "国内OTA・旅行会社": 116,
+      "海外OTA": 229,
+      "国内OTA・旅行会社": 118,
       "新規開業ホテル": 106,
-      "新規フライト情報": 175
+      "新規フライト情報": 176
     }
   },
   "items": [
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-350",
+      "headline": "Booking.com、外部本人確認ベンダーの情報漏えいで米国にて集団訴訟を提起される",
+      "body": "・Booking.comの外部本人確認ベンダーの情報漏えい事案（12/18既報）をめぐり、米国コネチカット州連邦地裁で親会社Booking HoldingsとBooking.comに対する集団訴訟案（Gold v. Booking Holdings Inc.、事件番号3:26-cv-02216）が12/18付で提起された（12/19〜20報道）。\n・訴状（30頁）は本人確認書類・写真・認証結果の保護や外部委託先監督・データ保持管理の不備を主張（現時点で原告側の主張段階・クラス未認定）。\n・Booking.comは自社システムは無影響・外部ベンダーで封じ込め済みと説明。\n・日本顧客への影響範囲や日本での訴訟有無は未確認。",
+      "note": "・12/18既報の注意喚起から米国での集団訴訟提起へ進展。ホテルとの打合せでは、OTA経由の外部KYC/本人確認プロセスや顧客データ管理の信頼性が問われる事例として共有可能。自社のセキュリティ体制や、ホテル側での本人確認フローとの役割分担を確認するきっかけになる。",
+      "sources": [
+        {
+          "url": "https://www.reputation-insider.com/booking-com-faces-proposed-class-action-over-identity-verification-data-breach/",
+          "label": "reputation-insider.com"
+        },
+        {
+          "url": "https://www.hallattorneys.com/dockets/booking-com",
+          "label": "hallattorneys.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-351",
+      "headline": "新宿エリアのOTA掲載順位分析：楽天トラベルは21日相関0.96でほぼ不動、じゃらん0.86・一休0.65と販路で大きく差",
+      "body": "・HotelBankが11/21〜12/18の28日間で新宿エリアの「おすすめ順」掲載順位（楽天464施設・じゃらん121施設・一休41施設）を集計（12/20公開）。\n・楽天トラベルは7日前相関1.0・21日前相関0.96（11窓すべて0.95〜0.96）と変動が極めて小さく、口コミ件数（相関0.83）と最も強く連動。\n・一方、じゃらん（21日相関0.86・変動施設40.5%、客室数と相関0.72）と一休.com（同0.65・変動施設34.1%）は週単位で入れ替わりやすいと分析。",
+      "note": "・東京（特に新宿周辺）のホテル営業・露出提案に直結する定量データ。国内OTAでは楽天が口コミ蓄積による固定化、じゃらん・一休は短期変動が大きい構造。Trip.comの露出プログラムやレビュー獲得施策を提案する際、「販路ごとの順位構造の違い」を比較材料として活用できる。",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/revenue-management/shinjuku-ota-rank-stability-drivers-202612/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-531",
+      "headline": "Yahoo!トラベル「超PayPay祭 旅館・リゾートスペシャル」（〜1/1）と一休「Yahoo!トラベル商品券5％増量」（〜12/31）を実施",
+      "body": "・LINEヤフーはYahoo!トラベルで12/19正午〜2027/1/1正午まで「超PayPay祭 旅館・リゾートスペシャル」を開催中（品川プリンス15,696円〜、東京ドームホテル16,800円〜、都シティ東京高輪14,501円〜など2名1室プランを展開）。\n・また一休は12/31まで「Yahoo!トラベル商品券」の5％増量キャンペーン（例：9,523円支払いで10,000円分、ゲスト購入可・購入上限なし、有効期限50日）を実施中（いずれも12/20報道）。",
+      "note": "・年末年始の駆け込み・冬旅需要を取り込むヤフー・一休陣営の大型プロモーション。商品券5％増量は実質的な割引原資として他OTAとの価格競争力（パリティ・実効売価）に影響するため、都内担当ホテルのYahoo!/一休向け掲載価格・ポイント付与設定とTrip.comの露出・プロモ条件を比較確認しておきたい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261220398151/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261220398314/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-532",
+      "headline": "与党2027年度税制改正大綱、国内線の航空機燃料税引き上げを3年先送り（2030年4月へ延期）",
+      "body": "・自民党と日本維新の会が12/18にまとめた2027年度税制改正大綱で、2027年4月予定だった国内線航空機燃料税の軽減税率引き上げを2030年4月へ3年延期する方針を示した（12/21報道）。\n・一般国内線は1キロリットル当たり15,000円を2029年度末まで維持し、2030年度に18,000円（沖縄7,500円→9,000円、特定離島11,250円→13,500円）へ20％引き上げ、軽減措置期限も2031年3月末まで延長。",
+      "note": "・航空会社のコスト増による国内線運賃の急上昇がいったん回避され、2027〜2029年度の国内移動・宿泊需要の下支え要因となる。地方発着の国内客やインバウンド国内周遊（東京＋地方）の需要見通しをホテルと話す際のポジティブ材料。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/357029",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-352",
+      "headline": "HIS、韓国「OLIVE YOUNG」と協業開始 — 2027年1〜3月に訪韓旅行者・カード会員向け割引優待を実施",
+      "body": "・HISは12/18、韓国のKビューティーストア「OLIVE YOUNG（オリーブヤング）」との協業開始を発表（12/20報道）。\n・第1弾として2027/1/4〜3/31に、HISの韓国旅行成約者へソウル・釜山・済州の観光商圏店舗で10万ウォン以上5％オフ（上限1万ウォン）クーポン、提携カード会員（TAViCA等）へオンラインモール10％オフ（上限10米ドル）クーポンを配布し、「旅マエ・旅ナカ・旅アト」の顧客接点を拡大する。",
+      "note": "・大手旅行会社が現地リテールと組んで若年層のアウトバウンド需要・会員囲い込みを強化する動き。アウトバウンド中心の施策だが、旅行予約に現地消費特典を掛け合わせる販促手法として参考に押さえておきたい。",
+      "sources": [
+        {
+          "url": "https://www.his.co.jp/news/21066.html",
+          "label": "his.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dateLabel": "12/21（月）",
+      "weekday": "月",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-533",
+      "headline": "ベトジェットエア、大阪/関西〜ダナン線を12/20開設（週4便）— 関空発着は3路線に拡大",
+      "body": "・ベトジェットエアは12/20、大阪/関西〜ダナン線の運航を開始した（火・木・土・日の週4便、機材A321、12/21報道）。\n・同社の関空発着路線はホーチミン・ハノイに続き3路線目となり、ベトナム〜日本間のLCC供給がさらに拡大。",
+      "note": "・関空発着の路線だが、ベトナム市場の訪日・双方向需要とLCC供給拡大を示す動き。東南アジアからの訪日客は関西・東京のゴールデンルート周遊も多いため、ベトナム発インバウンド需要の受け皿として東京エリアのホテルにも間接的な追い風。",
+      "sources": [
+        {
+          "url": "https://sky-budget.com/2026/12/21/vietjet-air-launch-kix-dad-dec2026/",
+          "label": "sky-budget.com"
+        }
+      ],
+      "flightTags": [
+        "新規"
+      ]
+    },
     {
       "date": "2026-12-20",
       "dateLabel": "12/20（日）",
