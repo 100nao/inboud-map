@@ -17,20 +17,128 @@
     }
   ],
   "counts": {
-    "items": 767,
+    "items": 771,
     "dates": 90,
-    "industry": 469,
-    "ota": 298,
+    "industry": 472,
     "industryDates": 84,
+    "ota": 299,
     "otaDates": 84,
     "themes": {
-      "海外OTA": 230,
+      "海外OTA": 231,
       "国内OTA・旅行会社": 122,
       "新規開業ホテル": 110,
       "新規フライト情報": 179
     }
   },
   "items": [
+    {
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-541",
+      "headline": "YOTEL東京銀座、ヒルトンとのシステム統合を完了し「Select by Hilton」第1号に加盟（12/21発表）",
+      "body": "・東京都港区（新橋駅徒歩3分・全244室）のYOTEL東京銀座は12/21、ヒルトンの予約システムおよび会員プログラム「ヒルトン・オナーズ」とのシステム統合完了を発表（2026年3月発表の契約に基づく）。\n・独自ブランドと運営体制を維持したまま、ヒルトンのグローバル予約チャネルからの直販や会員ポイント獲得・利用、団体・会議向け「グループ＆イベントボーナス（ダブルポイント）」に対応。\n・「Select by Hilton」の第1号ブランドとなる。",
+      "note": "・12/15既報のヒルトン日本戦略（グレーラベル展開）が都心・銀座エリアで本格稼働した実例。直販＋会員ロイヤリティ経由の送客強化が進む。都内独立系・中堅ホテルとの商談では、大手チェーン会員網に頼らずアジア・訪日客を取り込めるOTA（Trip.com）の補完価値や、直販との価格パリティ管理を議論する材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000014.000152642.html",
+          "label": "prtimes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "キャンペーン・補助",
+      "categoryLabel": "キャンペーン・補助",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": true,
+      "id": "industry-542",
+      "headline": "じゃらんnet「じゃらんのお得な10日間」（12/20〜29、最大36％お得）、一休・Yahoo!トラベルは48時間セール（〜12/22正午）",
+      "body": "・リクルートはじゃらんnetで「じゃらんのお得な10日間」（12/20〜29）を開催中。\n・対象プラン5％割引＋最大31％割引クーポン（最大10,000円分、ステージ限定・厳選宿クーポン等）で最大36％お得になる（TRAICY、12/21）。\n・一休.comとYahoo!トラベルも12/20正午〜本日12/22正午まで「48時間セール」を実施（品川プリンス14,685円〜、第一ホテル東京23,463円〜、ザ・ゲートホテル東京24,554円〜などポイント即時利用価格）。",
+      "note": "・年末直前に国内OTAの大型販促が重なっており、一休・Yahoo!のポイント即時利用型セールやじゃらんクーポン併用で実質販売価格が下がりやすい。Trip.com側でパリティ割れ（SSDR・ALR悪化）が起きていないか、都内主要施設の直近レートとクーポン適用後価格をチェックしておきたい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261221398772/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261221398665/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20261221398701/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-543",
+      "headline": "香川県検討委が「宿泊税1泊200円」報告書を提出（12/21）— 宮城・仙台では導入1年で「事前決済客の現地現金徴収」が現場課題に",
+      "body": "・香川県の検討委員会は12/21、県内宿泊者に1人1泊200円（修学旅行生等除く、年間約10億円見込み、導入時期未定）を課す報告書を知事へ提出し、12/22から1か月間パブリックコメントを実施（読売新聞、12/22）。\n・一方、2026年1月に1泊300円（素泊まり6,000円以上）を導入した宮城県・仙台市では、導入1年の現場課題として「ネット事前決済済みの客からチェックイン時に現金で宿泊税のみ徴収する手間や口コミ指摘」が報じられた（FNN、12/21）。",
+      "note": "・12/18既報の千葉県内4自治体（千葉市・浦安市・成田市等）の宿泊税可決に続き、導入が広がる中でホテル現場の最大の悩みは「OTA事前決済時の現地徴収オペレーションとゲスト不満」。商談時に事前決済予約での税表記・チェックイン案内の工夫を話題にすると、ホテル側の実務課題に寄り添える。",
+      "sources": [
+        {
+          "url": "https://www.yomiuri.co.jp/local/kagawa/news/20261221-GYTNT00152/",
+          "label": "yomiuri.co.jp"
+        },
+        {
+          "url": "https://www.fnn.jp/articles/-/1175946",
+          "label": "fnn.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Agoda",
+      "categoryLabel": "Agoda",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-358",
+      "headline": "アゴダ（Agoda）、山形・小野川温泉観光協議会と連携し冬のリトリート「眠り湯治」特設ページを公開",
+      "body": "・小野川温泉観光協議会（山形県米沢市）はアゴダと連携し、参加7旅館を対象とした冬のリトリート「眠り湯治」特設ページ（agoda.com/ja-jp/flagship_onogawaonsen）を12/14に公開（観光経済新聞、12/21報道）。\n・源泉100％かけ流し・かまくら・豆もやし収穫体験など滞在型テーマで冬期の誘客を図る。",
+      "note": "・地方エリアだが、Agodaが地域の観光協議会と組んで日本語・テーマ型のフラッグシップ特設ページを制作・送客する事例。自治体・DMO連携の露出手法として参考程度に押さえておく。",
+      "sources": [
+        {
+          "url": "https://www.kankokeizai.com/2612211800kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
     {
       "id": "ota-353",
       "date": "2026-12-22",
