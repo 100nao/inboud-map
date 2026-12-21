@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,247 @@
     }
   ],
   "counts": {
-    "items": 758,
-    "dates": 89,
-    "industry": 465,
-    "ota": 293,
-    "industryDates": 83,
-    "otaDates": 83,
+    "items": 767,
+    "dates": 90,
+    "industry": 469,
+    "ota": 298,
+    "industryDates": 84,
+    "otaDates": 84,
     "themes": {
-      "海外OTA": 229,
-      "国内OTA・旅行会社": 118,
-      "新規開業ホテル": 107,
-      "新規フライト情報": 178
+      "海外OTA": 230,
+      "国内OTA・旅行会社": 122,
+      "新規開業ホテル": 110,
+      "新規フライト情報": 179
     }
   },
   "items": [
+    {
+      "id": "ota-353",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "highlight": false,
+      "headline": "Traveloka、「2026 Traveloka Recap」を発表（12/16発表・12/21報道）— 東南アジア旅行者の70.6%が未訪問先を予約、シンガポールは約9割",
+      "body": "・東南アジア大手OTAのTravelokaが、2026年1〜11月に3回以上予約した利用者を対象とした年間トレンド「2026 Traveloka Recap」を発表（12/16発表、TravelDailyNews 12/21報道）。\n・全体の70.6%がTravelokaでこれまで予約したことのない新規デスティネーションを予約。市場別ではシンガポールが約9割、マレーシア83.0%、ベトナム74.6%、インドネシア70.7%、タイ57.8%と、新規エリア開拓意欲が鮮明。\n・航空便の接続性向上を背景に、マレーシア・ベトナム・インドネシア発のフィリピン（特にセブ）向け予約が急伸（マレーシアは前年比3倍超、ベトナムは約2倍、インドネシアは約1.5倍）。",
+      "note": "東南アジアの海外旅行リピーターは「まだ行ったことのない旅先」を選ぶ傾向が7割超と強い。日本の地方都市や都内でも定番エリア外の提案を強める好機で、航空アクセス改善が予約急伸の直接トリガーになる点も押さえたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://en.prnasia.com/releases/apac/seven-in-10-travelers-in-the-2026-traveloka-recap-booked-somewhere-new-560778.shtml",
+          "label": "en.prnasia.com"
+        },
+        {
+          "url": "https://www.traveldailynews.asia/destinations/traveloka-recap-2026-southeast-asia-booking-trends/",
+          "label": "traveldailynews.asia"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-354",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "skyticket、韓国の美容クリニック予約サービスを開始（12/21報道）— ソウル・釜山等の美容皮膚科・美容外科を日本語で予約可能",
+      "body": "・アドベンチャーが運営する旅行予約サイト「skyticket」は、韓国（ソウル・釜山など）の提携美容クリニックを日本語で検索・予約できる新サービスを開始（トラベルボイス 12/21報道）。\n・美容皮膚科や美容外科などの診療メニューに対応し、施術料金は来院時に各クリニックへ直接支払う仕組み（事前決済なし）。\n・航空券や宿泊施設と組み合わせた提案で収益基盤を強化する狙い。あわせて韓国ユーザー向けUI/UXローカライズやウォン決済対応も進めている。",
+      "note": "国内OTAが航空券・宿に加えて「美容医療」など目的特化型のタビナカ領域へ拡張する動き。宿泊単体ではなく滞在目的と絡めたクロスセル競争が日韓路線を中心に一段と進んでいる。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261221-161047",
+          "label": "travelvoice.jp"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-355",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "HIS、創業者・澤田秀雄氏が保有株457万9,900株を有限会社秀インターへ12/23譲渡予定（12/21発表）— 秀インターが議決権11.85%で第2位の大株主に",
+      "body": "・エイチ・アイ・エス（HIS）は12月21日、創業者で筆頭株主の澤田秀雄取締役が保有株の一部（457万9,900株）を有限会社秀インター（東京都新宿区、代表・澤田まゆみ氏）へ12月23日付で譲渡する予定と発表。\n・譲渡後、秀インターの保有株数は400万3,388株→858万3,288株、議決権所有割合は5.53%→11.85%に上昇し、大株主順位は第3位から第2位へ繰り上がる見込み。\n・秀インターは安定株主として長期保有を予定しており、HISは経営体制および業績への影響は特筆すべき事項はないとしている。",
+      "note": "創業家資産管理会社への株式移管に伴う主要株主異動であり、短期的な事業戦略やホテル仕入れ方針への直接変更は想定されない。安定株主化の動きとして把握しておきたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125742",
+          "label": "travelvision.jp"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-356",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "楽天トラベル、「2026年 年間人気温泉地ランキング」を発表（12/18発表・12/21報道）— 熱海温泉・別府温泉が13年連続で1位・2位を維持",
+      "body": "・楽天トラベルは2026年の延べ宿泊者数に基づく「年間人気温泉地ランキング」を発表（12/18発表、日経 12/21報道）。1位は静岡県「熱海温泉」、2位は大分県「別府温泉」、3位は栃木県「那須温泉」でトップ3は前年と同じ。\n・熱海温泉と別府温泉は13年連続で1位・2位を維持。熱海は東京駅から新幹線最短約30分のアクセスに加え、大手チェーンのリゾートホテル新規開業やオールインクルーシブへのリブランド、家族連れ・訪日客増が寄与した。",
+      "note": "定番温泉地でも「オールインクルーシブ化」「子連れ向け体験拡充」「大手リゾート進出」による単価・集客の底上げが進んでいる。首都圏近郊リゾート施設との商談でトレンドの裏付けに使いやすい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000555.000021228.html",
+          "label": "prtimes.com"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOMG00002_R21C26A2000000/",
+          "label": "nikkei.com"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "ota-357",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "headline": "近畿日本ツーリスト、「2027年エジプト皆既日食観測ツアー」を発売（12/21報道）— ルクソールで約6分20秒観測、79万8,000円から",
+      "body": "・近畿日本ツーリストは、2027年8月2日に起こる21世紀で2番目に長い皆既日食（ルクソール周辺で約6分20秒、これを上回るものは2114年までなし）を観測するツアーを発売（トラベルボイス 12/21報道）。\n・2027年7月30日〜8月8日の日程で全5コースを用意し、旅行代金は79万8,000円から。酷暑の8月エジプトでも快適に観測できるよう、宿泊ホテル敷地内のプライベートエリアを観測場所に選定した。",
+      "note": "大手旅行会社による高単価・希少体験型のテーマツアー商品。一般パッケージの価格競争から外れた高付加価値企画として、海外旅行回復局面の単価引き上げ策になっている。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261221-161041",
+          "label": "travelvoice.jp"
+        }
+      ],
+      "companies": true
+    },
+    {
+      "id": "industry-537",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "「アパホテル〈渋谷駅前〉」（東京都渋谷区・全231室）が12/22プレオープン・12/24本開業 — 都内アパ初の180cm幅キングルーム導入",
+      "body": "・アパホテルズ＆リゾーツは、東京メトロ渋谷駅徒歩2分・JR渋谷駅徒歩5分の立地に「アパホテル〈渋谷駅前〉」（全231室）を2026年12月22日にプレオープン、12月24日に本開業する。\n・都内のアパホテルとして初めて幅180cmのキングベッドを備えたキングルームを導入。渋谷エリアのインバウンド・カップル・レジャー需要の取り込みを狙う。",
+      "note": "渋谷駅至近での231室供給増に加え、都内アパ初のキングベッド導入は訪日客・2名利用を意識した仕様変更。渋谷エリア既存ホテルの競合動向・客室単価への影響を確認しておきたい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://www.apahotel.com/hotel/syutoken/tokyo/shibuya-ekimae/",
+          "label": "apahotel.com"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-538",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "飛騨高山の老舗旅館が新宿「本陣平野屋 櫻明荘」（岐阜県高山市・全16室）を12/21開業 — 全室リバービュースイート・半露天温泉付き",
+      "body": "・旅館「本陣平野屋 花兆庵・光風館」を運営する本陣平野屋は、2026年12月21日に岐阜県高山市で「本陣平野屋 櫻明荘（おうめいそう）」（全16室）を開業（12/21発表・TRAICY Release報道）。\n・桜と中橋を望む立地で、全室リバービュースイート・半露天温泉付きの高単価仕様。高山駅送迎や色浴衣体験など滞在体験を重視した設計。",
+      "note": "訪日客人気が高い飛騨高山エリアでの16室ラグジュアリー旅館の新規供給。高単価インバウンドの温泉宿需要に応える動き。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://release.traicy.com/posts/202612211575691/",
+          "label": "release.traicy.com"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000007.000000958.html",
+          "label": "prtimes.jp"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-539",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "headline": "北関東で小規模宿2軒が開業：前橋アートホテル「BnA noie」（12/21）・日光一棟貸しヴィラ「GIFTHOUSE 2nd 栃木日光」（12/22）",
+      "body": "・BnAは12月21日、群馬県前橋市三河町に築約50年建物を改修した複合文化施設「BnA noie」をフルオープン（HotelBank 12/18報道）。2階に1日1組限定のアートホテル（約60㎡・最大4名）、1階にスナック・ギャラリー、3階にアーティスト・レジデンスを併設し、宿泊売上の一部を地域アートへ還元する。\n・スタートステイは12月22日、栃木県日光市に1日1組限定の一棟貸しヴィラ「GIFTHOUSE 2nd 栃木日光」をグランドオープン（HotelBank 12/21報道）。敷地約1,200㎡・延床約194㎡・4寝室＋2和室で最大8名宿泊可、愛犬同伴にも対応。",
+      "note": "地方都市・観光地での既存建物再生による1日1組限定の高単価・体験特化型（アート／大型ヴィラ）の開業が継続。グループ・ファミリー需要の受け皿として注目。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/new-hotels/gunma-bna-noie-2612open/",
+          "label": "hotelbank.jp"
+        },
+        {
+          "url": "https://hotelbank.jp/new-hotels/tochigi-gifthouse-2nd-tochiginikko-2612open/",
+          "label": "hotelbank.jp"
+        }
+      ],
+      "companies": false
+    },
+    {
+      "id": "industry-540",
+      "date": "2026-12-22",
+      "dateLabel": "12/22（火）",
+      "weekday": "火",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "headline": "香港エクスプレス、2026年搭乗者数800万人突破・2027年もアジア路線拡大方針（12/21発表）／JAL新ブランドLCC、成田国際線を拡大方針（12/21報道）",
+      "body": "・【中国・香港・台湾→日本】12月21〜22日に具体的な路線新設・便数増減の新規発表はなし。\n・【香港】香港エクスプレスは12月21日、2026年の年間搭乗者数が過去最多の800万人を突破したと発表。年間運航便数は前年比+5%の47,000便超を見込み（香港出発旅客の8人に1人が利用）、中国本土路線の搭乗者数も前年比+46%増。2027年もアジア路線網をさらに拡大する方針。\n・【成田国際線】JALの鳥取三津子社長は12月21日の取材で、2027年7月にジェットスター・ジャパンから移行する新ブランドLCCについて、成田空港を拠点に国際線の比重を高め拡大する方針を明言（具体路線は2027年1月の新ブランド発表以降）。",
+      "note": "本日時点の具体的な便数増減発表はないものの、香港エクスプレスの800万人突破とJAL新ブランドLCCの成田国際線シフトは、2027年以降のアジア近距離LCC供給増を示す重要シグナル。成田着需要の受け皿づくりを中長期で意識したい。",
+      "noteLabel": "実務メモ",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000006.000186745.html",
+          "label": "prtimes.com"
+        },
+        {
+          "url": "https://www.aviationwire.jp/archives/357036",
+          "label": "aviationwire.jp"
+        }
+      ],
+      "companies": false
+    },
     {
       "id": "industry-534",
       "date": "2026-12-21",
