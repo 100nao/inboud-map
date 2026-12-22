@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,195 @@
     }
   ],
   "counts": {
-    "items": 771,
-    "dates": 90,
-    "industry": 472,
-    "industryDates": 84,
-    "ota": 299,
-    "otaDates": 84,
+    "items": 778,
+    "dates": 91,
+    "industry": 476,
+    "industryDates": 85,
+    "ota": 302,
+    "otaDates": 85,
     "themes": {
-      "海外OTA": 231,
-      "国内OTA・旅行会社": 122,
+      "海外OTA": 233,
+      "国内OTA・旅行会社": 123,
       "新規開業ホテル": 110,
-      "新規フライト情報": 179
+      "新規フライト情報": 181
     }
   },
   "items": [
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-359",
+      "headline": "Booking.com、中国パートナー宿の国内客向け表示を12/31で終了・2027年からは海外客専用に（日本への適用は未確認）",
+      "body": "・中国メディア（新浪財経、12/22）によると、Booking.comは中国国内のパートナー宿泊施設向けメールで、2026年12月31日から中国国内旅客向け表示を終了し、2027年1月1日以降は国際旅客のみに表示すると通知。\n・中国国内の全パートナー施設が対象だが、中国での事業自体は継続し、訪中インバウンド客向けに注力する方針。\n・同記事はBooking.comが2026年に中国国内のホテル開拓（BD）チームを撤廃したことにも言及。\n・なお、これは中国市場固有の運用変更であり、日本市場の契約・表示ルールへの適用は確認されていない。",
+      "note": "・中国固有の措置で日本の契約とは別だが、Booking.comが「国内需要は地元大手に譲り、越境インバウンドに特化する」判断を示した事例。東京のホテルとの商談では、Trip.comが強みを持つ中国・アジア発インバウンド送客と現地サポート体制（記事でも携程が1,000人超の運用支援体制を維持と言及）の違いを説明する参考材料になる。",
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefu0982317.shtml",
+          "label": "finance.sina.com.cn"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-360",
+      "headline": "Skift分析：OTAの「室泊数（RN）」指標はB2B拡大で実態が読みにくく、ExpediaのB2B比率は32.8％へ上昇",
+      "body": "・Skift（12/22）は、OTA各社の成長指標である「室泊数（Room Nights）」がB2B比率の上昇によりモメンタムを測りにくくなっていると分析。\n・Expedia GroupのB2B部門は2026年Q3に総予約額の32.8％（2025年Q1の28.1％から上昇）に達したが、予約1ドルあたり収益はB2Bが約6セントと、消費者向け直販（約9セント）より低い。\n・BTIG推計では直近12カ月のB2B室泊数はBooking（1.96億室泊）がExpedia（1.70億室泊）を上回るとされ、AIエージェント普及で取引と顧客接点の分離がさらに進むと指摘。",
+      "note": "・ホテル営業の現場でも、各OTAが「室泊数」を伸ばしている背景にB2B卸・提携経由の在庫流通拡大がある点を押さえておくべき。ホテル側が「B2C直販とB2B卸で実効コストやパリティ管理がどう違うか」を気にする場面で、自社商品（DC）とB2B・サプライヤー在庫（PF）の役割分担を整理する会話に使える。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-544",
+      "headline": "東京シティホテルのクリスマス推定稼働率、12/25は94.8％・12/23は86.5％（メトロエンジン調査）",
+      "body": "・HotelBank（12/22公開、メトロエンジンリサーチ12/21観測）によると、東京都のシティホテル（53施設・15,398室）の推定稼働率（OCC）は12/23が86.5％（残2,072室）、12/24が90.2％（残1,515室）、12/25が94.8％（残808室）。\n・東京都の全施設（約10.5万室）では12/23・24が83.7％、12/25が89.7％。\n・宿泊14日前からの上積みは各日+2.1〜+2.8ptにとどまり、需要の大枠は2週間前までに固まっていた。\n・ラグジュアリー区分も12/25は89.4％まで上昇し、金曜の25日に需要が集中する構図。",
+      "note": "・本日12/23からのクリスマス3連泊の最新相場感として、都内ホテルとの打合せのアイスブレイク・直前売りの提案にそのまま使える。25日（金）は満室近い一方、23〜24日は残室が残る施設もあり、直前割・会員限定プランや当日までの在庫出し切り（ラストミニッツ）提案のフックになる。",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/seasonal-events/tokyo-city-hotel-christmas-2026-booking-curve-occ-osaka/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "companies": true,
+      "id": "ota-361",
+      "headline": "Relux、「Relux Of The Year 2026」発表 — 総合1位はラビスタ東京ベイ（共立リゾート）、受賞プラン・Pontaパス向けクーポンも展開",
+      "body": "・Loco Partners運営の「Relux」は12/22、年間人気宿ランキング「Relux Of The Year 2026」（対象期間：2025/12/8〜2026/11/23チェックアウト）を発表。\n・全26テーマの上位10施設を選出し、総合ランキング1位は東京都江東区の「ラビスタ東京ベイ（共立リゾート）」。\n・発表にあわせて受賞施設の「ランキング受賞プラン」販売や、Pontaパス会員向けの宿泊クーポン配布を実施し送客を強化。",
+      "note": "・都内ホテル（江東区・豊洲エリア）がRelux総合1位を獲得した点は、東京エリアのホテル営業でも話題にしやすい。Reluxが年間アワードを起点に専用プラン＋Pontaパス会員クーポンで露出・CVRを引き上げる動きは、Trip.comのランキング（Trip.Best等）や会員向けプロモ提案の比較材料になる。",
+      "sources": [
+        {
+          "url": "https://prtimes.com/main/html/rd/p/000000032.000043429.html",
+          "label": "prtimes.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-545",
+      "headline": "エア・タヒチ・ヌイ、燃油費高騰で成田〜パペーテ線を季節運航へ縮小（2027年7〜10月運休）",
+      "body": "・エア・タヒチ・ヌイは12/21、世界的な燃油費の急騰を理由に、成田〜パペーテ（タヒチ）直行便を通年運航から季節運航へ縮小すると発表（AeroTime、12/22報道）。\n・2027年は7月〜10月を運休（最終便はパペーテ発7/4・成田発7/6、再開はパペーテ発10/31・成田発11/2）。\n・2028年は4月下旬〜10月下旬へ運休期間を拡大する見込み。",
+      "note": "・成田発着のニッチな長距離路線であり都内ホテル全体への影響は限定的だが、燃油高騰が国際線の供給縮小に直結し始めた事例として押さえておきたい（昨日のJAL・ANA燃油サーチャージ引き上げとも連動）。",
+      "sources": [
+        {
+          "url": "https://www.aerotime.aero/articles/air-tahiti-nui-cuts-papeete-tokyo-to-seasonal-service-amid-spiraling-fuel-cost",
+          "label": "aerotime.aero"
+        }
+      ],
+      "flightTags": [
+        "再開",
+        "運休"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-546",
+      "headline": "ANAHD、AIRDO・ソラシドエア持株会社の完全子会社化で最終契約締結を2027年1月に延期（4月実施目標は維持）",
+      "body": "・AIRDOとソラシドエアの共同持株会社リージョナルプラスウイングス（RPW）は12/22、ANAホールディングスによる完全子会社化に向けた株式交換の最終契約締結を、当初予定の2026年12月下旬から2027年1月中へ延期すると発表（トラベルビジョン、12/22）。\n・法令上の手続き進捗を踏まえた日程変更で、完全子会社化の実施予定（2027年4月1日）は維持。\n・臨時株主総会も2027年に後ろ倒し。",
+      "note": "・北海道・九州と羽田を結ぶ国内線ネットワーク再編の進捗確認。実施時期自体は維持されており、ホテル側への即時影響はないが国内需要の参考情報として把握。",
+      "sources": [
+        {
+          "url": "https://travelvision.jp/news/news-125760",
+          "label": "travelvision.jp"
+        }
+      ],
+      "flightTags": [
+        "変更"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dateLabel": "12/23（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "インバウンド統計",
+      "categoryLabel": "インバウンド統計",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-547",
+      "headline": "カナダ旅行業協会（ACTA）が横浜でアジア初の年次総会 — 2025年訪日カナダ人は過去最多の約68.8万人（JNTO連携）",
+      "body": "・カナダの旅行会社・アドバイザー約2.4万人が加盟する「カナダ旅行業協会（ACTA）」が横浜でアジア初の年次総会を開催し、約150人が来日・日本側セラー60社超と商談（トラベルボイス、12/22報道）。\n・ACTA加盟企業はカナダの旅行会社経由予約の約80％を占める。\n・2025年の訪日カナダ人は約68.8万人（2019年比+83％、2024年比+19％）と過去最多で、航空路線拡充とリピーター化を追い風に100万人を見据える。",
+      "note": "・欧米豪・北米市場のなかでも長期滞在・高単価が見込めるカナダ客の伸びを示すデータ。北米比率を高めたい都内シティ・ラグジュアリーホテルとの会話の参考になる。",
+      "sources": [
+        {
+          "url": "https://www.travelvoice.jp/20261222-160973",
+          "label": "travelvoice.jp"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "dateLabel": "12/22（火）",
