@@ -17,9 +17,9 @@
     }
   ],
   "counts": {
-    "items": 789,
+    "items": 788,
     "dates": 91,
-    "industry": 484,
+    "industry": 483,
     "industryDates": 85,
     "ota": 305,
     "otaDates": 85,
@@ -27,7 +27,7 @@
       "海外OTA": 233,
       "国内OTA・旅行会社": 126,
       "新規開業ホテル": 114,
-      "新規フライト情報": 185
+      "新規フライト情報": 184
     }
   },
   "items": [
@@ -220,29 +220,6 @@
         {
           "url": "https://sky-budget.com/2026/12/22/thai-vietjet-air-may-launch-nrt-cnx/",
           "label": "sky-budget.com"
-        }
-      ]
-    },
-    {
-      "id": "industry-553",
-      "date": "2026-12-23",
-      "dateLabel": "12/23（水）",
-      "weekday": "水",
-      "feed": "industry",
-      "feedLabel": "旅行業界",
-      "category": "✈️ 国際線",
-      "theme": "flights",
-      "themeLabel": "新規フライト情報",
-      "highlight": false,
-      "companies": false,
-      "headline": "エア・タヒチ・ヌイ、東京/成田＝パペーテ線の通年化を撤回 — 燃油価格高騰で2027/7/7〜10/30を期間運休（週2往復→運休、12/22発表）",
-      "body": "・エア・タヒチ・ヌイは12月22日、東京/成田＝パペーテ線について当初予定していた通年運航化を撤回し、2027年7月7日〜10月30日を期間運休すると発表した（週2往復→運休、機材はB787-9）。\n・長距離路線で燃油消費量が大きく、市場環境と燃油価格高騰を踏まえたネットワーク最適化の一環としている。",
-      "note": "燃油高騰による長距離レジャー路線の季節運休化は、夏場の欧米・南太平洋方面からの成田着供給に影響し得る動き。シーズン別の路線強弱を踏まえた集客計画に留意したい。",
-      "noteLabel": "実務メモ",
-      "sources": [
-        {
-          "url": "https://www.traicy.com/posts/20261222400028/",
-          "label": "traicy.com"
         }
       ]
     },
