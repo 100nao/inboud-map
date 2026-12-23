@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,188 @@
     }
   ],
   "counts": {
-    "items": 788,
-    "dates": 91,
-    "industry": 483,
-    "industryDates": 85,
-    "ota": 305,
-    "otaDates": 85,
+    "items": 795,
+    "dates": 92,
+    "industry": 488,
+    "industryDates": 86,
+    "ota": 307,
+    "otaDates": 86,
     "themes": {
-      "海外OTA": 233,
+      "海外OTA": 235,
       "国内OTA・旅行会社": 126,
       "新規開業ホテル": 114,
-      "新規フライト情報": 184
+      "新規フライト情報": 186
     }
   },
   "items": [
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-556",
+      "headline": "東京シティホテルの推定成約ADRが7カ月連続で前年割れ（11月−6.9%）、ビジネスホテルは+7.5%で業態間格差が縮小（メトロエンジン調査）",
+      "body": "・HotelBank（12/23公開、メトロエンジンリサーチ確定値）によると、2026年11月の東京都シティホテル推定成約ADR（税抜相当）は30,300円（N=110）で前年同月比−6.9%。\n・5月から7カ月連続の前年割れ（ただし2024年11月比は+10.8%で、前年高騰+19.0%の反動面がある）。\n・一方、ビジネスホテルは17,600円（N=914）で前年比+7.5%と堅調。\n・シティ／ビジネスの単価倍率は前年1.99倍から1.73倍へ縮小。\n・両年共通の99施設で比べるとシティホテルの施設別前年比中央値は+4.4%（67施設が上昇）で、引き下げが目立ったのは前年3万円台の価格帯（中央値−9.0%）。",
+      "note": "・都内シティホテルとの打合せで「エリア全体の中央値は弱含みだが、前年3万円台の一部が調整しているだけで同一施設ベースでは+4.4%」と解像度高く共有できる。ビジネスホテル側は+7.5%と強気な値付けが続いており、年末年始〜春先の価格相談や競合負け（SSDR）改善の切り口に有効。",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/revenue-management/tokyo-city-business-hotel-settled-adr-yoy-2026-11/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-557",
+      "headline": "成田空港、国際線の施設使用料（PSFC）を2027年4月1日発券分から約26%引き上げ（T1・T2大人3,100円に）",
+      "body": "・成田国際空港会社（NAA）は12/23、国際線の旅客サービス施設使用料（PSFC・税込）を2027年4月1日以降の利用かつ同日以降の発券分から引き上げると発表（2023年9月以来3年7カ月ぶり、全区分で約26%増）。\n・出国時の大人1人あたりは第1・第2ターミナルが640円増の3,100円（現行2,460円）、LCC専用の第3ターミナルが360円増の1,730円（現行1,370円）。\n・3/31以前の発券分は現行料金。\n・自動手荷物預け機を74台→210台、顔認証ゲート「Face Express」を76台→277台へ拡充するなど設備投資・維持管理費増への対応。",
+      "note": "・関空（T1国際線3,680円・4/1〜）や燃油サーチャージ引き上げ（1月発券〜）と重なり、2027年春以降は航空券側の総額コストがじわり上昇する流れ。成田発着LCC利用のアジア客比率が高い都内・千葉エリアのホテルでは、3月末までの早期発券需要の取り込みや航空券＋宿パッケージ訴求の話題として押さえたい。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/357146",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-558",
+      "headline": "成田空港の年末年始旅客予測、国際線は前年比1.5%増の103万4,900人・国内線は3.0%増（12/25〜1/3）",
+      "body": "・NAAが12/23発表（Aviation Wire 12/24報道）した年末年始10日間（12/25〜1/3）の旅客推計によると、国際線は出入国合計で前年同期比+1.5%の103万4,900人（出国+1.8%の53万8,500人、入国+1.3%の49万6,400人）。\n・国内線は出発・到着合計で+3.0%の23万9,700人（出発+4.3%、到着+1.9%）。\n・国際線のピークは出国が12/26（5万6,900人）、入国が1/3（5万5,700人）。\n・国内線は出発12/30、到着12/31がピーク見込み。",
+      "note": "・先週報じた関空・中部の年末年始国際線前年割れ（−2%）に対し、成田は国際・国内とも前年超えを維持しており、首都圏の年末年始インバウンド需要の底堅さを裏付ける数字。1/3の入国ピーク前後にかけた都内ホテルの残室消化（1/2〜1/4の谷間対策）の商談トークにそのまま使える。",
+      "sources": [
+        {
+          "url": "https://www.aviationwire.jp/archives/357154",
+          "label": "aviationwire.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-365",
+      "headline": "IHG、高級バケーションレンタル「Plum Guide」を買収――会員1.6億人向けに一棟貸し領域へ参入",
+      "body": "・IHGホテルズ＆リゾーツは12/23、英国の高級民泊・バケーションレンタルプラットフォーム「Plum Guide」を買収したと発表（買収額非公表、Skift報道）。\n・Plum Guideは欧州を中心に3万5,000軒の高級住宅を掲載し、審査通過率は上位3%と厳選。\n・2025年末時点の累積損失は6,170万ポンド（約8,200万ドル）だったが、IHGの1.6億人規模のロイヤルティ会員網へ低コストで接続する狙い。\n・ホテル以外の「一棟貸し・高級バケーションレンタル」消費を自社ロイヤルティ圏内に囲い込む動きで、Airbnb・Booking.com・Vrboとの競合領域が拡大。\n・日本市場での展開時期・条件は未確認。",
+      "note": "・大手ホテルチェーンが自社ロイヤルティ網で民泊・高級ヴィラ領域まで取り込み始めており、OTAとホテルチェーンの「会員囲い込み×滞在形態の拡張」競争が一段と鮮明に。日本の都市型ホテルへの即時影響は限定的だが、リゾート・ヴィラ・レジデンス系施設を持つホテルグループとの戦略雑談で触れやすいトピック。",
+      "sources": [
+        {
+          "url": "https://skift.com/2026/12/23/ihg-reckons-160-million-members-could-make-plum-guide-pay-off/",
+          "label": "skift.com"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "規制・政策",
+      "categoryLabel": "規制・政策",
+      "theme": "policy",
+      "themeLabel": "行政・インバウンド施策",
+      "companies": false,
+      "id": "industry-559",
+      "headline": "三重県志摩市議会、宿泊税条例案を可決――1泊5万円未満200円・5万円以上1,000円、2028年4月施行見通し",
+      "body": "・志摩市議会は12/22、宿泊税導入に向けた条例制定案を賛成多数で可決（中日新聞報道）。\n・総務大臣の同意を経て2028年4月施行の見通し。\n・税額は1泊5万円未満が200円、5万円以上が1,000円（5,000円未満や修学旅行等は非課税）。\n・年間税収は約2億6,500万円を見込む。\n・12月の千葉県・千葉市・浦安市・成田市や小山町に続き、全国で宿泊税の条例可決が相次ぐ流れ。",
+      "note": "・地方リゾートを含む全国的な宿泊税拡大の最新事例。都内ホテルへの直接影響はないが、複数エリアを展開するホテルチェーンとの打合せで「自治体ごとに税額段階・免税点が異なり、OTA事前決済時の現地徴収運用が負担」という共通課題として把握しておきたい。",
+      "sources": [
+        {
+          "url": "https://www.chunichi.co.jp/article/1357001",
+          "label": "chunichi.co.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": false,
+      "id": "industry-560",
+      "headline": "渋谷東武ホテル（205室）、2027年2月末頃に営業終了――半径1km圏シティホテル客室の25.4%が退出（HotelBank分析）",
+      "body": "・HotelBank（12/23公開）が東武ホテルマネジメントの公表（賃貸借契約満了に伴う閉館）をもとに需給影響を分析。\n・1975年開業の渋谷東武ホテル（205室）は2027年2月末頃を目途に営業終了予定。\n・205室は半径1km圏の稼働客室（28軒・4,048室）の5.1%、同圏内シティホテル客室の25.4%に相当。\n・一方、圏内では2026年に4軒327室が新規供給され、2027年3月竣工予定130室、同建物は2028年夏に134室で再開業計画。\n・閉館直後の3月は渋谷区の推定成約ADRが上がる時期（2026年実績で2月24,700円→3月28,600円）と重なり、周辺稼働率への押し上げは+0.9〜+4.8ptと試算。",
+      "note": "・渋谷エリア担当ホテルとの来春（2027年3月〜）の予算・価格戦略の雑談ネタとして有用。205室の大型供給が一時抜ける一方、周辺の新規供給も続くため、春繁忙期の強気価格設定と残室管理のバランスを考える材料になる。",
+      "sources": [
+        {
+          "url": "https://hotelbank.jp/investment/shibuya-tobu-hotel-closure-2027-02-205-rooms-1km-stock-5pct-shibuya-adr/",
+          "label": "hotelbank.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dateLabel": "12/24（木）",
+      "weekday": "木",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 海外OTA",
+      "categoryLabel": "海外OTA",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-366",
+      "headline": "Jefferiesレポート：外部AIエージェントは旅行計画で強みも、既存OTAは直接在庫接続・割引提供で優位を維持",
+      "body": "・証券会社Jefferiesの最新レポート（12/23報道）が、OTA内蔵AI（MakeMyTripの「Myra」）と外部パーソナルAIエージェント（「Instinct」）を比較分析。\n・外部AIエージェントは嗜好の理解、旅程全体の作成、条件変更への柔軟な対応で優位性を示し、OTAの競争環境を激化させる可能性があると指摘。\n・一方、既存OTAは航空・ホテル在庫への直接接続による応答速度、比較精度、ターゲット割引の提供で依然として強い優位性を保持しているとした（日本市場固有の調査ではない）。",
+      "note": "・12月のSkift MegatrendsやBooking/Expedia×Instinct連携とつながる最新アナリスト評価。「外部AI経由でも最終的な在庫・価格競争力は直契約（DC）在庫を持つOTAが握る」という視点は、ホテルとの直契約・競争力ある料金提供（BML/SSDR改善）の重要性を説明する背景トークになる。",
+      "sources": [
+        {
+          "url": "https://www.tribuneindia.com/news/business/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies/",
+          "label": "tribuneindia.com"
+        }
+      ]
+    },
     {
       "id": "ota-362",
       "date": "2026-12-23",
