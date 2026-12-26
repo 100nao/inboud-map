@@ -17,20 +17,256 @@
     }
   ],
   "counts": {
-    "items": 822,
+    "items": 831,
     "dates": 95,
-    "industry": 501,
+    "industry": 508,
+    "ota": 323,
     "industryDates": 89,
-    "ota": 321,
     "otaDates": 89,
     "themes": {
       "海外OTA": 242,
-      "国内OTA・旅行会社": 133,
-      "新規開業ホテル": 116,
-      "新規フライト情報": 191
+      "国内OTA・旅行会社": 135,
+      "新規開業ホテル": 119,
+      "新規フライト情報": 195
     }
   },
   "items": [
+    {
+      "id": "industry-574",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "flightTags": [
+        "再開"
+      ],
+      "headline": "長崎＝台北（桃園）線、2027/3/18・3/22にチャーター便2往復（計4便）— 長崎＝台湾便は2020年1月以来約7年ぶり（長崎県 12/23発表）",
+      "body": "・【台湾→日本】長崎県は、長崎空港と台湾桃園国際空港を結ぶチャーター（臨時）便を2027年3月18日と22日の2日間で2往復（計4便）運航すると発表（12/23）。\n・長崎＝台湾の便は2020年1月以来で約7年ぶり（定期便なし→期間限定チャーター2往復）。西日本新聞はチャイナエアラインの機体写真を掲載。\n・県はインバウンド誘致に向け、将来的な定期便就航を目指すとしている。",
+      "note": "・台湾客の九州周遊（長崎・佐世保・ハウステンボス）向けの需要テストとなる便。定期便化の動きがあれば長崎エリアの台湾市場の伸びしろとして注目。",
+      "sources": [
+        {
+          "url": "https://www.nishinippon.co.jp/item/1575419/",
+          "label": "nishinippon.co.jp"
+        },
+        {
+          "url": "https://news.yahoo.co.jp/articles/ca6960009bcb468fc9dea4c20d7cb300e5313dcf",
+          "label": "news.yahoo.co.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-575",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "flightTags": [
+        "変更"
+      ],
+      "headline": "タイガーエア台湾、大分＝台北（桃園）連続チャーター便を2027年夏ダイヤ（3/28〜10/30）も継続 — 週2往復（水・土）を維持（大分県 12/25発表）",
+      "body": "・【台湾→日本】大分県は12/25、タイガーエア台湾が運航する大分空港＝台北（桃園）の連続チャーター便について、2027年3月28日〜10月30日の夏ダイヤも運航継続が決まったと発表。\n・現在は毎週水・土曜に各1往復（週2往復）で、冬ダイヤ（〜2027/3/27）に続き同じ体制を継続（週2→週2往復）。\n・2026年夏ダイヤの搭乗率は約90％（前年約81％）と好調。",
+      "note": "・地方空港の台湾便は搭乗率が高く継続・増便が続く。大分（別府・湯布院）の台湾客は夏場も安定供給が見込めるため、九州エリアの台湾市場の参考に。",
+      "sources": [
+        {
+          "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261226-GYS1T00108/",
+          "label": "yomiuri.co.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-576",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "flightTags": [
+        "減便"
+      ],
+      "headline": "日中の航空便、2026年は年6万3,500便で前年比51.7％減の見通し — 国際線便数で日本は韓国・タイ・マレーシアを下回り4位に（航班管家 12/24発表、NNA）",
+      "body": "・【中国→日本】中国の航空データ会社・航班管家が12/24に発表した2026年の航空市場リポートによると、日本と中国を結ぶ航空便の運航数は年6万3,500便で、前年から51.7％減少する見通し（NNA 12/25報道）。\n・中国の国際線運航便数の行き先別で、日本は韓国に首位を明け渡し、タイやマレーシアも下回って4位に転落。\n・冬ダイヤ（週約599便）も半減水準が続いている。",
+      "note": "・中国路線の供給は1年を通じて半減のまま。中国依存の高いホテルは春節（2027年2月）も大きな戻りは見込みにくく、台湾・韓国・欧米豪の取り込みを引き続き提案材料にしたい。",
+      "sources": [
+        {
+          "url": "https://news.yahoo.co.jp/articles/eda7f52564c9533e8b3cf4d53ad2383d55bdb6af",
+          "label": "news.yahoo.co.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-577",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "flightTags": [
+        "増便"
+      ],
+      "headline": "ジンエアー、東京/成田＝ソウル（仁川）線を2027/1/11〜31に期間増便 — 1日3→4往復（週21→週28往復、12/26報道）",
+      "body": "・【中国・香港・台湾→日本】12/26〜27に確定した便数増減の新規発表は上記の長崎・大分の台湾便以外なし（ジェットスター・ジャパン成田＝台北の12/26増便は10月に既報）。\n・ジンエアーは、東京/成田＝ソウル（仁川）線を冬スケジュール中の2027年1月11日〜31日に期間増便（TRAICY 12/26報道）。\n・現在の1日3往復（週21往復）を1日4往復（週28往復）に。機材はボーイング737-800型機。",
+      "note": "・1月後半の成田＝仁川の座席供給が増える。韓国客の東京・千葉（成田周辺）需要の下支え材料に。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261226401911/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "ota-381",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "USAEL、旅行会社向けシステム「TRIPHOO」に不正アクセス — 予約情報約170万件・顧客登録情報約65万件（旅券番号含む）が漏えいの恐れ（12/25〜26発表）",
+      "body": "・USAELは、旅行会社向けの予約・販売・管理システム「TRIPHOO」のサーバーが脆弱性を突いた不正アクセスを受け、予約情報約170万件、顧客登録情報約65万件（氏名・生年月日・住所・パスポート番号・国籍など）、旅行会社担当者780名分が漏えいした恐れがあると発表。カード番号などの決済情報は保有していない。\n・12/6夜に検知、最初の不審な操作は12/2。旅行会社が登録していたGDS／OTA・決済サービスの連携用パスワードも漏えいの恐れがあり、変更を依頼。\n・影響を受けたのは日本旅行コーポレートソリューションズ（約2万人）、ANA X（約2万4,800人）、日本橋夢屋、IACEトラベル（1,717人）、トラベルウエストなど。",
+      "note": "・12月は旅行・宿泊系システムの漏えいが相次ぐ。OTA・GDS連携のパスワード流出の恐れもあるため、ホテル側でも予約確認を装う不審メールへの注意喚起や管理画面のパスワード変更を話題にできる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261226402020/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.nikkei.com/article/DGXZQOUC262400W6A221C2000000/",
+          "label": "nikkei.com"
+        }
+      ]
+    },
+    {
+      "id": "ota-382",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "日本旅行グループのNCS、メゾンカルチャーネットワークの旅行事業を2027/1/1付で譲受 — 会員組織・コミュニティ向け新ブランド「SEKAIRO CLUB」を開始（12/22報道）",
+      "body": "・日本旅行コーポレートソリューションズ（NCS）は2027年1月1日付でメゾンカルチャーネットワークの旅行事業を譲り受け、新ブランド「SEKAIRO CLUB（セカイロ倶楽部）」で会員組織やコミュニティ向けの旅行販売を始める。\n・クレジットカード会員、ファンクラブ会員、カルチャー教室の趣味コミュニティなどが対象。企画・造成は日本旅行、販売はNCSが担う。\n・メゾンカルチャーネットワークは2027年1月31日付で旅行業登録を廃止予定。",
+      "note": "・大手旅行会社が会員・コミュニティ向けの高付加価値型ツアーを強化する動き。団体・テーマ旅行の送客先として地方旅館・ホテルの商品造成の話題にできる。",
+      "sources": [
+        {
+          "url": "https://www.travelvision.jp/news/detail/news-125761",
+          "label": "travelvision.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-578",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "韓国系「SONO Moon Kyoto（ソノムーン京都）」、2027年3月に京都市中京区・御池通沿いで開業（12/24発表）",
+      "body": "・SONO Hotels & Resorts Asiaは、ライフスタイルホテル「SONO Moon Kyoto」を2027年3月に開業すると発表（12/24）。2026年6月開業の「SONO Moon Nagoya」に続く国内2軒目。\n・京都市中京区・御池通沿いで、二条城や錦市場に近い立地。和のテイストのモダンなインテリアと、おばんざいなどの朝食ブッフェを提供予定。\n・グループのTrinity Airways（ソウル＝関西・中部）と連携した周遊型商品も展開する。",
+      "note": "・韓国系ホテルグループの京都進出。グループ航空会社と組んだ韓国市場向けの送客が見込まれるため、京都中心部の韓国客の競合供給として注目。",
+      "sources": [
+        {
+          "url": "https://www.wacoca.com/news/3018189/",
+          "label": "wacoca.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-579",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "「EN HOTEL Niigata」（新潟市中央区・全231室）、旧ホテルサンルート新潟の所在地で2027年4月開業予定（12/22発表）",
+      "body": "・エンホテルズ＆リゾーツは12/22、新潟市中央区東大通1丁目に「EN HOTEL Niigata」を2027年4月に開業予定と発表。所在地は12/15に営業を終えた「ホテルサンルート新潟」と同じ。\n・新潟駅から徒歩約3分。シングル150室を中心に全231室で、ラウンジ・ワークスペース・ランドリーを備え、駐車場は89台。",
+      "note": "・新潟駅前の宿泊特化型の入れ替え（閉館→新ブランドで再開業）。駅前ビジネスホテルの供給は一時的に減り、4月に戻る形。",
+      "sources": [
+        {
+          "url": "https://www.niikei.jp/2088068/",
+          "label": "niikei.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-580",
+      "date": "2026-12-27",
+      "dateLabel": "12/27（日）",
+      "weekday": "日",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "「KOKO HOTEL 那覇」（那覇市前島・全132室）、2027/4/1開業で12/21から予約受付 — KOKO HOTELSブランドの沖縄県内1号店（12/21発表）",
+      "body": "・ポラリス・ホールディングスは12/21、KOKO HOTELSブランドで沖縄県内初となる「KOKO HOTEL 那覇」を2027年4月1日に那覇市前島で開業し、同日から宿泊予約の受付を開始すると発表。\n・全132室・全9タイプ。最上階の18階にはインフィニティプールとバーを設置予定。",
+      "note": "・那覇では2027年春に新規開業が集中（変なホテルプレミア、シティエクスプレス by マリオット等）。那覇市内の客室供給増に注意。",
+      "sources": [
+        {
+          "url": "https://okibra.com/ja/news/press141/",
+          "label": "okibra.com"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "dateLabel": "12/27（日）",
