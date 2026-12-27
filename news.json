@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,219 @@
     }
   ],
   "counts": {
-    "items": 831,
-    "dates": 95,
-    "industry": 508,
-    "ota": 323,
-    "industryDates": 89,
-    "otaDates": 89,
+    "items": 839,
+    "dates": 96,
+    "industry": 513,
+    "ota": 326,
+    "industryDates": 90,
+    "otaDates": 90,
     "themes": {
       "海外OTA": 242,
-      "国内OTA・旅行会社": 135,
-      "新規開業ホテル": 119,
-      "新規フライト情報": 195
+      "国内OTA・旅行会社": 138,
+      "新規開業ホテル": 123,
+      "新規フライト情報": 196
     }
   },
   "items": [
+    {
+      "id": "industry-581",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "✈️ 国際線",
+      "categoryLabel": "国際線",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "flightTags": [
+        "減便"
+      ],
+      "headline": "香港エクスプレス、香港＝石垣線を2027/3/28〜6/30は週7→週4往復に減便 — 火・木・土・日の運航（AeroRoutes 12/25）",
+      "body": "・【香港→日本】運航スケジュール情報サイトAeroRoutes（12/25）によると、香港エクスプレス（HK Express）は香港＝石垣線について、2027年3月28日〜6月30日の期間、週7往復から週4往復に減らす計画。\n・運航曜日は火・木・土・日（月・水・金は運休）。機材はA320neo。香港発7:40、石垣着10:30。\n・同路線は2027年夏ダイヤ（3/28〜10/30）の季節運航として販売されていた。7月以降の便数は今回の情報では示されていない。",
+      "note": "・石垣の香港便は春〜初夏に週3往復分減る計画。石垣エリアの香港客の供給が曜日限定になるため、香港市場の需要見通しを確認する材料に。",
+      "sources": [
+        {
+          "url": "https://www.aeroroutes.com/eng/261225-uo2q27isg",
+          "label": "aeroroutes.com"
+        },
+        {
+          "url": "https://deeparrival.com/news/ishigaki-hong-kong-nonstop-cut-to-four-days-spring-2027/",
+          "label": "deeparrival.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-582",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "「CURENE ASO KUJU」（大分県九重町・全19室）、旧「界 阿蘇」を改装し2027年3月1日にリブランド開業（12/27報道）",
+      "body": "・コアグローバルマネジメントは新ホテルブランド「CURENE」を立ち上げ、第1弾の「CURENE ASO KUJU」を2027年3月1日にリブランド開業する（TRAICY 12/27）。\n・旧「界 阿蘇」。全19室で、旧ホテルから7棟の客室を新設し、一部客室に大露天風呂とサウナを備える。宿泊予約は受付中。\n・バス停「筋湯温泉入口」から徒歩約3分、阿蘇くまもと空港から車で約70分。",
+      "note": "・星野リゾートの「界」だった施設が新ブランドで再開する事例。九重・筋湯エリアの高付加価値宿の供給として押さえる。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261227384530/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-583",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "宮古島の全5室スモールラグジュアリーホテル「NANJU（ナンジュ）」が12/24開業 — 全室オーシャンビュー、スターリゾート運営（12/24発表）",
+      "body": "・スターリゾートは2026年12月24日、沖縄県宮古島市城辺保良の海抜40mの断崖に、全5室のスモールラグジュアリーホテル「NANJU（ナンジュ）」を開業した。\n・客室はすべて海に面し、専用テラスにプライベートインフィニティプールを備える。基本宿泊料金は1泊2名1室15万円〜（税・サービス料別）。\n・宿泊者限定のプライベートダイニング「The Cliff Table」は2027年2月1日から提供。",
+      "note": "・宮古島では高単価の小規模ラグジュアリーが増加。周辺リゾートの価格帯比較の参考に。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000049.000023869.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-584",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "旭川のまちなか滞在型ホテル「TIEO（ティオ）」（全2室・最大6名の1LDK）、2027年1月開業予定（12/24発表）",
+      "body": "・株式会社トーテム旭川は、グループ初の宿泊事業として「TIEO（ティオ）」を2027年1月に開業すると発表（12/24）。\n・JR旭川駅から徒歩4分、買物公園沿い。客室はロフト付き1LDKが2室（煉・和）で、各室最大6名。無人ロビーでスマホチェックイン。",
+      "note": "・客室数は少ないが、旭川中心部のグループ・家族向け滞在の新しい選択肢。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000003.000194704.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "id": "industry-585",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "京都・四条烏丸の全24室ホテル「solmu kyoto shijo karasuma」、2027年2月1日開業予定 — 12/11から予約受付（12/11発表）",
+      "body": "・今井建設は、新ブランド「solmu kyoto」の第1号「solmu kyoto shijo karasuma」を2027年2月1日に開業予定と発表し、12/11に公式サイトで予約受付を開始した。\n・京都市下京区、地下鉄四条駅・阪急烏丸駅から徒歩3分。全24室とレストランを備え、運営はグループのソルムホテルズ。",
+      "note": "・四条烏丸エリアの小規模ライフスタイルホテル。2027年2月の京都の新規供給の一つ。",
+      "sources": [
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000004.000185213.html",
+          "label": "prtimes.jp"
+        }
+      ]
+    },
+    {
+      "id": "ota-383",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "じゃらんnet、「じゃらんクーポンフェス」を12/24〜2027/1/22に開催 — 最大2万円割引の6種類のクーポンを配布（12/27報道）",
+      "body": "・リクルートは「じゃらんnet」で「じゃらんクーポンフェス」を12月24日から2027年1月22日まで開催。\n・対象施設で使える20,000円、5,000円、3,000円、2,000円、1,000円、500円割引の6種類。宿泊は2027年5月4日チェックアウト分まで。1月6日と14日に追加配布。\n・「特別じゃらんクーポン」との併用可。500円以外は最低利用金額あり。",
+      "note": "・年明け〜GW前の宿泊を対象にしたクーポン施策。じゃらん掲載施設はクーポン対象設定と価格の見え方を確認しておくとよい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261227402301/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "ota-384",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "一休、「スイート＆クラブ」を開催中 — スイートルームやクラブフロアが最大30％お得、2027年1月1日正午まで（12/27報道）",
+      "body": "・一休は「一休.com」で、スイートルームやクラブフロアなどが最大30％お得になる「スイート＆クラブ」を12月19日正午から2027年1月1日正午まで開催。\n・対象は117施設。最大30％はオンラインカード決済を選んだ場合のみ。",
+      "note": "・上位客室の割引販売。スイート・クラブフロアを持つ施設は、セール期間中の上位客室の稼働と単価を見ておく。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261227402298/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "ota-385",
+      "date": "2026-12-28",
+      "dateLabel": "12/28（月）",
+      "weekday": "月",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "HIS、中東5か国（UAE・カタール・バーレーン・オマーン・ヨルダン）行きツアーの催行中止を2027年1月31日まで延長（12/27報道）",
+      "body": "・HISは、アラブ首長国連邦、カタール、バーレーン、オマーン、ヨルダンの5か国を目的地とするツアーの催行中止期間を2027年1月31日まで延長した。\n・海外パッケージツアーと海外航空券＋ホテル（募集型企画旅行）のうち、ドバイ・ドーハ・アブダビ経由の旅行は8月7日出発分から再開している。",
+      "note": "・アウトバウンドの中東方面は催行中止が続く。訪日の中東市場とは別の動きだが、大手旅行会社の方面別の扱いとして把握。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20261227402292/",
+          "label": "traicy.com"
+        }
+      ]
+    },
     {
       "id": "industry-574",
       "date": "2026-12-27",
