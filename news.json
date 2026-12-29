@@ -17,20 +17,77 @@
     }
   ],
   "counts": {
-    "items": 855,
+    "items": 857,
     "dates": 98,
-    "industry": 526,
-    "ota": 329,
+    "industry": 528,
     "industryDates": 92,
+    "ota": 329,
     "otaDates": 92,
     "themes": {
       "海外OTA": 242,
       "国内OTA・旅行会社": 141,
       "新規開業ホテル": 125,
-      "新規フライト情報": 202
+      "新規フライト情報": 203
     }
   },
   "items": [
+    {
+      "date": "2026-12-30",
+      "dateLabel": "12/30（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "その他",
+      "categoryLabel": "その他",
+      "theme": "other",
+      "themeLabel": "その他",
+      "companies": true,
+      "id": "industry-599",
+      "headline": "JRシステムのサイトコントローラ「らく通」が12/29 20時頃から一部再開。全面復旧ではなく緊急メンテナンスは継続",
+      "body": "・鉄道情報システム（JRシステム）は12/29 21時時点のお知らせで、不正アクセスのため12/26から止めていた「らく通」を、12/29 20時頃から一部再開したと案内した。\n・同じ日の10時に出た第八報では、まだ停止中で再開時期も未定だった。\n・残りのサービスも再開に向けて対応中。\n・利用者の投稿では「一部のAPIは戻ったが、自動印刷ツールはまだ」「停止中の予約がまとめて取り込まれた」という報告もある。\n・情報漏えいの有無や侵入経路は公表されていない。\n・調査時に公式ページは開けず、再開の情報はJRシステムのお知らせを引用した投稿などによる。",
+      "note": "・らく通を使っているホテルには、停止中（12/25夜以降）の予約・変更・取消をTrip.comを含む各OTAの管理画面と台帳で照らし合わせてから在庫の自動連携に戻すこと、手で直した在庫が連携で上書きされていないか、二重予約やオーバーブックがないかを確認するよう声をかける。Trip.com側に在庫と料金が正しく出ているかもあわせて見る。",
+      "sources": [
+        {
+          "url": "http://www.jrs.co.jp/news/info/6308/",
+          "label": "jrs.co.jp"
+        },
+        {
+          "url": "https://x.com/maidokawashima/status/2137896365506351172",
+          "label": "x.com"
+        },
+        {
+          "url": "https://london3.jp/sec/sokuhou/incidents/jrs-rakutsu-2026.html",
+          "label": "london3.jp"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "dateLabel": "12/30（水）",
+      "weekday": "水",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "フライト・航空",
+      "categoryLabel": "フライト・航空",
+      "theme": "flights",
+      "themeLabel": "新規フライト情報",
+      "companies": false,
+      "id": "industry-600",
+      "headline": "成田空港の新滑走路について、NAAが土地収用法に基づく事業認定を国交相に申請。2030年代には羽田との直通列車も計画",
+      "body": "・産経（12/29）によると、発着枠の大幅な拡大を見込んで鉄道の整備が進んでいる。\n・成田国際空港会社（NAA）は新滑走路について、土地収用法に基づく事業認定を国交相に申請した。\n・JR東日本は2031年度の羽田空港アクセス線の開業に合わせて成田〜羽田の直通を目指しており、常磐線経由のルートが有力。\n・京成は2028年度に成田〜押上の新しい有料特急を走らせ、2030年代には品川・羽田への乗り入れを目指す。\n・国交省の予測では、2030年代前半に成田エクスプレスとスカイライナーのピーク時の混雑率が100%を超える。",
+      "note": "・中長期で東京の国際線の受け入れ能力が広がるという話題。押上・浅草など東側エリアのホテルには、アクセスが良くなる点を売り込む材料になる。",
+      "sources": [
+        {
+          "url": "https://www.sankei.com/article/20261229-NDGOQVKNYRJUTD7DCXRADHUCGY/",
+          "label": "sankei.com"
+        }
+      ],
+      "flightTags": []
+    },
     {
       "id": "industry-598",
       "date": "2026-12-30",
