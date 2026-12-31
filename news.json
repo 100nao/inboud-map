@@ -17,20 +17,76 @@
     }
   ],
   "counts": {
-    "items": 867,
+    "items": 869,
     "dates": 100,
     "industry": 533,
-    "ota": 334,
     "industryDates": 94,
+    "ota": 336,
     "otaDates": 94,
     "themes": {
-      "海外OTA": 245,
+      "海外OTA": 247,
       "国内OTA・旅行会社": 143,
       "新規開業ホテル": 126,
       "新規フライト情報": 205
     }
   },
   "items": [
+    {
+      "date": "2027-01-01",
+      "dateLabel": "1/1（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 Booking.com",
+      "categoryLabel": "Booking.com",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-394",
+      "headline": "Booking.com、1/1から中国本土ユーザーによる中国本土の宿泊予約の新規受付を停止（公式回答）——12/31までの確定予約は有効",
+      "body": "・12/23に既報の「中国のパートナー宿を国内客に表示しない」という通知について、Booking.comが中国メディアに公式に回答した（中国日報・澎湃新聞 12/28）。\n・2027年1月1日から、Booking.cnとBooking.comアプリでは、中国本土のユーザーが中国本土の宿を新たに予約できなくなる。\n・12/31までに確定した予約は、チェックインが年明け以降でも有効。\n・中国本土のユーザーは、中国本土以外の宿は引き続き予約できる。\n・中国本土の宿は海外の旅行者向けには引き続き掲載される。\n・同社は「中国市場からの撤退ではなく、インバウンド客の送客に集中するための調整」と説明している。",
+      "note": "・中国の国内市場の話で、日本のホテルとの契約や掲載への影響は発表されていない。中国人旅行者が日本の宿をBooking.comで予約することは引き続きできる。打合せで話題になったら「中国の国内旅行はTrip.comなど中国系OTAが強く、Booking.comは越境旅行に集中する」という文脈で触れる程度でよい。",
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b31edaee4b03ebf851a4bc5.html",
+          "label": "chinadaily.com.cn"
+        },
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_34802344",
+          "label": "thepaper.cn"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "dateLabel": "1/1（金）",
+      "weekday": "金",
+      "highlight": false,
+      "noteLabel": "実務メモ",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🌐 同程旅行",
+      "categoryLabel": "同程旅行",
+      "theme": "overseas",
+      "themeLabel": "海外OTA",
+      "companies": true,
+      "id": "ota-395",
+      "headline": "同程旅行の12/30臨時株主総会、テンセントとの決済サービス協議を独立株主が承認——Trip.comとの旅行資源協議の結果は未確認",
+      "body": "・同程旅行（香港 0780）は12/30の臨時株主総会の投票結果を公表した（TipRanks 12/30、会社の開示をもとにAIが作成した記事）。\n・テンセントとの2026年決済サービス枠組み協議（12/9付、2029年12/31までの3年間の年間上限を含む）を独立株主が承認（賛成約11.34億票、反対400票。\n・株式の20.23%を持つテンセント側は議決権を行使せず）。\n・この総会ではTrip.comとの旅行資源の枠組み協議の更新も議題だったが（Longbridge 12/14）、その議案の結果は今回確認できた報道には書かれていない。",
+      "note": "・12/15にWEB版へ掲載した契約更新の続報。日本のホテル契約への直接の影響は確認されていない。Trip.com協議の結果がわかれば追って更新する。",
+      "sources": [
+        {
+          "url": "https://www.tipranks.com/news/company-announcements/tongcheng-travel-reports-independent-shareholder-approval-of-tencent-payment-agreement-at-december-30-egm",
+          "label": "tipranks.com"
+        },
+        {
+          "url": "https://longbridge.com/en/events/3488740",
+          "label": "longbridge.com"
+        }
+      ]
+    },
     {
       "id": "industry-605",
       "date": "2027-01-01",
