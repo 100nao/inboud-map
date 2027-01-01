@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "year": 2026,
   "source": "news_bc4f.xlsx",
   "filters": [
@@ -17,20 +17,120 @@
     }
   ],
   "counts": {
-    "items": 869,
-    "dates": 100,
-    "industry": 533,
-    "industryDates": 94,
-    "ota": 336,
-    "otaDates": 94,
+    "items": 873,
+    "dates": 101,
+    "industry": 535,
+    "ota": 338,
+    "industryDates": 95,
+    "otaDates": 95,
     "themes": {
       "海外OTA": 247,
-      "国内OTA・旅行会社": 143,
-      "新規開業ホテル": 126,
+      "国内OTA・旅行会社": 145,
+      "新規開業ホテル": 128,
       "新規フライト情報": 205
     }
   },
   "items": [
+    {
+      "id": "ota-396",
+      "date": "2027-01-02",
+      "dateLabel": "1/2（土）",
+      "weekday": "土",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "🗾 国内OTA",
+      "categoryLabel": "国内OTA",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "一休「一休の日セール！新春スペシャル」とヤフートラベル「超得セール！新春スペシャル」、いずれも1/1正午〜1/9正午に開催",
+      "body": "・一休.com：2名1室の料金例は東京ドームホテル16,800円〜、ホテルニューオータニ27,383円〜、ザ・カハラ・ホテル＆リゾート 横浜28,500円〜、ホテルグランヴィア京都15,484円〜など（ポイント即時利用時）。\n・Yahoo!トラベル：1名1室でファーストキャビン京都二条城1,360円〜、リブマックスリゾート筑波山温泉1,450円〜など、低価格帯が中心（PayPayポイント即時利用時）。\n・どちらも支払額に応じたポイントを即時利用できる仕組み。",
+      "note": "・年始の国内OTAセールは1/9正午まで。東京の担当ホテルがこのセールに出ている場合、Trip.com側の料金パリティ（同じ日の料金差）を1/9までこまめに確認したい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20270101402804/",
+          "label": "traicy.com"
+        },
+        {
+          "url": "https://www.traicy.com/posts/20270101402800/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "ota-397",
+      "date": "2027-01-02",
+      "dateLabel": "1/2（土）",
+      "weekday": "土",
+      "feed": "ota",
+      "feedLabel": "海外OTA",
+      "category": "旅行会社",
+      "categoryLabel": "旅行会社",
+      "theme": "domestic",
+      "themeLabel": "国内OTA・旅行会社",
+      "highlight": false,
+      "companies": true,
+      "noteLabel": "実務メモ",
+      "headline": "観光経済新聞の新春座談会（JTB・KNT-CT・日本旅行・東武トップツアーズの社長）：日本旅行の吉田社長「海外OTAを含めOTAの取り扱いがさらに伸び、旅行会社が関与する部分が確実に減っている」",
+      "body": "・出席はJTB青海友社長、KNT-CTホールディングス小山佳延社長、日本旅行吉田圭吾社長、東武トップツアーズ百木田康二社長（観光経済新聞 1/1）。\n・2026年の振り返りでは、中東情勢・日中関係・自然災害（熊本地震など）の影響、物価高・燃油高・円安の定着を各社が挙げた。\n・小山社長：旅行代金の高止まりで顧客の二極化が進み、中間層の需要鈍化が「極めて深刻」。\n・吉田社長：海外OTAを含めたOTAの取り扱いがさらに伸び、航空・鉄道の直販化も進んだ。AIの進化で「想像を超える変化」が多い1年だった。\n・百木田社長：金額ベースでは単価が上がったが、人数ベースでは踊り場・調整局面。",
+      "note": "・大手旅行会社のトップ自身が「OTAが伸びて旅行会社の関与が減った」と認めている。ホテルとの会話で、旅行会社の団体・パッケージ枠からOTA（Trip.com）への在庫の振り分けを提案する材料になる。",
+      "sources": [
+        {
+          "url": "https://www.kankokeizai.com/2701010630kks/",
+          "label": "kankokeizai.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-606",
+      "date": "2027-01-02",
+      "dateLabel": "1/2（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "「Maven Ginza」（旧銀座グランドホテル）、2027/4/9にリブランド開業 — 全147室、宿泊予約は受付開始済み（グランビスタ ホテル＆リゾート）",
+      "body": "・グランビスタ ホテル＆リゾートが、旧銀座グランドホテルを「Maven Ginza」として4/9にリブランドオープンする。\n・地上11階・地下1階、全147室。「メイヴン スイート ICHOU」「ジュニア スイート YANAGI」など、銀座の通りの名にちなんだ植物をモチーフにした客室。\n・バーラウンジと24時間使える宿泊者専用ジムを備える。宿泊予約の受付は既に始まっている。",
+      "note": "・新橋駅から徒歩約3分の銀座エリアに147室が4月に戻ってくる。担当エリア内の開業なので、Trip.comの掲載・開業記念プランの準備を早めに打診したい。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20270102384621/",
+          "label": "traicy.com"
+        }
+      ]
+    },
+    {
+      "id": "industry-607",
+      "date": "2027-01-02",
+      "dateLabel": "1/2（土）",
+      "weekday": "土",
+      "feed": "industry",
+      "feedLabel": "旅行業界",
+      "category": "🏨 ホテル",
+      "categoryLabel": "ホテル",
+      "theme": "openings",
+      "themeLabel": "新規開業ホテル",
+      "highlight": false,
+      "companies": false,
+      "noteLabel": "実務メモ",
+      "headline": "「seven x seven 由布院」、2027年4月開業 — 全室温泉付き39室、最大8人まで泊まれる客室も（FHG hotels）",
+      "body": "・FHG hotels（霞ヶ関キャピタルグループ）が大分県由布市に「seven x seven 由布院」を4月に開業する。\n・6タイプ全39室、全室に専用の温泉風呂。最大8人で泊まれ、上位2タイプにはプライベートサウナと屋外プールが付く。\n・フィンランドのAvanto Architectsが設計したサーマルスパ、メインダイニング・鮨カウンター・カフェ＆バーのレストランを備える。宿泊予約と開業記念プランは受付開始済み。\n・大分空港から車で約1時間、JR由布院駅から車で約10分。",
+      "note": "・グループ・家族の多人数向けの温泉リゾート。韓国料理の朝食・昼食もあり、韓国・台湾などアジアのグループ客を意識した造り。",
+      "sources": [
+        {
+          "url": "https://www.traicy.com/posts/20270102383186/",
+          "label": "traicy.com"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "dateLabel": "1/1（金）",
